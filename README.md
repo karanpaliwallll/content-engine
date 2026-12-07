@@ -123,6 +123,9 @@ See [docs/PLAN.md](docs/PLAN.md) for the reasoning.
 ## Fonts
 All fonts load at render time from Google Fonts or Fontshare and are free-license (SIL OFL or the ITF Free Font License). Nothing is bundled. Check `skill/fonts/registry.json` for each licence.
 
+## License
+[MIT](LICENSE) © 2026 Karan Paliwal. The MIT license covers the code and skill files. Fonts keep their own licences (see above).
+
 ---
 
 Designed & architected by **Karan Paliwal** · [linkedin.com/in/karanpaliwalll](https://linkedin.com/in/karanpaliwalll)
