@@ -1,0 +1,23 @@
+{
+  "slug": "context-engineering",
+  "case": 2,
+  "label": "explainer · field notes no. 01",
+  "direction": {
+    "name": "Blue Ink Field Notes",
+    "source": "user reference: Adobe Stock 'Creative Pitch Deck Layout with Blue Accents' (style DNA only)",
+    "display": "Space Mono", "text": "Space Mono", "numerals": "Geist Mono",
+    "palette": { "paper": "#ffffff", "ink": "#2e2be0", "soft": "#e9e8fc" },
+    "signature": "hand-drawn ink marks (scribbled circles, curved arrows, sunburst, marker stroke) + vertical labels"
+  },
+  "pages": [
+    { "n": 1, "section": "cover", "slots": { "brand": "profile.brand_block", "title": "context engineering", "marker": "explainer · field notes no. 01", "subtitle": "Better AI results come from deciding what the model sees, not from how you phrase the ask." } },
+    { "n": 2, "section": "problem", "slots": { "tag": "01 // the problem", "headline": "your prompt was never the problem.", "kicker": "More words in. Less signal out.", "kind": "illustrated", "visual-1": "drawn SVG illustration: the context window at message 41 (8% free, the ask as a sliver, chat history, the same docs pasted 3 times) + the model's wrong answer" } },
+    { "n": 3, "section": "definition", "slots": { "tag": "02 // the definition", "headline": "context engineering is not prompt engineering.", "kicker": "The prompt is a line. The context is the page.", "visual-1": "diagram: anatomy of a context window" } },
+    { "n": 4, "section": "what-broke", "slots": { "tag": "03 // how context breaks", "headline": "more context is not better context.", "cards": ["poisoning", "distraction", "confusion", "clash"], "kicker": "Every failure is something the model was shown." } },
+    { "n": 5, "section": "how-it-works", "slots": { "tag": "04 // the four moves", "headline": "write. select. compress. isolate.", "kicker": "Curate the window. Don't fill it." } },
+    { "n": 6, "section": "use-cases", "slots": { "tag": "05 // where i use it", "headline": "i've been doing this without the name.", "kicker": "Select first. Load later.", "visual-1": "infographic: ladder, ai-os vault load order", "visual-2": "infographic: ladder, skill load order" } },
+    { "n": 7, "section": "principles", "slots": { "tag": "06 // principles", "headline": "rules i now build by.", "kind": "structured", "body": "Five habits that came out of this. Each one swaps a reflex for a decision about what the model sees.", "list": [["pasting everything up front", "load the current truth first."], ["preloading every doc", "retrieve when a step needs it."], ["saving raw transcripts", "summarize before you save."], ["one agent doing it all", "one agent, one clean window."], ["rewriting the prompt again", "fix the context first."]], "kicker": "The window is a budget. Spend it on purpose." } },
+    { "n": 8, "section": "closing-thank-you", "slots": { "brand": "profile.brand_block", "title": "thank you.", "ending": "The model is not the bottleneck. What it sees is.", "contact": "linkedin.com/in/karanpaliwalll" } }
+  ],
+  "caption": "caption.md"
+}

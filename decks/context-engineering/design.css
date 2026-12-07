@@ -1,0 +1,55 @@
+/* Direction: "Blue Ink Field Notes". Built from the user's reference (Adobe Stock "creative pitch deck with blue accents")
+   by taking its style DNA, not its layouts.
+   Type: Space Mono 700 lowercase headlines, Space Mono 400 body, Geist Mono 200 numerals.
+   Palette: paper #ffffff, ink #2e2be0, soft #e9e8fc.
+   Signature: hand-drawn ink marks (scribbled circles, curved arrows, sunburst, marker stroke) + vertical rotated labels. */
+
+:root { --ink:#2e2be0; --paper:#ffffff; --soft:#e9e8fc; --mono:'Space Mono', monospace; --thin:'Geist Mono', monospace; }
+
+.page { background:var(--paper); color:var(--ink); font-family:var(--mono); }
+h1, h2, h3, p, ol, ul, pre { margin:0; padding:0; }
+ol, ul { list-style:none; }
+
+/* Page furniture */
+.who { position:absolute; left:72px; top:44px; font-size:13px; font-weight:700; }
+[data-slot="tag"] { right:72px; top:44px; width:520px; text-align:right; font-size:13px; }
+.folio { position:absolute; left:72px; bottom:40px; font-size:12px; }
+[data-slot="kicker"] { right:72px; bottom:38px; width:720px; text-align:right; font-size:15px; font-weight:700; }
+.fig { position:absolute; font-size:12px; }
+
+/* Type */
+.hl { font-weight:700; text-transform:lowercase; letter-spacing:-.045em; line-height:1.02; }
+.body { font-size:17px; line-height:1.55; }
+.thin { font-family:var(--thin); font-weight:200; letter-spacing:-.02em; }
+.vert { position:absolute; transform:rotate(-90deg); transform-origin:left top; white-space:nowrap; }
+
+/* Hand-drawn circle around an inline word */
+.circ { position:relative; white-space:nowrap; }
+.circ::after {
+  content:''; position:absolute; left:-.32em; right:-.32em; top:-.12em; bottom:-.12em; pointer-events:none;
+  background:no-repeat center/100% 100% url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%232e2be0' stroke-width='3' stroke-linecap='round'%3E%3Cellipse vector-effect='non-scaling-stroke' cx='100' cy='41' rx='95' ry='33' transform='rotate(-3 100 40)'/%3E%3Cpath vector-effect='non-scaling-stroke' d='M14 56 C 0 22, 110 0, 192 20'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Marker underline behind a word */
+.mark { background:linear-gradient(transparent 62%, var(--soft) 62%, var(--soft) 92%, transparent 92%); }
+
+/* Windows / mock UI */
+.win { position:absolute; border:2px solid var(--ink); background:var(--paper); }
+.win .bar { height:30px; border-bottom:2px solid var(--ink); display:flex; align-items:center; gap:8px; padding:0 12px; font-size:12px; }
+.win .bar i { width:9px; height:9px; border:2px solid var(--ink); border-radius:50%; display:block; flex:none; }
+.win pre { font-family:var(--mono); font-size:15px; line-height:1.85; padding:14px 18px; white-space:pre; }
+
+/* Numbered marker: the circle is the element itself, so QA can measure it */
+.n { display:flex; align-items:center; justify-content:center; flex:none; width:40px; height:40px; border:2px solid var(--ink); border-radius:50% 46% 52% 48%; font-weight:700; font-size:15px; }
+.n.fill { background:var(--ink); color:var(--paper); }
+
+/* Brand block: cover + closing only (state/profile.json) */
+[data-slot="brand"] { right:72px; top:88px; text-align:right; }
+[data-slot="brand"] .eyebrow { font-weight:700; font-size:28px; line-height:.95; letter-spacing:-.04em; text-transform:uppercase; }
+[data-slot="brand"] .credit { font-size:16px; line-height:1.35; margin-top:10px; }
+
+/* Bookend giant type */
+.giant { font-weight:700; text-transform:lowercase; letter-spacing:-.06em; line-height:.9; white-space:nowrap; }
+
+svg.ink { position:absolute; overflow:visible; }
+svg.ink path, svg.ink line, svg.ink ellipse { fill:none; stroke:var(--ink); stroke-linecap:round; stroke-linejoin:round; }

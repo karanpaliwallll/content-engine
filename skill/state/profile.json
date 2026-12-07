@@ -1,0 +1,20 @@
+{
+  "_about": "The deck owner's fixed identity. Read it in every run; only ask for it when it is missing. In the SaaS this becomes the user's brand-kit settings.",
+  "owner": "Karan Paliwal",
+  "brand_block": {
+    "eyebrow": "Automated Infrastructure",
+    "credit": "Designed & Architected by",
+    "name": "Karan Paliwal",
+    "placement": "top-right, right-aligned, on the cover and the closing page only",
+    "style": "eyebrow in the deck's display font, bold, caps, 2 lines (AUTOMATED / INFRASTRUCTURE); credit + name in the text font, regular, 2 lines"
+  },
+  "inner_page_header": "none (no owner name on inner pages; section tag + folio + kicker only)",
+  "closing": {
+    "title": "THANK YOU.",
+    "ending_line": "one concise sentence: the deck's thesis, no question, no CTA"
+  },
+  "visual_preference": "mix page types: some text-only, some tabular/structured, 1-2 illustrated infographics where the topic needs them (references/infographics.md). Real screenshots only when the user supplies them.",
+  "contact": "linkedin.com/in/karanpaliwalll",
+  "voice": "default (references/voice-guide.md)",
+  "page_count": "exactly 6 pages: cover + 4 content pages + THANK YOU. Never more."
+}

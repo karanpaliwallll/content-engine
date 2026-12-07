@@ -1,0 +1,33 @@
+/* B · PIXEL DESK
+   Display: Pixelify Sans 700 · Text: Hanken Grotesk · Notes: Patrick Hand
+   Palette: ground #eeede6 (graph paper) · ink #141414 · mustard #f2c230 · white #ffffff
+   Signature: every visual is a little OS window (mustard title bar, three dots, hard ink shadow);
+              dashed right-angle connectors; a mustard block behind the key word. */
+:root {
+  --ground:#eeede6; --ink:#141414; --accent:#f2c230;
+  --display:'Pixelify Sans', sans-serif; --text:'Hanken Grotesk', sans-serif; --hand:'Patrick Hand', cursive;
+  --dw:700; --title-size:250px; --title-lh:.9; --brand-size:26px;
+  --head-size:84px; --head-lh:.98; --hand-size:21px; --kicker-size:24px; --kickc:#141414;
+  --card:#ffffff; --cardink:#141414; --hot:#141414; --hotink:#ffffff; --hotk:#f2c230;
+  --line:#141414; --lw:3px; --dash:8 6; --mk:url(#mkB); --wobble:none; --lblc:#141414; --handc:#141414;
+  --numbg:#f2c230; --numink:#141414; --numr:0;
+  --you-bg:#f2c230; --you-ink:#141414; --agent-bg:#ffffff; --msg-border:2px solid #141414; --msgr:0;
+  --row-h:156px; --p2-size:130px; --pv-size:24px; --p2-lh:1; --big-head:150px; --close-size:330px; --close-lh:.9; --q-size:30px; --now-bg:#f2c230; --now-ink:#141414;
+  --thbg:#f2c230; --think:#141414; --rule:2px solid #141414; --td-hand:21px; --rule-soft:2px solid #141414;
+}
+.page { background-image: linear-gradient(rgba(20,20,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(20,20,20,.07) 1px, transparent 1px); background-size:32px 32px; }
+.only-b { display:block; }
+
+[data-slot="tag"] { background:var(--ink); color:var(--accent); border-radius:999px; }
+
+.box, .chat { border:2px solid var(--ink); box-shadow:5px 5px 0 var(--ink); }
+.box .bar, .chat .bar { left:0; right:0; top:0; height:26px; border-bottom:2px solid var(--ink); background:var(--accent); display:flex; align-items:center; gap:6px; padding:0 9px; font: 700 12px/1 var(--text); letter-spacing:.06em; }
+.chat .bar { height:32px; gap:7px; padding:0 12px; }
+.bar i { width:9px; height:9px; border:2px solid var(--ink); border-radius:50%; background:#fff; display:block; flex:none; }
+.bar em { font-style:normal; margin-left:8px; }
+.box.hot .bar { background:#fff; }
+.tbl { border:2px solid var(--ink); box-shadow:5px 5px 0 var(--ink); }
+
+.hl { position:absolute; background:var(--accent); }
+.pill { position:absolute; background:var(--ink); color:var(--accent); font: 700 13px/1 var(--text); letter-spacing:.14em; text-transform:uppercase; padding:9px 14px; border-radius:999px; }
+.frame { position:absolute; border:2px dashed var(--ink); background:rgba(242,194,48,.16); }

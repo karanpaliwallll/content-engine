@@ -1,0 +1,9 @@
+{
+  "name": "content-engine-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Render and helper scripts for the content-engine skill",
+  "dependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

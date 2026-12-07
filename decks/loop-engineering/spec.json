@@ -1,0 +1,110 @@
+{
+  "slug": "loop-engineering",
+  "case": 2,
+  "source": "deck.src.html (shared content) → build.mjs → <theme>/deck.html; full copy in copy.md",
+  "reference": "Pinterest pin 1046312925949753467 (style DNA only: ruled/grid paper, pixel display, marker notes, stickies, tape)",
+  "directions": [
+    {
+      "name": "Pixel Desk",
+      "folder": "pixel-desk",
+      "display": "Pixelify Sans",
+      "text": "Hanken Grotesk",
+      "hand": "Patrick Hand",
+      "palette": {
+        "ground": "#eeede6",
+        "ink": "#141414",
+        "accent": "#f2c230",
+        "card": "#ffffff"
+      },
+      "signature": "OS-window boxes with mustard title bars and hard shadows; dashed right-angle connectors; mustard block behind key word"
+    },
+    {
+      "name": "Marker Board",
+      "folder": "marker-board",
+      "display": "Big Shoulders Display",
+      "text": "Familjen Grotesk",
+      "hand": "Caveat",
+      "palette": {
+        "ground": "#2443d0",
+        "ink": "#f7f2e4",
+        "accent": "#ffd84a",
+        "card": "#f7f2e4"
+      },
+      "signature": "taped cream cards on cobalt, yellow hand-drawn marker arrows and loop circle"
+    }
+  ],
+  "sources": [
+    "https://addyosmani.com/blog/loop-engineering",
+    "https://www.ibm.com/think/topics/loop-engineering",
+    "https://www.aibuilderclub.com/blog/loop-engineering-addy-osmani (secondary)"
+  ],
+  "images": "none; all visuals are inline SVG/HTML drawn in palette",
+  "pages": [
+    {
+      "n": 1,
+      "section": "cover",
+      "slots": {
+        "title": "LOOP ENGINEERING",
+        "marker": "explainer",
+        "subtitle": "How builders stopped typing every prompt and started designing the systems that prompt their agents.",
+        "brand": "profile"
+      }
+    },
+    {
+      "n": 2,
+      "section": "problem",
+      "kind": "illustrated",
+      "slots": {
+        "tag": "01 // STILL TYPING",
+        "headline": "Right now, you are the loop.",
+        "visual-1": "illustrative chat mock, every turn starts with you",
+        "kicker": "The agent is fast. You are the bottleneck."
+      }
+    },
+    {
+      "n": 3,
+      "section": "definition",
+      "kind": "structured: cycle",
+      "slots": {
+        "tag": "02 // THE DEFINITION",
+        "headline": "A loop is a goal with a stop rule.",
+        "visual-1": "goal → action → observation → adjustment, stop rule at centre",
+        "kicker": "No stop rule, no loop. Just a costly while(true).",
+        "body": "Prompt engineering asked what to say. Context engineering asked what the model sees. Loop engineering asks who does the prompting. You set the purpose once, and the agent acts, gets checked and adjusts until a condition you can verify is true."
+      }
+    },
+    {
+      "n": 4,
+      "section": "anatomy",
+      "kind": "illustrated: system map",
+      "slots": {
+        "tag": "03 // ANATOMY",
+        "headline": "Five parts and a memory.",
+        "visual-1": "automation, worktree (maker/checker), skills, connectors, state; inline SVG icons drawn in palette",
+        "kicker": "Skip the state file and every run starts from zero."
+      }
+    },
+    {
+      "n": 5,
+      "section": "limits",
+      "kind": "structured: table",
+      "slots": {
+        "tag": "04 // WHAT IT WON’T DO",
+        "headline": "“Done” is a claim, not a proof.",
+        "visual-1": "5-row table: still on you / what slips / what you keep doing",
+        "kicker": "Automate the work. Keep the judgment."
+      }
+    },
+    {
+      "n": 6,
+      "section": "closing",
+      "slots": {
+        "title": "THANK YOU.",
+        "ending": "Stop prompting the agent. Design the loop that does.",
+        "brand": "profile"
+      }
+    }
+  ],
+  "caption": "caption.md",
+  "page_count": 6
+}

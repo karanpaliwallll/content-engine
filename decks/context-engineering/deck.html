@@ -1,0 +1,325 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Context Engineering — field notes no. 01</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap"><link rel="stylesheet" href="file:///C:/Users/draco/.claude/skills/content-engine/assets/base.css">
+<link rel="stylesheet" href="design.css">
+<script src="file:///C:/Users/draco/.claude/skills/content-engine/assets/fit.js"></script>
+<style>
+  /* ---------- 1 cover (bookend) ---------- */
+  .p1 [data-slot="title"] { left:36px; top:156px; width:1410px; font-size:226px; }
+  .p1 .scribble { left:6px; top:160px; width:960px; height:250px; }
+  .p1 .marker { position:absolute; left:72px; bottom:172px; font-size:13px; font-weight:700; }
+  .p1 [data-slot="subtitle"] { left:72px; bottom:84px; width:640px; font-size:19px; line-height:1.5; }
+
+  /* ---------- 8 closing (bookend) ---------- */
+  .p8 [data-slot="title"] { left:-14px; top:64px; width:1400px; font-size:340px; line-height:.76; white-space:pre; }
+  .p8 [data-slot="ending"] { left:72px; bottom:64px; width:720px; font-size:19px; line-height:1.5; }
+  .p8 .contact { position:absolute; right:72px; bottom:66px; font-size:13px; }
+
+  /* ---------- 2 problem ---------- */
+  .p2 [data-slot="headline"] { left:72px; top:112px; width:690px; height:250px; font-size:76px; }
+  .p2 [data-slot="body"] { left:72px; top:410px; width:620px; }
+  .p2 [data-slot="visual-1"] { left:804px; top:104px; width:580px; height:580px; }
+  .p2 svg.ill { position:absolute; left:0; top:0; width:580px; height:580px; overflow:visible; }
+  .p2 svg.ill text { font-family:var(--mono); fill:var(--ink); }
+  .p2 svg.ill .lb { font-size:13px; }
+  .p2 svg.ill .lb.b { font-weight:700; }
+  .p2 .vfig { left:776px; top:684px; font-size:12px; }
+
+  /* ---------- 3 definition ---------- */
+  .p3 [data-slot="headline"] { left:72px; top:104px; width:690px; height:300px; font-size:70px; }
+  .p3 [data-slot="body"] { left:72px; top:440px; width:560px; }
+  .p3 [data-slot="visual-1"] { left:836px; top:120px; width:420px; }
+  .p3 .layer { height:72px; border:2px solid var(--ink); border-bottom:none; display:flex; justify-content:space-between; align-items:center; padding:0 18px; font-size:15px; font-weight:700; }
+  .p3 .layer:last-child { border-bottom:2px solid var(--ink); }
+  .p3 .layer em { font-style:normal; font-weight:400; font-size:12px; }
+  .p3 .layer.fill { background:var(--soft); }
+  .p3 .layer.ask { background:var(--ink); color:var(--paper); }
+  .p3 .brace { left:1270px; top:120px; width:28px; height:434px; }
+  .p3 .bigl { left:1314px; top:554px; font-size:15px; font-weight:700; }
+  .p3 .note { position:absolute; left:640px; top:494px; width:150px; font-size:13px; line-height:1.4; text-align:right; }
+  .p3 .arrow { left:792px; top:504px; width:40px; height:24px; }
+  .p3 .figc { left:836px; top:584px; }
+
+  /* ---------- 4 how context breaks ---------- */
+  .p4 [data-slot="headline"] { left:72px; top:96px; width:1120px; height:190px; font-size:84px; }
+  .p4 [data-slot="body"] { left:72px; top:318px; width:960px; }
+  .p4 .card { top:452px; width:306px; height:236px; border:2px solid var(--ink); padding:18px 18px 0; }
+  .p4 .card .num { font-size:44px; line-height:1; }
+  .p4 .card h3 { font-size:24px; font-weight:700; letter-spacing:-.03em; margin:10px 0 8px; }
+  .p4 .card p { font-size:14px; line-height:1.5; }
+  .p4 .card code { position:absolute; left:0; right:0; bottom:0; padding:10px 18px; background:var(--soft); font-family:var(--mono); font-size:12px; border-top:2px solid var(--ink); }
+  .p4 .rot { left:1404px; top:688px; font-size:30px; font-weight:700; letter-spacing:-.03em; }
+  .p4 .figc { left:72px; top:712px; }
+
+  /* ---------- 5 four moves ---------- */
+  .p5 [data-slot="headline"] { left:72px; top:96px; width:960px; height:210px; font-size:92px; }
+  .p5 [data-slot="body"] { left:1040px; top:112px; width:344px; }
+  .p5 .move { top:372px; width:276px; height:316px; }
+  .p5 .move .num { font-size:96px; line-height:.9; }
+  .p5 .move h3 { font-size:28px; font-weight:700; letter-spacing:-.03em; margin:18px 0 10px; }
+  .p5 .move p { font-size:15px; line-height:1.5; }
+  .p5 .move .eg { position:absolute; left:0; right:0; top:262px; font-size:12px; line-height:1.5; padding-top:10px; border-top:2px dashed var(--ink); }
+  .p5 .arw { top:420px; width:50px; height:30px; }
+  .p5 .figc { left:72px; top:716px; }
+
+  /* ---------- 6 where I use it ---------- */
+  .p6 [data-slot="headline"] { left:72px; top:96px; width:800px; height:230px; font-size:72px; }
+  .p6 [data-slot="body"] { left:916px; top:104px; width:468px; font-size:16px; }
+  .p6 .ladder { top:392px; width:600px; }
+  .p6 .ladder h3 { font-size:15px; font-weight:700; padding-bottom:12px; border-bottom:2px solid var(--ink); }
+  .p6 .ladder ol { position:relative; }
+  .p6 .ladder ol::before { content:''; position:absolute; left:19px; top:30px; bottom:30px; border-left:2px dashed var(--ink); }
+  .p6 .ladder li { position:relative; display:flex; align-items:center; gap:20px; height:60px; border-bottom:1px solid var(--soft); }
+  .p6 .ladder .n { background:var(--paper); }
+  .p6 .ladder .n.fill { background:var(--ink); }
+  .p6 .ladder .path { width:250px; flex:none; font-size:17px; font-weight:700; }
+  .p6 .ladder .when { font-size:14px; }
+  .p6 .key { position:absolute; left:72px; top:700px; display:flex; align-items:center; gap:28px; font-size:12px; }
+  .p6 .key span { display:flex; align-items:center; gap:10px; }
+  .p6 .key i { display:block; width:14px; height:14px; border:2px solid var(--ink); border-radius:50%; }
+  .p6 .key i.fill { background:var(--ink); }
+
+  /* ---------- 7 principles ---------- */
+  .p7 [data-slot="headline"] { left:72px; top:104px; width:520px; height:250px; font-size:80px; }
+  .p7 [data-slot="body"] { left:72px; top:390px; width:480px; }
+  .p7 [data-slot="list"] { left:660px; top:120px; width:724px; border:2px solid var(--ink); }
+  .p7 [data-slot="list"] .row { display:grid; grid-template-columns:300px 1fr; align-items:center; height:72px; border-top:2px solid var(--ink); }
+  .p7 [data-slot="list"] .row:nth-child(odd) { background:var(--soft); }
+  .p7 [data-slot="list"] .row.head { height:44px; border-top:none; background:var(--ink); color:var(--paper); font-size:12px; font-weight:700; }
+  .p7 [data-slot="list"] .row > span { padding:0 20px; }
+  .p7 [data-slot="list"] .row > span:first-child { font-size:14px; border-right:2px solid var(--ink); height:100%; display:flex; align-items:center; }
+  .p7 [data-slot="list"] .row.head > span:first-child { font-size:12px; border-right-color:var(--paper); }
+  .p7 [data-slot="list"] .row > span:last-child { font-size:17px; font-weight:700; letter-spacing:-.02em; }
+  .p7 [data-slot="list"] .row.head > span:last-child { font-size:12px; }
+  .p7 .figc { left:660px; top:552px; }
+</style>
+</head><body>
+
+<!-- shared ink: arrowhead + rough marker filter -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <marker id="ah" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L11 6 L1 11" fill="none" stroke="#2e2be0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <filter id="rough"><feTurbulence baseFrequency="0.02 0.3" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter>
+  </defs>
+</svg>
+
+<!-- 1 · COVER -->
+<section class="page p1" data-section="cover">
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <svg class="ink scribble" viewBox="0 0 960 250" aria-hidden="true">
+    <ellipse cx="480" cy="125" rx="455" ry="100" transform="rotate(-3 480 125)" stroke-width="3"/>
+    <path d="M60 170 C 10 80, 420 6, 920 60" stroke-width="2.5"/>
+  </svg>
+  <h1 class="giant" data-slot="title" data-bleed>context<br>engineering</h1>
+  <div class="marker">explainer · field notes no. 01</div>
+  <p data-slot="subtitle">Better AI results come from deciding what the model sees, not from how you phrase the ask.</p>
+</section>
+
+<!-- 2 · THE PROBLEM -->
+<section class="page p2" data-section="problem">
+  <div data-slot="tag">01 // the problem</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="52">your prompt was never the <span class="circ">problem.</span></h1>
+  <p class="body" data-slot="body">You paste the docs. You explain the project again. The chat gets long. Somewhere around message forty, the model forgets a decision, mixes up two versions of your plan, and answers with total confidence. So you rewrite the prompt. Add more detail. Paste more files. It gets worse, not better.</p>
+  <div data-slot="visual-1">
+    <!-- illustrated infographic: what the context window holds at message 41 (drawn, Case 2 illustration) -->
+    <svg class="ill" viewBox="0 0 580 580" role="img" aria-label="A context window at message 41: 8% free, a thin sliver for your ask, chat history, and the same docs pasted three times">
+      <defs>
+        <pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#2e2be0" stroke-width="2"/></pattern>
+        <clipPath id="cw"><rect x="41.5" y="33.5" width="317" height="517" rx="16.5"/></clipPath>
+        <g id="doc"><path d="M0 0 h30 l14 14 v46 h-44 z" fill="#fff" stroke="#2e2be0" stroke-width="2" stroke-linejoin="round"/><path d="M30 0 v14 h14" fill="none" stroke="#2e2be0" stroke-width="2" stroke-linejoin="round"/><path d="M8 26 h28 M8 35 h22 M8 44 h26" stroke="#2e2be0" stroke-width="2" stroke-linecap="round"/></g>
+      </defs>
+      <text class="lb b" x="40" y="18">context window · message 41</text>
+      <text class="lb b" x="360" y="18" text-anchor="end">92% full</text>
+      <g clip-path="url(#cw)">
+        <rect x="40" y="32" width="320" height="44" fill="url(#hatch)" opacity=".55"/>
+        <rect x="40" y="76" width="320" height="12" fill="#2e2be0"/>
+        <rect x="40" y="88" width="320" height="212" fill="#e9e8fc"/>
+      </g>
+      <!-- chat history: you (filled) and the model (outlined), alternating -->
+      <g stroke-linecap="round">
+        <rect x="188" y="104" width="150" height="28" rx="10" fill="#2e2be0"/><path d="M204 118 h70 M284 118 h36" stroke="#fff" stroke-width="2.5"/>
+        <rect x="62" y="142" width="150" height="28" rx="10" fill="#fff" stroke="#2e2be0" stroke-width="2"/><path d="M78 156 h84 M172 156 h22" stroke="#2e2be0" stroke-width="2.5"/>
+        <rect x="188" y="180" width="150" height="28" rx="10" fill="#2e2be0"/><path d="M204 194 h40 M254 194 h66" stroke="#fff" stroke-width="2.5"/>
+        <rect x="62" y="218" width="150" height="28" rx="10" fill="#fff" stroke="#2e2be0" stroke-width="2"/><path d="M78 232 h56 M144 232 h50" stroke="#2e2be0" stroke-width="2.5"/>
+        <rect x="188" y="256" width="150" height="28" rx="10" fill="#2e2be0"/><path d="M204 270 h88 M302 270 h18" stroke="#fff" stroke-width="2.5"/>
+      </g>
+      <line x1="40" y1="300" x2="360" y2="300" stroke="#2e2be0" stroke-width="2"/>
+      <!-- the same five docs, pasted three times -->
+      <use href="#doc" x="62" y="318"/><use href="#doc" x="120" y="318"/><use href="#doc" x="178" y="318"/><use href="#doc" x="236" y="318"/><use href="#doc" x="294" y="318"/>
+      <use href="#doc" x="62" y="396"/><use href="#doc" x="120" y="396"/><use href="#doc" x="178" y="396"/><use href="#doc" x="236" y="396"/><use href="#doc" x="294" y="396"/>
+      <use href="#doc" x="62" y="474"/><use href="#doc" x="120" y="474"/><use href="#doc" x="178" y="474"/><use href="#doc" x="236" y="474"/><use href="#doc" x="294" y="474"/>
+      <rect x="40" y="32" width="320" height="520" rx="18" fill="none" stroke="#2e2be0" stroke-width="3"/>
+      <!-- labels, each with a short leader from the window edge -->
+      <g stroke="#2e2be0" stroke-width="2" stroke-linecap="round">
+        <line x1="366" y1="54" x2="380" y2="54"/><line x1="366" y1="82" x2="380" y2="82"/>
+        <line x1="366" y1="194" x2="380" y2="194"/><line x1="366" y1="425" x2="380" y2="425"/>
+      </g>
+      <text class="lb" x="388" y="58">8% left</text>
+      <text class="lb b" x="388" y="86">your actual ask</text><text class="lb" x="388" y="103">38 tokens</text>
+      <text class="lb b" x="388" y="190">chat history</text><text class="lb" x="388" y="207">41 messages</text>
+      <text class="lb b" x="388" y="421">the same docs,</text><text class="lb" x="388" y="438">pasted 3 times</text>
+      <!-- what comes back -->
+      <path d="M396 470 h168 a10 10 0 0 1 10 10 v54 a10 10 0 0 1 -10 10 h-168 a10 10 0 0 1 -10 -10 v-18 l-14 -8 l14 -6 v-22 a10 10 0 0 1 10 -10 z" fill="#fff" stroke="#2e2be0" stroke-width="2" stroke-linejoin="round"/>
+      <text class="lb b" x="400" y="494">the model:</text>
+      <text class="lb" x="400" y="513">since your app uses</text>
+      <text class="lb" x="400" y="531">mongodb…</text>
+      <text class="lb" x="400" y="572">(it's postgres.)</text>
+    </svg>
+  </div>
+  <div class="vert vfig">fig. 01 — the window at message 41</div>
+  <div class="folio">02 / 08</div>
+  <div data-slot="kicker">More words in. Less signal out.</div>
+</section>
+
+<!-- 3 · THE DEFINITION -->
+<section class="page p3" data-section="definition">
+  <div data-slot="tag">02 // the definition</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="48">context engineering is <span class="circ">not</span> prompt engineering.</h1>
+  <p class="body" data-slot="body">A prompt is the one line you write. Context is everything the model sees when it answers: the instructions, the tools it can call, what it remembers, the documents you pulled in, the conversation so far, and then your ask. Prompt engineering polishes the last line. Context engineering designs the whole window, for every step.</p>
+  <div class="stack" data-slot="visual-1">
+    <div class="layer">system instructions <em>the rules</em></div>
+    <div class="layer fill">tool definitions <em>what it can do</em></div>
+    <div class="layer">memory <em>what it keeps</em></div>
+    <div class="layer fill">retrieved documents <em>what it needs</em></div>
+    <div class="layer">conversation history <em>what happened</em></div>
+    <div class="layer ask">your ask <em>the prompt</em></div>
+  </div>
+  <svg class="ink brace" viewBox="0 0 28 434" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M4 3 C 16 3, 14 14, 14 40 L 14 196 C 14 210, 18 216, 25 217 C 18 218, 14 224, 14 238 L 14 394 C 14 420, 16 431, 4 431" stroke-width="2.5"/>
+  </svg>
+  <div class="vert bigl">context engineering: all six</div>
+  <div class="note">the only line prompt engineering touches</div>
+  <svg class="ink arrow" viewBox="0 0 40 24" aria-hidden="true">
+    <path d="M2 12 C 14 6, 24 8, 34 12" stroke-width="2.5" marker-end="url(#ah)"/>
+  </svg>
+  <div class="fig figc">fig. 02 — anatomy of a context window</div>
+  <div class="folio">03 / 08</div>
+  <div data-slot="kicker">The prompt is a line. The context is the page.</div>
+</section>
+
+<!-- 4 · HOW CONTEXT BREAKS -->
+<section class="page p4" data-section="failures">
+  <div data-slot="tag">03 // how context breaks</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="56">more context is <span class="circ">not</span> better context.</h1>
+  <p class="body" data-slot="body">Bigger windows did not fix this. Models get worse as the context grows longer and noisier; people call it context rot. And it breaks in four predictable ways.</p>
+  <div class="card" data-slot="card-1" data-solid="card-1" style="left:72px">
+    <div class="num thin">01</div><h3>poisoning</h3>
+    <p>A wrong fact gets in, and every later answer builds on it.</p>
+    <code>&gt; db: mongodb  (it's postgres)</code>
+  </div>
+  <div class="card" data-slot="card-2" data-solid="card-2" style="left:394px">
+    <div class="num thin">02</div><h3>distraction</h3>
+    <p>The history gets so long the model leans on it instead of thinking.</p>
+    <code>&gt; message 1 of 214</code>
+  </div>
+  <div class="card" data-slot="card-3" data-solid="card-3" style="left:716px">
+    <div class="num thin">03</div><h3>confusion</h3>
+    <p>Irrelevant docs and tools sit in the window, and get used anyway.</p>
+    <code>&gt; 38 tools loaded, 2 needed</code>
+  </div>
+  <div class="card" data-slot="card-4" data-solid="card-4" style="left:1038px">
+    <div class="num thin">04</div><h3>clash</h3>
+    <p>Two parts of the context disagree, and the model has to guess.</p>
+    <code>&gt; spec v1: X · spec v2: Y</code>
+  </div>
+  <div class="vert rot" aria-hidden="true">context rot</div>
+  <div class="fig figc">fig. 03 — failure modes, after Drew Breunig</div>
+  <div class="folio">04 / 08</div>
+  <div data-slot="kicker">Every failure is something the model was shown.</div>
+</section>
+
+<!-- 5 · THE FOUR MOVES -->
+<section class="page p5" data-section="how-it-works">
+  <div data-slot="tag">04 // the four moves</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="60">write. select. <span class="mark">compress.</span> isolate.</h1>
+  <p class="body" data-slot="body">Each failure has a fix. None of them is a better prompt. They are decisions about what goes into the window, and what stays out.</p>
+  <div class="move" data-slot="move-1" style="left:72px">
+    <div class="num thin">01</div><h3>write</h3>
+    <p>Save what matters outside the window so it outlives the chat.</p>
+    <div class="eg">e.g. status files, memory notes, scratchpads</div>
+  </div>
+  <svg class="ink arw" style="left:356px" viewBox="0 0 50 30" aria-hidden="true"><path d="M4 20 C 18 6, 32 6, 44 14" stroke-width="2.5" marker-end="url(#ah)"/></svg>
+  <div class="move" data-slot="move-2" style="left:420px">
+    <div class="num thin">02</div><h3>select</h3>
+    <p>Pull in only what this step needs, when it needs it.</p>
+    <div class="eg">e.g. retrieval, reading one file on demand</div>
+  </div>
+  <svg class="ink arw" style="left:704px" viewBox="0 0 50 30" aria-hidden="true"><path d="M4 20 C 18 6, 32 6, 44 14" stroke-width="2.5" marker-end="url(#ah)"/></svg>
+  <div class="move" data-slot="move-3" style="left:768px">
+    <div class="num thin">03</div><h3>compress</h3>
+    <p>Summarize old turns. Trim tool output to what was learned.</p>
+    <div class="eg">e.g. session summaries, trimmed logs</div>
+  </div>
+  <svg class="ink arw" style="left:1052px" viewBox="0 0 50 30" aria-hidden="true"><path d="M4 20 C 18 6, 32 6, 44 14" stroke-width="2.5" marker-end="url(#ah)"/></svg>
+  <div class="move" data-slot="move-4" style="left:1108px">
+    <div class="num thin">04</div><h3>isolate</h3>
+    <p>Split the work so each agent gets its own clean window.</p>
+    <div class="eg">e.g. sub-agents, separate threads</div>
+  </div>
+  <div class="fig figc">fig. 04 — after Lance Martin's write / select / compress / isolate</div>
+  <div class="folio">05 / 08</div>
+  <div data-slot="kicker">Curate the window. Don't fill it.</div>
+</section>
+
+<!-- 6 · WHERE I USE IT -->
+<section class="page p6" data-section="in-practice">
+  <div data-slot="tag">05 // where i use it</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="48">i've been doing this without the <span class="circ">name.</span></h1>
+  <p class="body" data-slot="body">Two of my builds are context engineering. My AI-OS has an agent read the project status and the active handoff first, and open old sessions only when a question needs them. Skills work the same way: the agent sees a name and a description, opens SKILL.md only if the task matches, and loads references only when needed.</p>
+  <div class="ladder" data-slot="visual-1" style="left:72px">
+    <h3>my ai-os vault · load order</h3>
+    <ol>
+      <li><span class="n fill" data-solid="a1">1</span><span class="path">status.md</span><span class="when">the current truth</span></li>
+      <li><span class="n fill" data-solid="a2">2</span><span class="path">Sessions/active</span><span class="when">the last handoff</span></li>
+      <li><span class="n" data-solid="a3">3</span><span class="path">Context/memory.md</span><span class="when">durable facts</span></li>
+      <li><span class="n" data-solid="a4">4</span><span class="path">Sessions/YYYY/MM</span><span class="when">only if a question needs it</span></li>
+    </ol>
+  </div>
+  <div class="ladder" data-slot="visual-2" style="left:784px">
+    <h3>a claude skill · load order</h3>
+    <ol>
+      <li><span class="n fill" data-solid="b1">1</span><span class="path">name + description</span><span class="when">always in view</span></li>
+      <li><span class="n" data-solid="b2">2</span><span class="path">SKILL.md</span><span class="when">if the task matches</span></li>
+      <li><span class="n" data-solid="b3">3</span><span class="path">references/</span><span class="when">when a step needs one</span></li>
+      <li><span class="n" data-solid="b4">4</span><span class="path">scripts/</span><span class="when">run, rarely read</span></li>
+    </ol>
+  </div>
+  <div class="key"><span>fig. 05 — load order, from two of my own builds</span><span><i class="fill"></i>loaded at the start</span><span><i></i>opened only when needed</span></div>
+  <div class="folio">06 / 08</div>
+  <div data-slot="kicker">Select first. Load later.</div>
+</section>
+
+<!-- 7 · PRINCIPLES -->
+<section class="page p7" data-section="principles">
+  <div data-slot="tag">06 // principles</div>
+  <h1 class="hl" data-slot="headline" data-fit data-fit-min="56">rules i now <span class="mark">build by.</span></h1>
+  <p class="body" data-slot="body">Five habits that came out of this. Each one swaps a reflex for a decision about what the model sees.</p>
+  <div data-slot="list">
+    <div class="row head"><span>INSTEAD OF</span><span>DO THIS</span></div>
+    <div class="row"><span>pasting everything up front</span><span>load the current truth first.</span></div>
+    <div class="row"><span>preloading every doc</span><span>retrieve when a step needs it.</span></div>
+    <div class="row"><span>saving raw transcripts</span><span>summarize before you save.</span></div>
+    <div class="row"><span>one agent doing it all</span><span>one agent, one clean window.</span></div>
+    <div class="row"><span>rewriting the prompt again</span><span>fix the context first.</span></div>
+  </div>
+  <div class="fig figc">fig. 06 — the swap</div>
+  <div class="folio">07 / 08</div>
+  <div data-slot="kicker">The window is a budget. Spend it on purpose.</div>
+</section>
+
+<!-- 8 · THANK YOU (bookend) -->
+<section class="page p8" data-section="closing">
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 class="giant" data-slot="title" data-bleed>thank
+    you.</h1>
+  <p data-slot="ending">The model is not the bottleneck. What it sees is.</p>
+  <div class="contact">linkedin.com/in/karanpaliwalll</div>
+</section>
+
+
+</body></html>

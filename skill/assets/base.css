@@ -1,0 +1,29 @@
+/* content-engine base: page geometry only. Every look comes from the deck's own design system. */
+@page { size: 1456px 816px; margin: 0; }
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { -webkit-print-color-adjust: exact; print-color-adjust: exact; text-rendering: geometricPrecision; }
+
+.page {
+  position: relative;
+  width: 1456px;
+  height: 816px;
+  overflow: hidden;
+  break-after: page;
+  page-break-after: always;
+}
+.page:last-child { break-after: auto; page-break-after: auto; }
+
+/* On screen, stack pages with a gap so the file can be previewed in a browser. */
+@media screen {
+  body { background: #777; padding: 32px 0; }
+  .page { margin: 0 auto 32px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+}
+
+/* Safe area: 72px side margins, 56px top/bottom. Use it unless the design deliberately bleeds. */
+.safe { position: absolute; inset: 56px 72px; }
+
+/* Slots are positioned boxes. Give text slots a width (and a height when they must not grow). */
+[data-slot] { position: absolute; }
+[data-slot] img { display: block; max-width: 100%; }

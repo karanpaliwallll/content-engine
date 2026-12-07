@@ -1,0 +1,16 @@
+{
+  "input": "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\deck.html",
+  "pageCount": 6,
+  "problems": [],
+  "badFonts": [],
+  "failedRequests": [],
+  "outputs": [
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-01.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-02.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-03.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-04.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-05.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\pages\\page-06.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\pixel-desk\\deck.pdf"
+  ]
+}

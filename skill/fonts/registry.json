@@ -1,0 +1,909 @@
+{
+  "_about": "Curated free-license font pool for content-engine. role: display = headlines, text = body copy, mono = code/labels. vibe tags feed scripts/suggest.mjs. Run scripts/fonts-check.mjs after editing to confirm every CSS URL loads.",
+  "_licenses": {
+    "OFL": "SIL Open Font License 1.1: free for commercial use, embedding in PDFs allowed.",
+    "Apache-2.0": "Apache License 2.0: free for commercial use.",
+    "ITF-FFL": "Indian Type Foundry Free Font License (Fontshare): free for personal and commercial use. Re-check terms before bundling in the SaaS."
+  },
+  "banned_display": [
+    "Inter",
+    "Roboto",
+    "Arial",
+    "Helvetica",
+    "Open Sans",
+    "Lato",
+    "Montserrat",
+    "Poppins"
+  ],
+  "fonts": [
+    {
+      "family": "Anton",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Anton&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed",
+        "loud",
+        "poster",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Bebas Neue",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed",
+        "poster",
+        "clean"
+      ]
+    },
+    {
+      "family": "League Gothic",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=League+Gothic&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed",
+        "vintage",
+        "poster"
+      ]
+    },
+    {
+      "family": "Six Caps",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Six+Caps&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "ultra-condensed",
+        "fashion",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Big Shoulders Display",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100..900&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed",
+        "industrial",
+        "civic"
+      ]
+    },
+    {
+      "family": "Archivo Black",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "heavy",
+        "grotesk",
+        "brutalist"
+      ]
+    },
+    {
+      "family": "Archivo",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "neutral",
+        "technical"
+      ]
+    },
+    {
+      "family": "Bricolage Grotesque",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200..800&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "quirky",
+        "grotesk",
+        "friendly",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Syne",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "art-school",
+        "wide",
+        "experimental"
+      ]
+    },
+    {
+      "family": "Unbounded",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "wide",
+        "futuristic",
+        "crypto",
+        "loud"
+      ]
+    },
+    {
+      "family": "Climate Crisis",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "heavy",
+        "statement",
+        "activist"
+      ]
+    },
+    {
+      "family": "Dela Gothic One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "heavy",
+        "japanese-poster",
+        "chunky"
+      ]
+    },
+    {
+      "family": "Rubik Mono One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Rubik+Mono+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "geometric",
+        "arcade",
+        "chunky"
+      ]
+    },
+    {
+      "family": "Bungee",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bungee&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "signage",
+        "urban",
+        "playful"
+      ]
+    },
+    {
+      "family": "Staatliches",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Staatliches&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "stencil-ish",
+        "constructivist",
+        "poster"
+      ]
+    },
+    {
+      "family": "Black Ops One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "stencil",
+        "military",
+        "industrial"
+      ]
+    },
+    {
+      "family": "Bowlby One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bowlby+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "heavy",
+        "retro",
+        "playful"
+      ]
+    },
+    {
+      "family": "Tilt Warp",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Tilt+Warp&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "3d",
+        "playful",
+        "retro"
+      ]
+    },
+    {
+      "family": "Bagel Fat One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "bubbly",
+        "y2k",
+        "playful"
+      ]
+    },
+    {
+      "family": "Shrikhand",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Shrikhand&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "retro",
+        "italic",
+        "70s"
+      ]
+    },
+    {
+      "family": "Monoton",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Monoton&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "neon",
+        "art-deco",
+        "retro"
+      ]
+    },
+    {
+      "family": "Major Mono Display",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Major+Mono+Display&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "mono",
+        "sci-fi",
+        "experimental"
+      ]
+    },
+    {
+      "family": "Silkscreen",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "pixel",
+        "8-bit",
+        "retro-computing"
+      ]
+    },
+    {
+      "family": "VT323",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=VT323&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "terminal",
+        "crt",
+        "retro-computing"
+      ]
+    },
+    {
+      "family": "Rubik Glitch",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "glitch",
+        "cyber",
+        "chaotic"
+      ]
+    },
+    {
+      "family": "Nabla",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Nabla&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "color-font",
+        "isometric",
+        "toy"
+      ]
+    },
+    {
+      "family": "Abril Fatface",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "didone",
+        "fashion",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Bodoni Moda",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "didone",
+        "luxury",
+        "magazine"
+      ]
+    },
+    {
+      "family": "DM Serif Display",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "serif",
+        "warm",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Instrument Serif",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed-serif",
+        "elegant",
+        "modern-editorial"
+      ]
+    },
+    {
+      "family": "Fraunces",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,100..900;1,100..900&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "soft-serif",
+        "wonky",
+        "warm"
+      ]
+    },
+    {
+      "family": "Gloock",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Gloock&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "high-contrast",
+        "serif",
+        "dramatic"
+      ]
+    },
+    {
+      "family": "Young Serif",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Young+Serif&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "serif",
+        "bookish",
+        "warm"
+      ]
+    },
+    {
+      "family": "Libre Caslon Display",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "classic",
+        "museum",
+        "literary"
+      ]
+    },
+    {
+      "family": "Rozha One",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Rozha+One&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "high-contrast",
+        "devanagari",
+        "dramatic"
+      ]
+    },
+    {
+      "family": "Cormorant Garamond",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "classic",
+        "literary",
+        "elegant"
+      ]
+    },
+    {
+      "family": "Space Grotesk",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "technical",
+        "grotesk",
+        "overused"
+      ]
+    },
+    {
+      "family": "Familjen Grotesk",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "swiss",
+        "quirky"
+      ]
+    },
+    {
+      "family": "Hanken Grotesk",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "neutral",
+        "clean"
+      ]
+    },
+    {
+      "family": "Schibsted Grotesk",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "news",
+        "grotesk",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "Darker Grotesque",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300..900&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "condensed",
+        "grotesk",
+        "sharp"
+      ]
+    },
+    {
+      "family": "Instrument Sans",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "neutral",
+        "modern",
+        "clean"
+      ]
+    },
+    {
+      "family": "Geist",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "neutral",
+        "developer",
+        "clean"
+      ]
+    },
+    {
+      "family": "Epilogue",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Epilogue:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "editorial",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "Chivo",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Chivo:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "news",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "Work Sans",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "neutral",
+        "friendly"
+      ]
+    },
+    {
+      "family": "Manrope",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "neutral",
+        "modern",
+        "product"
+      ]
+    },
+    {
+      "family": "Sora",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "geometric",
+        "tech",
+        "clean"
+      ]
+    },
+    {
+      "family": "Outfit",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "geometric",
+        "friendly"
+      ]
+    },
+    {
+      "family": "IBM Plex Sans",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "corporate",
+        "technical",
+        "engineered"
+      ]
+    },
+    {
+      "family": "IBM Plex Serif",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "serif",
+        "technical",
+        "report"
+      ]
+    },
+    {
+      "family": "JetBrains Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "code",
+        "developer"
+      ]
+    },
+    {
+      "family": "IBM Plex Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "code",
+        "engineered",
+        "report"
+      ]
+    },
+    {
+      "family": "Space Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "retro",
+        "quirky",
+        "code"
+      ]
+    },
+    {
+      "family": "Martian Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "wide",
+        "technical",
+        "sci-fi"
+      ]
+    },
+    {
+      "family": "Chivo Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@100..900&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "grotesk",
+        "code",
+        "sturdy"
+      ]
+    },
+    {
+      "family": "Geist Mono",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap",
+      "role": "mono",
+      "license": "OFL",
+      "vibe": [
+        "developer",
+        "clean",
+        "code"
+      ]
+    },
+    {
+      "family": "Clash Display",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "grotesk",
+        "sharp",
+        "startup-premium"
+      ]
+    },
+    {
+      "family": "Cabinet Grotesk",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@100,200,300,400,500,700,800,900&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "grotesk",
+        "quirky",
+        "editorial"
+      ]
+    },
+    {
+      "family": "Panchang",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=panchang@200,300,400,500,600,700,800&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "wide",
+        "extended",
+        "futuristic"
+      ]
+    },
+    {
+      "family": "Tanker",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=tanker@400&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "condensed",
+        "stencil-ish",
+        "poster"
+      ]
+    },
+    {
+      "family": "Boska",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=boska@200,300,400,500,700,900&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "serif",
+        "sharp",
+        "fashion"
+      ]
+    },
+    {
+      "family": "Zodiak",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=zodiak@100,300,400,700,800,900&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "serif",
+        "editorial",
+        "sharp"
+      ]
+    },
+    {
+      "family": "Gambetta",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=gambetta@300,400,500,600,700&display=swap",
+      "role": "text",
+      "license": "ITF-FFL",
+      "vibe": [
+        "serif",
+        "bookish",
+        "warm"
+      ]
+    },
+    {
+      "family": "Erode",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=erode@300,400,500,600,700&display=swap",
+      "role": "text",
+      "license": "ITF-FFL",
+      "vibe": [
+        "serif",
+        "sturdy",
+        "report"
+      ]
+    },
+    {
+      "family": "Chillax",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=chillax@200,300,400,500,600,700&display=swap",
+      "role": "display",
+      "license": "ITF-FFL",
+      "vibe": [
+        "rounded",
+        "friendly",
+        "soft"
+      ]
+    },
+    {
+      "family": "Satoshi",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap",
+      "role": "text",
+      "license": "ITF-FFL",
+      "vibe": [
+        "neutral",
+        "modern",
+        "product"
+      ]
+    },
+    {
+      "family": "General Sans",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=general-sans@200,300,400,500,600,700&display=swap",
+      "role": "text",
+      "license": "ITF-FFL",
+      "vibe": [
+        "neutral",
+        "grotesk",
+        "clean"
+      ]
+    },
+    {
+      "family": "Switzer",
+      "source": "fontshare",
+      "css": "https://api.fontshare.com/v2/css?f[]=switzer@100,200,300,400,500,600,700,800,900&display=swap",
+      "role": "text",
+      "license": "ITF-FFL",
+      "vibe": [
+        "swiss",
+        "neutral",
+        "grotesk"
+      ]
+    },
+    {
+      "family": "Jersey 10",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Jersey+10&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "pixel",
+        "condensed",
+        "bitmap",
+        "scrapbook"
+      ]
+    },
+    {
+      "family": "Pixelify Sans",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap",
+      "role": "display",
+      "license": "OFL",
+      "vibe": [
+        "pixel",
+        "friendly",
+        "retro-computing"
+      ]
+    },
+    {
+      "family": "Gochi Hand",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "handwritten",
+        "marker",
+        "scrapbook"
+      ]
+    },
+    {
+      "family": "Caveat",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "handwritten",
+        "notes",
+        "casual"
+      ]
+    },
+    {
+      "family": "Patrick Hand",
+      "source": "google",
+      "css": "https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap",
+      "role": "text",
+      "license": "OFL",
+      "vibe": [
+        "handwritten",
+        "print",
+        "friendly"
+      ]
+    }
+  ]
+}

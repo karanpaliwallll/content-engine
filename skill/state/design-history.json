@@ -1,0 +1,44 @@
+{
+  "_about": "Fonts, palettes and signature moves used in finished decks. scripts/suggest.mjs avoids the most recent entries. scripts/history.mjs appends a deck.",
+  "decks": [
+    {
+      "date": "2026-12-07",
+      "deck": "context-engineering",
+      "display": "Space Mono",
+      "text": "Space Mono",
+      "archetype": "lab notebook",
+      "signature": "hand-drawn ink scribbles and vertical labels",
+      "palette": [
+        "#ffffff",
+        "#2e2be0",
+        "#e9e8fc"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "deck": "loop-engineering-pixel-desk",
+      "display": "Pixelify Sans",
+      "text": "Hanken Grotesk",
+      "archetype": "pixel OS desktop",
+      "signature": "OS-window boxes with title bars and hard shadows",
+      "palette": [
+        "#eeede6",
+        "#141414",
+        "#f2c230"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "deck": "loop-engineering-marker-board",
+      "display": "Big Shoulders Display",
+      "text": "Familjen Grotesk",
+      "archetype": "marker board / taped notes",
+      "signature": "yellow hand-drawn marker arrows on cobalt",
+      "palette": [
+        "#2443d0",
+        "#f7f2e4",
+        "#ffd84a"
+      ]
+    }
+  ]
+}

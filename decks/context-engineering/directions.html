@@ -1,0 +1,128 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Context Engineering: direction specimens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@100..900&display=swap">
+<link rel="stylesheet" href="file:///C:/Users/draco/.claude/skills/content-engine/assets/base.css">
+<script src="file:///C:/Users/draco/.claude/skills/content-engine/assets/fit.js"></script>
+<style>
+  :root { --ink:#2e2be0; --paper:#ffffff; --soft:#e9e8fc; }
+  .page { background:var(--paper); color:var(--ink); }
+  .label { position:absolute; font-size:13px; line-height:1.35; }
+  .label b { font-weight:700; }
+  .year { position:absolute; left:150px; top:170px; font-size:96px; line-height:1; letter-spacing:-.02em; }
+  [data-slot="title"] { left:150px; top:270px; width:1200px; height:150px; font-size:118px; line-height:1.05; font-weight:700; letter-spacing:-.04em; white-space:nowrap; margin:0; }
+  .scribble { position:absolute; left:118px; top:250px; width:640px; height:190px; overflow:visible; }
+  .brush { position:absolute; left:96px; top:470px; width:1000px; height:22px; overflow:visible; }
+  .aside { position:absolute; left:960px; top:180px; width:390px; font-size:16px; line-height:1.4; font-weight:700; }
+  [data-slot="body"] { left:820px; top:540px; width:500px; font-size:17px; line-height:1.55; margin:0; }
+  .mock { position:absolute; left:150px; top:540px; width:520px; height:220px; border:2px solid var(--ink); }
+  .mock .bar { height:28px; border-bottom:2px solid var(--ink); display:flex; align-items:center; gap:8px; padding:0 10px; font-size:12px; }
+  .mock .bar i { width:9px; height:9px; border:2px solid var(--ink); border-radius:50%; display:block; }
+  .mock .rows { padding:12px 14px; font-size:13px; line-height:1.75; }
+  .mock .meter { position:absolute; left:14px; right:14px; bottom:14px; height:16px; border:2px solid var(--ink); }
+  .mock .meter span { position:absolute; inset:0 18% 0 0; background:var(--ink); }
+  .vert { position:absolute; left:112px; top:760px; transform:rotate(-90deg); transform-origin:left top; font-size:12px; white-space:nowrap; }
+  .meta { position:absolute; right:72px; bottom:44px; text-align:right; font-size:13px; line-height:1.5; }
+  .meta .name { font-weight:700; font-size:22px; }
+  .swatches { position:absolute; right:72px; top:44px; display:flex; gap:8px; }
+  .swatches span { width:60px; height:40px; border:2px solid var(--ink); font-size:10px; display:flex; align-items:flex-end; padding:4px; }
+
+  /* Font pairings */
+  .f-a { font-family:'Space Mono', monospace; }
+  .f-a .year { font-family:'Geist Mono', monospace; font-weight:200; }
+  .f-b { font-family:'JetBrains Mono', monospace; }
+  .f-b [data-slot="title"] { font-weight:800; letter-spacing:-.05em; }
+  .f-b .year { font-weight:100; }
+  .f-c { font-family:'Martian Mono', monospace; }
+  .f-c [data-slot="title"] { font-weight:700; letter-spacing:-.06em; font-size:100px; }
+  .f-c .year { font-weight:100; }
+  .f-c [data-slot="body"], .f-c .rows { font-size:15px; }
+</style>
+</head><body>
+
+<!-- A: Space Mono Bold + Geist Mono Thin -->
+<section class="page f-a" data-section="direction-a">
+  <div class="label" style="left:72px;top:44px"><b>Karan Paliwal</b></div>
+  <div class="label" style="left:150px;top:96px">field notes<br>no. 01</div>
+  <div class="swatches"><span style="background:#fff">#FFF</span><span style="background:#2e2be0;color:#fff">#2E2BE0</span><span style="background:#e9e8fc">#E9E8FC</span></div>
+  <div class="year">2026</div>
+  <svg class="scribble" viewBox="0 0 640 190" aria-hidden="true">
+    <g fill="none" stroke="#2e2be0" stroke-width="3" stroke-linecap="round">
+      <ellipse cx="320" cy="95" rx="300" ry="62" transform="rotate(-3 320 95)"/>
+      <ellipse cx="326" cy="98" rx="292" ry="56" transform="rotate(-1.5 320 95)" opacity=".8"/>
+      <path d="M40 120 C 10 60, 300 20, 600 52" opacity=".9"/>
+    </g>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="80">context engineering</h1>
+  <div class="aside">The prompt was never the problem. What the model sees is.</div>
+  <svg class="brush" viewBox="0 0 1000 22" preserveAspectRatio="none" aria-hidden="true">
+    <defs><filter id="rough-a"><feTurbulence baseFrequency="0.015 0.25" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+    <path d="M10 12 C 300 6, 700 16, 990 9" stroke="#2e2be0" stroke-width="11" fill="none" stroke-linecap="round" opacity=".92" filter="url(#rough-a)"/>
+  </svg>
+  <div class="mock"><div class="bar"><i></i><i></i><i></i>&nbsp;context_window.log</div>
+    <div class="rows">+ system: 1,200 tokens<br>+ pasted docs: 41,000 tokens<br>+ chat history: 63,000 tokens<br>+ your ask: 38 tokens</div>
+    <div class="meter"><span></span></div></div>
+  <div class="vert">fig. 01 — the context window</div>
+  <p data-slot="body">Most AI failures are not model failures. They are context failures: too much, too old, or the wrong thing at the wrong step.</p>
+  <div class="meta"><div class="name">A · Space Mono</div>Bold lowercase headlines · Geist Mono Thin numerals · Space Mono body</div>
+</section>
+
+<!-- B: JetBrains Mono ExtraBold + Thin -->
+<section class="page f-b" data-section="direction-b">
+  <div class="label" style="left:72px;top:44px"><b>Karan Paliwal</b></div>
+  <div class="label" style="left:150px;top:96px">field notes<br>no. 01</div>
+  <div class="swatches"><span style="background:#fff">#FFF</span><span style="background:#2e2be0;color:#fff">#2E2BE0</span><span style="background:#e9e8fc">#E9E8FC</span></div>
+  <div class="year">2026</div>
+  <svg class="scribble" viewBox="0 0 640 190" aria-hidden="true">
+    <g fill="none" stroke="#2e2be0" stroke-width="3" stroke-linecap="round">
+      <ellipse cx="320" cy="95" rx="300" ry="62" transform="rotate(-3 320 95)"/>
+      <ellipse cx="326" cy="98" rx="292" ry="56" transform="rotate(-1.5 320 95)" opacity=".8"/>
+      <path d="M40 120 C 10 60, 300 20, 600 52" opacity=".9"/>
+    </g>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="80">context engineering</h1>
+  <div class="aside">The prompt was never the problem. What the model sees is.</div>
+  <svg class="brush" viewBox="0 0 1000 22" preserveAspectRatio="none" aria-hidden="true">
+    <defs><filter id="rough-b"><feTurbulence baseFrequency="0.015 0.25" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+    <path d="M10 12 C 300 6, 700 16, 990 9" stroke="#2e2be0" stroke-width="11" fill="none" stroke-linecap="round" opacity=".92" filter="url(#rough-b)"/>
+  </svg>
+  <div class="mock"><div class="bar"><i></i><i></i><i></i>&nbsp;context_window.log</div>
+    <div class="rows">+ system: 1,200 tokens<br>+ pasted docs: 41,000 tokens<br>+ chat history: 63,000 tokens<br>+ your ask: 38 tokens</div>
+    <div class="meter"><span></span></div></div>
+  <div class="vert">fig. 01 — the context window</div>
+  <p data-slot="body">Most AI failures are not model failures. They are context failures: too much, too old, or the wrong thing at the wrong step.</p>
+  <div class="meta"><div class="name">B · JetBrains Mono</div>ExtraBold headlines · Thin numerals · Regular body (one family)</div>
+</section>
+
+<!-- C: Martian Mono (wide) -->
+<section class="page f-c" data-section="direction-c">
+  <div class="label" style="left:72px;top:44px"><b>Karan Paliwal</b></div>
+  <div class="label" style="left:150px;top:96px">field notes<br>no. 01</div>
+  <div class="swatches"><span style="background:#fff">#FFF</span><span style="background:#2e2be0;color:#fff">#2E2BE0</span><span style="background:#e9e8fc">#E9E8FC</span></div>
+  <div class="year">2026</div>
+  <svg class="scribble" viewBox="0 0 640 190" aria-hidden="true">
+    <g fill="none" stroke="#2e2be0" stroke-width="3" stroke-linecap="round">
+      <ellipse cx="320" cy="95" rx="300" ry="62" transform="rotate(-3 320 95)"/>
+      <ellipse cx="326" cy="98" rx="292" ry="56" transform="rotate(-1.5 320 95)" opacity=".8"/>
+      <path d="M40 120 C 10 60, 300 20, 600 52" opacity=".9"/>
+    </g>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="70">context engineering</h1>
+  <div class="aside">The prompt was never the problem. What the model sees is.</div>
+  <svg class="brush" viewBox="0 0 1000 22" preserveAspectRatio="none" aria-hidden="true">
+    <defs><filter id="rough-c"><feTurbulence baseFrequency="0.015 0.25" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="3"/></filter></defs>
+    <path d="M10 12 C 300 6, 700 16, 990 9" stroke="#2e2be0" stroke-width="11" fill="none" stroke-linecap="round" opacity=".92" filter="url(#rough-c)"/>
+  </svg>
+  <div class="mock"><div class="bar"><i></i><i></i><i></i>&nbsp;context_window.log</div>
+    <div class="rows">+ system: 1,200 tokens<br>+ pasted docs: 41,000 tokens<br>+ chat history: 63,000 tokens<br>+ your ask: 38 tokens</div>
+    <div class="meter"><span></span></div></div>
+  <div class="vert">fig. 01 — the context window</div>
+  <p data-slot="body">Most AI failures are not model failures. They are context failures: too much, too old, or the wrong thing at the wrong step.</p>
+  <div class="meta"><div class="name">C · Martian Mono</div>Wide, technical mono · Thin numerals · same family body</div>
+</section>
+
+</body></html>

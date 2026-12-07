@@ -1,0 +1,15 @@
+{
+  "input": "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions.html",
+  "pageCount": 6,
+  "problems": [],
+  "badFonts": [],
+  "failedRequests": [],
+  "outputs": [
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-01.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-02.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-03.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-04.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-05.png",
+    "C:\\Claude Code\\Content Engine\\decks\\loop-engineering\\directions\\pages\\page-06.png"
+  ]
+}

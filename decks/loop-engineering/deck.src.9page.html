@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Loop Engineering</title>
+{{FONTS}}
+<link rel="stylesheet" href="file:///C:/Users/draco/.claude/skills/content-engine/assets/base.css">
+<link rel="stylesheet" href="../deck.css">
+<link rel="stylesheet" href="design.css">
+<script src="file:///C:/Users/draco/.claude/skills/content-engine/assets/fit.js"></script>
+</head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <marker id="mkB" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#141414"/></marker>
+  <marker id="mkC" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M1.5 1 L8 5 L1.5 9" fill="none" stroke="#ffd84a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  <filter id="wobble" filterUnits="userSpaceOnUse" x="0" y="0" width="1456" height="816"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="4"/></filter>
+</defs></svg>
+
+<!-- ============ 1 · COVER ============ -->
+<section class="page p-cover" data-section="cover">
+  <div class="hl only-b" style="left:52px; top:150px; width:600px; height:205px;"></div>
+  <svg class="only-c" style="position:absolute; left:30px; top:118px; width:640px; height:330px; overflow:visible" viewBox="0 0 640 330">
+    <path d="M70 60 C 210 8, 520 10, 600 90 C 660 160, 600 290, 380 306 C 190 318, 40 280, 26 190 C 16 120, 90 64, 230 42" fill="none" stroke="#ffd84a" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="160" data-bleed>Loop<br>Engineering</h1>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <div class="pill only-b" data-slot="marker" style="left:72px; top:598px;">Explainer</div>
+  <div class="hand only-c" data-slot="marker" style="left:72px; top:590px; font-size:36px; font-weight:700;">an explainer</div>
+  <p data-slot="subtitle">How builders stopped typing every prompt and started designing the systems that prompt their agents.</p>
+</section>
+
+<!-- ============ 2 · 01 STILL TYPING (illustrated: chat mock) ============ -->
+<section class="page" data-section="problem">
+  <div data-slot="tag">01 // Still typing</div>
+  <h2 data-slot="headline" data-fit data-fit-min="60" style="left:72px; top:120px; width:560px; height:300px;">Right now, you are the loop.</h2>
+  <p data-slot="body" style="left:72px; top:450px; width:540px;">You open the agent. You type the task. You wait. You read the diff, paste the error back and type again. The agent is fast, but it only works while you sit there. Close the laptop and the work stops. You’re its scheduler, its reviewer and its memory.</p>
+  <div class="hand" data-slot="label-1" style="left:72px; top:654px; font-size:var(--q-size); line-height:1.25;">every turn starts with you</div>
+  <svg class="arrows"><path d="M440 676 C 560 686, 640 660, 704 612"/></svg>
+  <div class="chat tilt-r" data-slot="visual-1">
+    <div class="bar"><i></i><i></i><i></i><em>agent · one session</em></div>
+    <div class="msg you"><b>you</b>Fix the failing auth test.</div>
+    <div class="msg agent"><b>agent</b>Done. The test passes now.</div>
+    <div class="msg you"><b>you</b>Lint is failing. Here’s the output.</div>
+    <div class="msg agent"><b>agent</b>Fixed the lint errors.</div>
+    <div class="msg you"><b>you</b>Now the signup test fails.</div>
+    <div class="msg agent"><b>agent</b>Good catch. Fixing it now.</div>
+  </div>
+  <div class="figcap" style="left:716px; top:706px;">fig. 01: an illustrative session</div>
+  <div class="folio">02 / 09</div>
+  <p data-slot="kicker">The agent is fast. You are the bottleneck.</p>
+</section>
+
+<!-- ============ 3 · 02 THE THIRD SHIFT (text-led ladder) ============ -->
+<section class="page" data-section="why-now">
+  <div data-slot="tag">02 // The third shift</div>
+  <div data-slot="headline" class="rows">
+    <div class="row"><div class="word"><span>Prompt.</span></div><div class="q">“What should I say?”<small>You polish the ask.</small></div></div>
+    <div class="row"><div class="word"><span>Context.</span></div><div class="q">“What should it see?”<small>You curate the window.</small></div></div>
+    <div class="row now"><div class="word"><span>Loop.</span></div><div class="q">“Who does the prompting?”<small>A system you design.</small></div></div>
+  </div>
+  <p data-slot="body" style="left:72px; top:606px; width:880px;">Each shift moved the question up a level. Peter Steinberger, Boris Cherny and Addy Osmani put words to the third one in June 2026. It doesn’t replace the first two. A loop still runs on good prompts and clean context.</p>
+  <div class="folio">03 / 09</div>
+  <p data-slot="kicker">Each layer still sits on the one below.</p>
+</section>
+
+<!-- ============ 4 · 03 THE DEFINITION (structured: cycle) ============ -->
+<section class="page" data-section="definition">
+  <div data-slot="tag">03 // The definition</div>
+  <h2 data-slot="headline" data-fit data-fit-min="60" style="left:72px; top:120px; width:560px; height:330px;">A loop is a goal with a stop rule.</h2>
+  <p data-slot="body" style="left:72px; top:478px; width:540px;">You set the purpose once. The agent acts, something checks the result, the plan adjusts, and it goes again. It stops only when a condition you can verify is true.</p>
+  <div data-slot="list" style="left:72px; top:614px; width:600px;">
+    <div class="pairrow"><span class="lab">Never ends</span><span class="pv strike">“make the site faster”</span></div>
+    <div class="pairrow"><span class="lab on">Ends</span><span class="pv">“home page under 2s in the perf test”</span></div>
+  </div>
+  <svg class="arrows">
+    <path d="M1142 172 H1254 Q1284 172 1284 202 V336"/>
+    <path d="M1284 474 V608 Q1284 638 1254 638 H1146"/>
+    <path d="M938 638 H826 Q796 638 796 608 V478"/>
+    <path d="M796 338 V202 Q796 172 826 172 H936"/>
+  </svg>
+  <div class="box tilt-l" data-solid style="left:942px; top:108px; width:196px; height:128px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">Goal</div><div class="v">say what “done” looks like</div></div>
+  <div class="box tilt-r" data-solid style="left:1186px; top:342px; width:196px; height:128px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">Action</div><div class="v">agent edits, runs, calls tools</div></div>
+  <div class="box tilt-l" data-solid style="left:942px; top:574px; width:196px; height:128px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">Observation</div><div class="v">tests and a checker read it</div></div>
+  <div class="box tilt-r" data-solid style="left:698px; top:342px; width:196px; height:128px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">Adjustment</div><div class="v">fix the plan, go again</div></div>
+  <div class="box hot" data-solid style="left:912px; top:330px; width:256px; height:152px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">Stop when</div><div class="v" style="font-size:calc(var(--hand-size) + 3px)">all auth tests pass and lint is clean</div></div>
+  <div class="folio">04 / 09</div>
+  <p data-slot="kicker">No stop rule, no loop. Just a costly while(true).</p>
+</section>
+
+<!-- ============ 5 · 04 ANATOMY (illustrated: system map) ============ -->
+<section class="page p-anatomy" data-section="anatomy">
+  <div data-slot="tag">04 // Anatomy</div>
+  <h2 data-slot="headline" data-fit data-fit-min="56" style="left:72px; top:120px; width:400px; height:250px;">Five parts and a memory.</h2>
+  <p data-slot="body" style="left:72px; top:398px; width:400px; font-size:18px;">Take any working loop apart and the same pieces show up. Something starts it. Something keeps agents apart. Something tells them how this project works. Something connects them to real tools. One agent writes while another checks. And a file outside the chat remembers, because, as Osmani puts it, the agent forgets but the repo doesn’t.</p>
+
+  <svg class="arrows">
+    <path d="M1284 356 V112 Q1284 92 1264 92 H634 Q614 92 614 112 V354"/>
+    <path d="M708 422 H778"/>
+    <path d="M1118 422 H1178"/>
+    <path d="M1118 562 H1198"/>
+    <path d="M949 244 V270"/>
+    <path d="M899 424 V462"/>
+    <path d="M999 466 V428"/>
+  </svg>
+  <div class="lbl" style="left:892px; top:64px;">next run reads it</div>
+  <div class="lbl" style="left:714px; top:394px;">kicks off</div>
+  <div class="lbl" style="left:1126px; top:394px;">logs it</div>
+  <div class="lbl" style="left:1124px; top:534px;">opens PR</div>
+  <div class="lbl" style="left:961px; top:248px;">how we work here</div>
+
+  <div class="frame" style="left:784px; top:276px; width:330px; height:308px;"></div>
+  <div class="lbl" style="left:804px; top:290px; display:flex; align-items:center; gap:8px;"><svg class="ic" viewBox="0 0 18 18"><circle cx="5" cy="4" r="2"/><circle cx="5" cy="14" r="2"/><circle cx="13" cy="6" r="2"/><path d="M5 6v6M13 8c0 3-8 2-8 4"/></svg>Worktree · its own copy</div>
+  <div class="box" data-solid style="left:819px; top:322px; width:260px; height:98px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><path d="M3 15l1-4 8-8 3 3-8 8z"/></svg>Maker · sub-agent</div><div class="v">drafts the change</div></div>
+  <div class="lbl" style="left:911px; top:436px;">draft</div>
+  <div class="lbl" style="left:1011px; top:436px;">fix</div>
+  <div class="box" data-solid style="left:819px; top:470px; width:260px; height:98px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><path d="M3 9l4 4 8-9"/></svg>Checker · sub-agent</div><div class="v">reviews it against tests</div></div>
+
+  <div class="box tilt-l" data-solid style="left:524px; top:356px; width:180px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><circle cx="9" cy="9" r="7"/><path d="M9 5v4l3 2"/></svg>Automation</div><div class="v">a schedule or event starts it</div></div>
+  <div class="box tilt-r" data-solid style="left:839px; top:110px; width:220px; height:130px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><path d="M2 3h6l1 1 1-1h6v12h-6l-1 1-1-1H2z"/><path d="M9 4v12"/></svg>Skills</div><div class="v">how this project works</div></div>
+  <div class="box hot" data-solid style="left:1184px; top:356px; width:200px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><path d="M4 2h7l4 4v10H4z"/><path d="M11 2v4h4M7 10h5M7 13h5"/></svg>State</div><div class="v">what’s done, what’s next</div></div>
+  <div class="box tilt-r" data-solid style="left:1204px; top:520px; width:180px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k"><svg class="ic" viewBox="0 0 18 18"><path d="M6 2v4M12 2v4M4 6h10v3a5 5 0 0 1-10 0zM9 14v3"/></svg>Connectors</div><div class="v">tracker, DB, Slack</div></div>
+
+  <div class="folio">05 / 09</div>
+  <p data-slot="kicker">Skip the state file and every run starts from zero.</p>
+</section>
+
+<!-- ============ 6 · 05 ONE MORNING (structured: flow rail) ============ -->
+<section class="page" data-section="how-it-works">
+  <div data-slot="tag">05 // One morning</div>
+  <h2 data-slot="headline" data-fit data-fit-min="60" style="left:72px; top:116px; width:780px; height:200px;">A morning loop, step by step.</h2>
+  <p data-slot="body" style="left:904px; top:122px; width:480px;">This is the shape Addy Osmani says he keeps coming back to. Nobody types a prompt. A schedule starts it, a state file carries it, and a person only sees what the loop couldn’t finish.</p>
+  <svg class="arrows">
+    <path d="M356 416 H408"/><path d="M700 416 H752"/><path d="M1044 416 H1096"/>
+    <path d="M1244 486 V548"/>
+    <path d="M1100 622 H1048"/><path d="M756 622 H704"/><path d="M412 622 H360"/>
+  </svg>
+  <div data-slot="visual-1" style="left:72px; top:350px; width:1312px; height:338px;">
+  <div class="box" data-solid style="left:0; top:0; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">1 · Schedule</div><div class="v">fires every morning</div></div>
+  <div class="box" data-solid style="left:344px; top:0; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">2 · Triage skill</div><div class="v">reads CI failures, issues, commits</div></div>
+  <div class="box" data-solid style="left:688px; top:0; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">3 · State file</div><div class="v">findings written down</div></div>
+  <div class="box" data-solid style="left:1032px; top:0; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">4 · Worktree</div><div class="v">one per finding</div></div>
+  <div class="box" data-solid style="left:1032px; top:206px; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">5 · Maker</div><div class="v">drafts the fix</div></div>
+  <div class="box" data-solid style="left:688px; top:206px; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">6 · Checker</div><div class="v">reviews against skills and tests</div></div>
+  <div class="box" data-solid style="left:344px; top:206px; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">7 · Connector</div><div class="v">opens the PR, updates the ticket</div></div>
+  <div class="box hot" data-solid style="left:0; top:206px; width:280px; height:132px;"><div class="bar"><i></i><i></i><i></i></div><div class="k">8 · Triage inbox</div><div class="v">whatever’s left, for you</div></div>
+  </div>
+  <div class="folio">06 / 09</div>
+  <p data-slot="kicker">Nobody typed a prompt. Somebody designed the loop.</p>
+</section>
+
+<!-- ============ 7 · 06 WHAT IT WON'T DO (structured: table) ============ -->
+<section class="page" data-section="limits">
+  <div data-slot="tag">06 // What it won’t do</div>
+  <h2 data-slot="headline" data-fit data-fit-min="56" style="left:72px; top:116px; width:860px; height:170px;">“Done” is a claim, not a proof.</h2>
+  <p data-slot="body" style="left:1000px; top:122px; width:384px;">The loop moves the work. It doesn’t move the responsibility. These five stay yours, however good the loop gets.</p>
+  <table class="tbl" data-slot="visual-1">
+    <tr><th>Still on you</th><th>What slips</th><th>What you keep doing</th></tr>
+    <tr><td>Verification</td><td>A checker agent is still just an agent.</td><td>read the evidence, not the summary</td></tr>
+    <tr><td>Comprehension debt</td><td>Code ships faster than anyone understands it.</td><td>review what you’d have to debug</td></tr>
+    <tr><td>Intent debt</td><td>The reasons behind the system get lost.</td><td>write decisions into skills and agent docs</td></tr>
+    <tr><td>Cognitive surrender</td><td>You stop judging and start accepting.</td><td>keep the ship-or-block call yourself</td></tr>
+    <tr><td>Token cost</td><td>Failed attempts repeat on your bill.</td><td>cap iterations, stop when progress stalls</td></tr>
+  </table>
+  <div class="folio">07 / 09</div>
+  <p data-slot="kicker">Automate the work. Keep the judgment.</p>
+</section>
+
+<!-- ============ 8 · 07 WHERE TO START (text-led) ============ -->
+<section class="page" data-section="how-to-build">
+  <div data-slot="tag">07 // Where to start</div>
+  <h2 data-slot="headline" data-fit data-fit-min="70" style="left:72px; top:120px; width:620px; height:440px; font-size:var(--big-head);">Build it in this order.</h2>
+  <p data-slot="body" style="left:780px; top:126px; width:604px;">Don’t start with the schedule. A loop that runs on its own but forgets, guesses and grades its own homework just makes mistakes faster, overnight.</p>
+  <ol class="steps" data-slot="list">
+    <li><span class="num" data-solid>1</span>A state file the agent reads first</li>
+    <li><span class="num" data-solid>2</span>One skill for how this project works</li>
+    <li><span class="num" data-solid>3</span>A separate checker with a stop rule</li>
+    <li><span class="num" data-solid>4</span>Then, and only then, a schedule</li>
+  </ol>
+  <div class="folio">08 / 09</div>
+  <p data-slot="kicker">Memory first. Schedule last.</p>
+</section>
+
+<!-- ============ 9 · CLOSING ============ -->
+<section class="page p-closing" data-section="closing">
+  <div class="hl only-b" style="left:52px; top:92px; width:1000px; height:262px;"></div>
+  <svg class="only-c" style="position:absolute; left:20px; top:330px; width:620px; height:320px; overflow:visible" viewBox="0 0 620 320">
+    <path d="M80 50 C 230 4, 520 12, 590 96 C 650 170, 580 296, 360 306 C 170 314, 30 270, 20 180 C 12 110, 90 56, 240 36" fill="none" stroke="#ffd84a" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="160" data-bleed style="top:40px; height:640px; font-size:var(--close-size); line-height:var(--close-lh);">Thank<br>you.</h1>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <p data-slot="ending">Stop prompting the agent. Design the loop that does.</p>
+  <div class="contact">linkedin.com/in/karanpaliwalll</div>
+</section>
+
+</body></html>

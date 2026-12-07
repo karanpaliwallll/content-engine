@@ -1,0 +1,197 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Loop Engineering: direction specimens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gochi+Hand&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap">
+<link rel="stylesheet" href="file:///C:/Users/draco/.claude/skills/content-engine/assets/base.css">
+<script src="file:///C:/Users/draco/.claude/skills/content-engine/assets/fit.js"></script>
+<style>
+/* ---------- shared anatomy ---------- */
+.page { background: var(--ground); color: var(--ink); font-family: var(--text); }
+.dirlabel { position:absolute; left:72px; top:28px; font: 600 12px/1 var(--text); letter-spacing:.14em; text-transform:uppercase; opacity:.55; }
+
+[data-slot="brand"] { right:72px; top:90px; width:330px; text-align:right; color:var(--ink); }
+[data-slot="brand"] .eyebrow { font-family:var(--display); font-weight:700; text-transform:uppercase; font-size:var(--brand-size, 30px); line-height:.95; }
+[data-slot="brand"] .credit { margin-top:12px; font-family:var(--text); font-size:17px; line-height:1.3; }
+
+[data-slot="title"] { left:56px; top:118px; width:1350px; height:520px; margin:0; font-family:var(--display); font-weight:var(--title-weight,400); line-height:var(--title-lh,.84); white-space:nowrap; text-transform:uppercase; font-size:var(--title-size, 330px); letter-spacing:var(--title-track, 0); }
+[data-slot="subtitle"] { left:72px; bottom:118px; width:640px; font-size:19px; line-height:1.4; margin:0; }
+
+[data-slot="tag"] { right:72px; top:48px; font: 700 13px/1 var(--text); letter-spacing:.1em; text-transform:uppercase; padding:9px 14px; }
+.folio { position:absolute; left:72px; bottom:44px; font: 600 13px/1 var(--text); letter-spacing:.1em; }
+[data-slot="kicker"] { right:72px; bottom:40px; width:560px; text-align:right; font-family:var(--hand); font-size:var(--kicker-size, 24px); line-height:1.2; margin:0; }
+
+[data-slot="headline"] { left:72px; top:126px; width:560px; height:330px; margin:0; font-family:var(--display); font-weight:var(--title-weight,400); font-size:var(--head-size,118px); line-height:var(--head-lh,.86); text-transform:uppercase; }
+[data-slot="body"] { left:72px; top:486px; width:520px; font-size:19px; line-height:1.5; margin:0; }
+
+/* cycle diagram geometry (same for all directions) */
+.arrows { position:absolute; left:0; top:0; width:1456px; height:816px; overflow:visible; }
+.note { position:absolute; width:196px; height:116px; padding:14px 16px; }
+.note .k { font: 800 12px/1 var(--text); letter-spacing:.14em; text-transform:uppercase; }
+.note .v { margin-top:10px; font-family:var(--hand); font-size:var(--note-size, 22px); line-height:1.1; }
+.n-goal { left:942px; top:116px; }
+.n-act  { left:1186px; top:348px; }
+.n-obs  { left:942px; top:580px; }
+.n-adj  { left:698px; top:348px; }
+.stop { position:absolute; left:912px; top:330px; width:256px; height:152px; padding:18px 20px; }
+.stop .k { font: 800 12px/1 var(--text); letter-spacing:.16em; text-transform:uppercase; }
+.stop .v { margin-top:12px; font-family:var(--hand); font-size:var(--stop-size, 25px); line-height:1.12; }
+
+/* ======================= A · STICKY SPRINT ======================= */
+.d-a { --ground:#f5f3ed; --ink:#151515; --display:'Jersey 10', sans-serif; --text:'Schibsted Grotesk', sans-serif; --hand:'Gochi Hand', cursive;
+       --sel:#ef6a2c; --y:#f7dd7c; --g:#aedcb9; --p:#f6b8cc; --b:#b9cff6; --brand-size:34px; --title-size:410px; --title-lh:.8; --head-size:128px; }
+.d-a { background-image: repeating-linear-gradient(to bottom, transparent 0 31px, rgba(21,21,21,.075) 31px 32px); }
+.d-a .sel { position:absolute; border:2px solid var(--sel); }
+.d-a .sel i { position:absolute; width:12px; height:12px; background:#fff; border:2px solid var(--sel); }
+.d-a .sel i:nth-child(1){left:-7px;top:-7px} .d-a .sel i:nth-child(2){right:-7px;top:-7px}
+.d-a .sel i:nth-child(3){left:-7px;bottom:-7px} .d-a .sel i:nth-child(4){right:-7px;bottom:-7px}
+.d-a .sel b { position:absolute; left:-2px; top:-30px; background:var(--sel); color:#fff; font: 600 12px/1 var(--text); padding:6px 8px; white-space:nowrap; }
+.d-a .tape { position:absolute; width:84px; height:24px; background:rgba(255,255,255,.62); border:1px solid rgba(0,0,0,.06); }
+.d-a .sticky { position:absolute; background:var(--y); box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+.d-a [data-slot="tag"] { background:var(--y); border:1.5px solid var(--ink); border-radius:6px; }
+.d-a .note { box-shadow: 0 2px 0 rgba(0,0,0,.08); }
+.d-a .n-goal { background:var(--y); transform:rotate(-1.5deg); }
+.d-a .n-act  { background:var(--g); transform:rotate(1.2deg); }
+.d-a .n-obs  { background:var(--b); transform:rotate(-1deg); }
+.d-a .n-adj  { background:var(--p); transform:rotate(1.4deg); }
+.d-a .stop { background:#fff; border:2px solid var(--sel); }
+
+/* ======================= B · PIXEL DESK ======================= */
+.d-b { --ground:#eeede6; --ink:#141414; --display:'Pixelify Sans', sans-serif; --text:'Hanken Grotesk', sans-serif; --hand:'Patrick Hand', cursive;
+       --m:#f2c230; --title-weight:700; --title-size:250px; --title-lh:.9; --head-size:84px; --head-lh:.95; --brand-size:26px; --note-size:21px; --stop-size:23px; --kicker-size:23px; }
+.d-b { background-image: linear-gradient(rgba(20,20,20,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(20,20,20,.07) 1px, transparent 1px); background-size: 32px 32px; }
+.d-b .hl { position:absolute; background:var(--m); }
+.d-b .pill { position:absolute; background:var(--ink); color:var(--m); font: 700 13px/1 var(--text); letter-spacing:.14em; text-transform:uppercase; padding:9px 14px; border-radius:999px; }
+.d-b [data-slot="tag"] { background:var(--ink); color:var(--m); border-radius:999px; }
+.d-b .note, .d-b .stop { background:#fff; border:2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); padding-top:40px; }
+.d-b .note .bar, .d-b .stop .bar { position:absolute; left:0; right:0; top:0; height:26px; border-bottom:2px solid var(--ink); background:var(--m); display:flex; align-items:center; gap:6px; padding:0 9px; }
+.d-b .bar i { width:9px; height:9px; border:2px solid var(--ink); border-radius:50%; background:#fff; display:block; }
+.d-b .note { height:126px; }
+.d-b .n-goal { top:108px; } .d-b .n-obs { top:576px; }
+.d-b .stop { background:var(--ink); color:#fff; }
+.d-b .stop .bar { background:#fff; }
+.d-b .stop .k { color:var(--m); }
+
+/* ======================= C · MARKER BOARD ======================= */
+.d-c { --ground:#2443d0; --ink:#f7f2e4; --display:'Big Shoulders Display', sans-serif; --text:'Familjen Grotesk', sans-serif; --hand:'Caveat', cursive;
+       --marker:#ffd84a; --card:#f7f2e4; --cardink:#1a1a1a; --title-weight:900; --title-size:360px; --title-lh:.82; --head-size:118px; --head-lh:.86; --brand-size:30px; --note-size:27px; --stop-size:30px; --kicker-size:30px; }
+.d-c .loopmark { position:absolute; overflow:visible; }
+.d-c [data-slot="tag"] { border:1.5px solid var(--ink); border-radius:999px; }
+.d-c .note, .d-c .stop { background:var(--card); color:var(--cardink); box-shadow: 0 10px 0 rgba(0,0,0,.14); }
+.d-c .n-goal { transform:rotate(-2deg); } .d-c .n-act { transform:rotate(1.6deg); } .d-c .n-obs { transform:rotate(-1.2deg); } .d-c .n-adj { transform:rotate(2deg); }
+.d-c .stop { background:var(--marker); }
+.d-c .tape { position:absolute; width:78px; height:22px; background:rgba(255,255,255,.55); }
+.d-c .hand { position:absolute; font-family:var(--hand); color:var(--marker); }
+</style>
+</head><body>
+
+<!-- ======================= A · STICKY SPRINT (cover) ======================= -->
+<section class="page d-a" data-section="direction-a-cover">
+  <div class="dirlabel">A · Sticky Sprint: Jersey 10 / Schibsted Grotesk / Gochi Hand</div>
+  <div class="sel" style="left:38px; top:100px; width:540px; height:214px;"><i></i><i></i><i></i><i></i><b style="left:556px; top:-2px;">loop.frame · repeats until done</b></div>
+  <h1 data-slot="title" data-fit data-fit-min="200" data-bleed style="top:82px; height:620px;">Loop<br>Engineering</h1>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <div class="sticky" style="left:760px; top:652px; width:150px; height:44px; transform:rotate(-3deg);"></div>
+  <div class="tape" style="left:792px; top:640px; transform:rotate(-6deg);"></div>
+  <div data-slot="marker" style="left:778px; top:660px; font-family:'Gochi Hand'; font-size:22px; transform:rotate(-3deg);">an explainer</div>
+  <p data-slot="subtitle">Why the best builders stopped typing prompts and started designing systems that prompt for them.</p>
+</section>
+
+<!-- A inner -->
+<section class="page d-a" data-section="direction-a-inner">
+  <div class="dirlabel">A · inner page sample</div>
+  <div data-slot="tag">03 // The definition</div>
+  <h2 data-slot="headline" data-fit data-fit-min="80">A loop is a goal with a stop rule.</h2>
+  <p data-slot="body">You set the purpose once. The agent acts, something checks the result, the plan adjusts, and it goes again until a condition you can actually verify is true.</p>
+  <svg class="arrows" viewBox="0 0 1456 816"><defs><marker id="ha" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#151515" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+    <g fill="none" stroke="#151515" stroke-width="2.4" stroke-linecap="round" marker-end="url(#ha)">
+      <path d="M1150 168 C 1250 172, 1290 230, 1286 330"/>
+      <path d="M1288 482 C 1292 590, 1240 636, 1152 640"/>
+      <path d="M928 640 C 830 636, 792 586, 796 492"/>
+      <path d="M794 334 C 790 228, 840 172, 930 168"/>
+    </g></svg>
+  <div class="note n-goal" data-solid><div class="k">Goal</div><div class="v">say what “done” looks like</div></div>
+  <div class="note n-act" data-solid><div class="k">Action</div><div class="v">agent edits, runs, calls tools</div></div>
+  <div class="note n-obs" data-solid><div class="k">Observation</div><div class="v">tests and a checker read it</div></div>
+  <div class="note n-adj" data-solid><div class="k">Adjustment</div><div class="v">fix the plan, go again</div></div>
+  <div class="sel" style="left:912px; top:330px; width:256px; height:152px;"><i></i><i></i><i></i><i></i></div>
+  <div class="stop" data-solid><div class="k">Stop when</div><div class="v">all auth tests pass and lint is clean</div></div>
+  <div class="folio">03 / 09</div>
+  <p data-slot="kicker">No stop rule, no loop. Just a costly while(true).</p>
+</section>
+
+<!-- ======================= B · PIXEL DESK (cover) ======================= -->
+<section class="page d-b" data-section="direction-b-cover">
+  <div class="dirlabel">B · Pixel Desk: Pixelify Sans / Hanken Grotesk / Patrick Hand</div>
+  <div class="hl" style="left:52px; top:150px; width:600px; height:205px;"></div>
+  <h1 data-slot="title" data-fit data-fit-min="160" data-bleed>Loop<br>Engineering</h1>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <div class="pill" style="left:72px; top:598px;">Explainer</div>
+  <p data-slot="subtitle">Why the best builders stopped typing prompts and started designing systems that prompt for them.</p>
+</section>
+
+<!-- B inner -->
+<section class="page d-b" data-section="direction-b-inner">
+  <div class="dirlabel">B · inner page sample</div>
+  <div data-slot="tag">03 // The definition</div>
+  <h2 data-slot="headline" data-fit data-fit-min="60">A loop is a goal with a stop rule.</h2>
+  <p data-slot="body">You set the purpose once. The agent acts, something checks the result, the plan adjusts, and it goes again until a condition you can actually verify is true.</p>
+  <svg class="arrows" viewBox="0 0 1456 816"><defs><marker id="hb" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="10" markerHeight="10" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" fill="#141414"/></marker></defs>
+    <g fill="none" stroke="#141414" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#hb)">
+      <path d="M1152 166 H 1284 V 330"/>
+      <path d="M1284 490 V 638 H 1156"/>
+      <path d="M926 638 H 796 V 492"/>
+      <path d="M796 330 V 166 H 926"/>
+    </g></svg>
+  <div class="note n-goal" data-solid><div class="bar"><i></i><i></i><i></i></div><div class="k">Goal</div><div class="v">say what “done” looks like</div></div>
+  <div class="note n-act" data-solid><div class="bar"><i></i><i></i><i></i></div><div class="k">Action</div><div class="v">agent edits, runs, calls tools</div></div>
+  <div class="note n-obs" data-solid><div class="bar"><i></i><i></i><i></i></div><div class="k">Observation</div><div class="v">tests and a checker read it</div></div>
+  <div class="note n-adj" data-solid><div class="bar"><i></i><i></i><i></i></div><div class="k">Adjustment</div><div class="v">fix the plan, go again</div></div>
+  <div class="stop" data-solid><div class="bar"><i></i><i></i><i></i></div><div class="k">Stop when</div><div class="v">all auth tests pass and lint is clean</div></div>
+  <div class="folio">03 / 09</div>
+  <p data-slot="kicker">No stop rule, no loop. Just a costly while(true).</p>
+</section>
+
+<!-- ======================= C · MARKER BOARD (cover) ======================= -->
+<section class="page d-c" data-section="direction-c-cover">
+  <div class="dirlabel">C · Marker Board: Big Shoulders Display / Familjen Grotesk / Caveat</div>
+  <svg class="loopmark" style="left:30px; top:118px; width:640px; height:330px;" viewBox="0 0 640 330">
+    <path d="M70 60 C 210 8, 520 10, 600 90 C 660 160, 600 290, 380 306 C 190 318, 40 280, 26 190 C 16 120, 90 64, 230 42" fill="none" stroke="#ffd84a" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+  <h1 data-slot="title" data-fit data-fit-min="200" data-bleed>Loop<br>Engineering</h1>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <div class="hand" data-slot="marker" style="left:72px; top:596px; font-size:32px; font-weight:700;">an explainer</div>
+  <p data-slot="subtitle">Why the best builders stopped typing prompts and started designing systems that prompt for them.</p>
+</section>
+
+<!-- C inner -->
+<section class="page d-c" data-section="direction-c-inner">
+  <div class="dirlabel">C · inner page sample</div>
+  <div data-slot="tag">03 // The definition</div>
+  <h2 data-slot="headline" data-fit data-fit-min="80">A loop is a goal with a stop rule.</h2>
+  <p data-slot="body">You set the purpose once. The agent acts, something checks the result, the plan adjusts, and it goes again until a condition you can actually verify is true.</p>
+  <svg class="arrows" viewBox="0 0 1456 816"><defs><marker id="hc" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#ffd84a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker></defs>
+    <g fill="none" stroke="#ffd84a" stroke-width="4" stroke-linecap="round" marker-end="url(#hc)">
+      <path d="M1150 168 C 1250 172, 1290 230, 1286 330"/>
+      <path d="M1288 482 C 1292 590, 1240 636, 1152 640"/>
+      <path d="M928 640 C 830 636, 792 586, 796 492"/>
+      <path d="M794 334 C 790 228, 840 172, 930 168"/>
+    </g></svg>
+  <div class="note n-goal" data-solid><div class="k">Goal</div><div class="v">say what “done” looks like</div></div>
+  <div class="note n-act" data-solid><div class="k">Action</div><div class="v">agent edits, runs, calls tools</div></div>
+  <div class="note n-obs" data-solid><div class="k">Observation</div><div class="v">tests and a checker read it</div></div>
+  <div class="note n-adj" data-solid><div class="k">Adjustment</div><div class="v">fix the plan, go again</div></div>
+  <div class="stop" data-solid><div class="k">Stop when</div><div class="v">all auth tests pass and lint is clean</div></div>
+  <div class="folio">03 / 09</div>
+  <p data-slot="kicker">No stop rule, no loop. Just a costly while(true).</p>
+</section>
+
+</body></html>

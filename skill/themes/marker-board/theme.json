@@ -1,0 +1,38 @@
+{
+  "name": "Marker Board",
+  "slug": "marker-board",
+  "saved": "2026-12-08",
+  "first_deck": "loop-engineering",
+  "mood": "bold cobalt board, cream notes taped on, yellow marker scribbles",
+  "best_for": "explainers, opinion pieces, frameworks; anything that should feel loud and human",
+  "fonts": {
+    "display": {
+      "family": "Big Shoulders Display",
+      "weight": 900,
+      "css": "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@100..900&display=swap"
+    },
+    "text": {
+      "family": "Familjen Grotesk",
+      "css": "https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&display=swap"
+    },
+    "hand": {
+      "family": "Caveat",
+      "css": "https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap"
+    }
+  },
+  "palette": {
+    "ground": "#2443d0",
+    "ink": "#f7f2e4",
+    "accent": "#ffd84a",
+    "card": "#f7f2e4",
+    "card_ink": "#1a1a1a"
+  },
+  "signature": "cream cards held by translucent tape, tilted 1-2deg; yellow hand-drawn marker strokes (wobbly arrows via #wobble filter, a loop circled around the key word); kickers in yellow Caveat",
+  "ground_texture": "flat cobalt",
+  "highlight": "yellow card (the one 'hot' element per diagram)",
+  "notes": [
+    "Big Shoulders is condensed: cover title ~360px, headlines ~118px",
+    "Caveat runs small: hand text 27px, kicker 31px",
+    "Arrow marker: #mkC with the #wobble filter"
+  ]
+}
