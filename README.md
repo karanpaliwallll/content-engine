@@ -4,14 +4,11 @@
 
 It is a **model-agnostic agent skill**: plain Markdown instructions plus Node scripts, so it runs with any model or agent that can read files and run shell commands (Claude Code, Codex, Gemini CLI, Cursor, or your own agent on any model API). You describe a project or an idea. It interviews you, plans a story from what the project really supports, generates a design or follows your preference, writes the copy, makes the infographics (illustrated, generated, or a mix of both: your call), then renders the PDF and checks every page for layout problems.
 
-<p>
-  <img src="decks/loop-engineering/marker-board/pages/page-01.png" width="49%" alt="Loop Engineering cover, cobalt marker design">
-  <img src="decks/loop-engineering/pixel-desk/pages/page-01.png" width="49%" alt="Loop Engineering cover, graph-paper pixel design">
-  <img src="decks/loop-engineering/marker-board/pages/page-04.png" width="49%" alt="Anatomy of a loop, cobalt marker design">
-  <img src="decks/loop-engineering/pixel-desk/pages/page-03.png" width="49%" alt="A loop is a goal with a stop rule, graph-paper pixel design">
+<p align="center">
+  <img src="docs/banner/banner.png" width="100%" alt="Content Engine banner: the title on the left, and a tilted wall of twelve different page designs the skill can make on the right, from a vinyl LP sleeve and a periodic table to a receipt, a transit map and an isometric factory">
 </p>
 
-*Example output: the same Loop Engineering explainer in two different designs the skill generated. Every deck gets a fresh design; nothing is reused or saved as a theme.*
+*Twelve pages, twelve different designs, all explaining Content Engine. Illustrated and generated infographics side by side. Every deck gets a fresh design; nothing is reused or saved as a theme.*
 
 ---
 
@@ -120,6 +117,7 @@ decks/                     example decks (Loop Engineering, Context Engineering)
 AGENTS.md                  points any agent to the skill
 docs/PLAN.md               decisions and roadmap
 docs/examples/             the illustrated vs generated example page
+docs/banner/               the README banner (variations.html → tiles, banner.html → banner.png)
 ```
 
 ## Scripts
