@@ -6,3 +6,6 @@ decks/_smoke/
 .DS_Store
 Thumbs.db
 .claude/settings.local.json
+
+# Client decks with confidential details: keep local, never publish
+decks/invoice-scraper/
