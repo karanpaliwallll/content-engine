@@ -11,7 +11,7 @@ It is a **model-agnostic agent skill**: plain Markdown instructions plus Node sc
   <img src="decks/loop-engineering/pixel-desk/pages/page-03.png" width="49%" alt="A loop is a goal with a stop rule, graph-paper pixel design">
 </p>
 
-*Example output: the same Loop Engineering explainer in two different generated designs. Every deck gets its own design; nothing is reused.*
+*Example output: the same Loop Engineering explainer in two different designs the skill generated. Every deck gets a fresh design; nothing is reused or saved as a theme.*
 
 ---
 
@@ -20,6 +20,8 @@ Most carousel tools give you a template and a text box. The result looks like ev
 
 - **The story fits the project.** Sections come from a library and are picked by what the project's facts support. Nothing is invented: no fake metrics, users or testimonials.
 - **The design is chosen, not defaulted.** Every deck starts by asking: *"Do you want me to generate the design with my own skill, or do you have a preference?"* Then you see real specimen pages: fresh directions, or variants of your own reference or description. There are no saved or predefined themes.
+- **Infographics your way.** Each infographic is a labelled diagram drawn in code, a full picture generated from a prompt, or the deck mixes both. You choose; no image-model key needed.
+- **Any model, any agent.** Plain Markdown plus Node scripts. Nothing depends on one vendor.
 - **The house rules hold on every deck.** Giant bookend pages, a brand block on the cover and closing page only, a mix of text-led, structured and infographic pages, banned "AI slop" patterns, and no overlapping elements.
 - **Short by design.** Every deck is exactly 7 pages: cover, 5 content pages, THANK YOU.
 
@@ -31,18 +33,29 @@ Most carousel tools give you a template and a text box. The result looks like ev
 
 ## How a deck gets made
 ```
-intake ─→ outline + infographics ─→ design direction ─→ copy ─→ build ─→ render + QA ─→ deliver
-           (you approve, and pick     (generate it, or
-            illustrated / generated)   your preference)                    (overflow, collisions,
-                                                            sparse boxes, fonts)
+1 intake → 2 outline + infographics → 3 design → 4 copy → 5 build → 6 render + QA → 7 deliver
+                 ▲                         ▲                          ↺ fix until clean
+            you approve               you choose
 ```
-1. **Intake.** It reads what you give it and asks only for what's missing: pain, mechanism, outputs, results, what broke, thesis.
-2. **Outline + infographics.** Five content pages, each tagged text-led, structured (table, cycle, flow rail…) or infographic. For every infographic it asks what type you want, then whether the deck's infographics are **illustrated** (labelled diagrams drawn in code), **generated** (full pictures made from a prompt, labels laid on top) or a **mix** (some of each, split page by page). You can also ask to compare both versions of a page.
-3. **Design.** It asks whether to generate the design itself or follow your preference (a reference or a description), then shows specimens. Fresh directions come from random seeds that avoid recent decks.
+1. **Intake.** It reads what you give it (notes, a README, an SOP, screenshots) and asks only for what's missing: pain, mechanism, outputs, results, what broke, thesis.
+2. **Outline + infographics.** Five content pages, each tagged text-led, structured (table, cycle, flow rail…) or infographic. You approve it, and answer the infographic questions below.
+3. **Design.** You choose: the skill generates fresh directions, or it follows your reference or description. You see real specimen pages before anything is built.
 4. **Copy.** Written in the owner's voice (`skill/references/voice-guide.md`): contrast hooks, short lines, no buzzwords.
 5. **Build.** Hand-composed HTML pages with named slots, so any page can be edited later.
-6. **Render + QA.** Headless Chrome renders the PDF and PNGs. `render.mjs` flags overflow, collisions and sparse boxes, then every page is checked by eye.
-7. **Deliver.** `deck.pdf`, `caption.md`, and a `spec.json` record of every page.
+6. **Render + QA.** Headless Chrome renders the PDF and PNGs. `render.mjs` flags overflow, collisions, sparse boxes and failed fonts, then every page is checked by eye. It loops until clean.
+7. **Deliver.** `deck.pdf`, the page PNGs, `caption.md`, and a `spec.json` record of every page.
+
+## What it asks you
+The page count is never asked: it is always 7. These are:
+
+| when | question | your options |
+|---|---|---|
+| outline | **What type of infographic?** (per infographic page) | one of 2–3 ideas it suggests for that page, or your own |
+| outline | **Illustrated, generated, or a mix?** (for the deck) | **illustrated:** labelled diagrams drawn in code, exact and crisp · **generated:** full pictures (a scene, an object, a metaphor) made from a styled prompt, labels laid on top · **mix:** some of each, split page by page (processes → diagrams, scenes → pictures), and you can swap any page |
+| design | **"Do you want me to generate the design with my own skill, or do you have a preference?"** | **generate it:** 4–6 fresh directions (or "go wild") · **preference:** a reference (image, PDF, Pinterest/Dribbble/Canva link) or a description |
+| design | **Which direction, and this type of font?** | pick one, mix two, or ask for more |
+
+You can also ask to see both versions of an infographic page side by side before deciding.
 
 ## Setup
 Needs **Node 18+** and **Chrome or Edge** installed. Set `CE_BROWSER` to use another Chromium-based browser.
@@ -54,7 +67,9 @@ cd content-engine/skill/scripts && npm install
 
 Edit `skill/state/profile.json` with your own name, brand block and contact line before your first deck.
 
-Generated infographics need no key: the model draws each picture itself as vector art from a styled prompt. **Optional, for painterly or textured pictures:** put an image-model key in `skill/.env` (git-ignored). Either works:
+**Generated infographics need no key.** The model draws each picture itself as clean vector art from a styled prompt, in the deck's palette.
+
+**Optional, for painterly or textured pictures:** put an image-model key in `skill/.env` (git-ignored). Either works:
 ```
 GEMINI_API_KEY=...
 OPENAI_API_KEY=...
@@ -79,7 +94,9 @@ The skill is `skill/SKILL.md` plus the files it points to. Nothing in it depends
 ## Usage
 Open the repo folder in your agent and describe your project or idea (in Claude Code you can also type `/content-engine`).
 
-Each deck lands in `decks/<slug>/` with its brief, outline, design CSS, HTML, `deck.pdf`, page PNGs, `qa.json`, `caption.md` and `spec.json`.
+Each deck lands in `decks/<slug>/` with its brief, outline, design CSS, HTML, `deck.pdf`, page PNGs, `qa.json`, `caption.md` and `spec.json`. Generated pictures and their prompts go in `decks/<slug>/assets/gen/`.
+
+Keep client work out of a public repo: add its deck folder to `.gitignore`. Image prompts sent to an image API should never name a client.
 
 ## Repo layout
 ```
