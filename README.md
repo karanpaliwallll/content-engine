@@ -57,6 +57,14 @@ The page count is never asked: it is always 7. These are:
 
 You can also ask to see both versions of an infographic page side by side before deciding.
 
+### The same page, both ways
+<p>
+  <img src="docs/examples/infographic-modes/pages/page-01.png" width="49%" alt="Illustrated: a labelled flow diagram from inputs to story, design and QA to seven page tiles">
+  <img src="docs/examples/infographic-modes/pages/page-02.png" width="49%" alt="Generated: notes tumble into a print machine that fans out seven slide cards, labels on top">
+</p>
+
+*Left: **illustrated**, a labelled diagram drawn in code. Right: **generated**, a picture the model drew from [a styled prompt](docs/examples/infographic-modes/gen/how-it-works.prompt.md), with the labels laid on top in HTML. No image API was used. In a **mix** deck, both kinds sit side by side. Source: [docs/examples/infographic-modes](docs/examples/infographic-modes/).*
+
 ## Setup
 Needs **Node 18+** and **Chrome or Edge** installed. Set `CE_BROWSER` to use another Chromium-based browser.
 
@@ -111,6 +119,7 @@ skill/
 decks/                     example decks (Loop Engineering, Context Engineering)
 AGENTS.md                  points any agent to the skill
 docs/PLAN.md               decisions and roadmap
+docs/examples/             the illustrated vs generated example page
 ```
 
 ## Scripts

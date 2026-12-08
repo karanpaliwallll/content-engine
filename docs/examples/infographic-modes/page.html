@@ -1,0 +1,95 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Infographic modes: the same page, illustrated and generated</title>
+<!-- Direction "Riso Print Shop": Cabinet Grotesk / Instrument Sans / Martian Mono;
+     ground #f1ede4, ink #1b1b1b, tomato #ff5a36, mustard #ffc43d, teal #3fb6a8;
+     signature: flat shapes with a misregistered teal offset instead of a black shadow. -->
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@100,200,300,400,500,700,800,900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="../../../skill/assets/base.css">
+<script src="../../../skill/assets/fit.js"></script>
+<style>
+.page { --ground:#f1ede4; --ink:#1b1b1b; --paper:#fffdf7; --tomato:#ff5a36; --mustard:#ffc43d; --teal:#3fb6a8; --muted:#5d584c; --line:#e8e2d2;
+        background:var(--ground); color:var(--ink); font-family:'Instrument Sans', sans-serif; }
+[data-slot="tag"] { right:72px; top:48px; font:600 12px/1 'Martian Mono', monospace; letter-spacing:.08em; text-transform:uppercase; padding:9px 13px; border:2px solid var(--ink); background:var(--mustard); }
+[data-slot="headline"] { left:72px; top:96px; width:820px; height:220px; margin:0; font:800 76px/.95 'Cabinet Grotesk', sans-serif; letter-spacing:-.03em; }
+[data-slot="body"] { left:900px; top:110px; width:484px; margin:0; font-size:19px; line-height:1.5; }
+.folio { position:absolute; left:72px; bottom:44px; font:500 12px/1 'Martian Mono', monospace; letter-spacing:.1em; color:var(--muted); }
+[data-slot="kicker"] { right:72px; bottom:38px; width:620px; margin:0; text-align:right; font:700 22px/1.2 'Cabinet Grotesk', sans-serif; }
+.notes { position:absolute; left:72px; top:676px; width:900px; font:500 12px/1.6 'Martian Mono', monospace; color:var(--muted); }
+.notes b { color:var(--ink); font-weight:700; }
+.card { position:absolute; background:var(--paper); border:2px solid var(--ink); border-radius:6px; box-shadow:6px 6px 0 var(--teal); }
+/* illustrated */
+.band { left:72px; top:350px; width:1312px; height:300px; }
+.in { width:228px; height:64px; padding:12px 16px; }
+.in .k { font:600 11px/1 'Martian Mono', monospace; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.in .t { margin-top:8px; font:800 22px/1 'Cabinet Grotesk', sans-serif; }
+.step { top:84px; width:156px; height:132px; padding:14px 16px; }
+.step .n { font:600 12px/1 'Martian Mono', monospace; }
+.step .t { margin-top:12px; font:800 30px/1 'Cabinet Grotesk', sans-serif; letter-spacing:-.02em; }
+.step .s { margin-top:10px; font-size:15px; line-height:1.3; }
+.tile { width:92px; height:52px; display:flex; align-items:center; justify-content:center; font:700 13px/1.1 'Martian Mono', monospace; text-align:center; box-shadow:4px 4px 0 var(--teal); }
+.lbl { position:absolute; font:600 12px/1 'Martian Mono', monospace; letter-spacing:.06em; text-transform:uppercase; }
+.arrows { position:absolute; left:0; top:0; width:1456px; height:816px; overflow:visible; pointer-events:none; }
+/* generated */
+.gen { overflow:hidden; padding:0; }
+.gen img { display:block; width:100%; height:100%; object-fit:cover; }
+.pin { position:absolute; background:var(--paper); border:2px solid var(--ink); border-radius:16px; padding:6px 12px; font:600 12px/1.2 'Martian Mono', monospace; white-space:nowrap; box-shadow:3px 3px 0 var(--teal); }
+.pin.hot { background:var(--mustard); }
+</style>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="#1b1b1b" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></marker>
+</defs></svg>
+
+<!-- ============ ILLUSTRATED: a labelled diagram drawn in code ============ -->
+<section class="page" data-section="how-it-works">
+  <div data-slot="tag">Example // How it works</div>
+  <h2 data-slot="headline" data-fit data-fit-min="56">Your notes go in.<br>A 7&#8209;page deck comes out.</h2>
+  <p data-slot="body">Paste a README, an SOP or a few screenshots. Content Engine plans the story, designs every page and checks each one before you see it.</p>
+
+  <div data-slot="visual-1" class="band">
+    <div class="card in" data-solid style="left:0; top:38px;"><div class="k">input</div><div class="t">README</div></div>
+    <div class="card in" data-solid style="left:0; top:118px;"><div class="k">input</div><div class="t">SOP or notes</div></div>
+    <div class="card in" data-solid style="left:0; top:198px;"><div class="k">input</div><div class="t">Screenshots</div></div>
+    <div class="card step" data-solid style="left:318px; background:var(--tomato);"><div class="n">01</div><div class="t">Story</div><div class="s">Picks 5 sections the facts support</div></div>
+    <div class="card step" data-solid style="left:510px; background:var(--mustard);"><div class="n">02</div><div class="t">Design</div><div class="s">Fresh, or from your reference</div></div>
+    <div class="card step" data-solid style="left:702px;"><div class="n">03</div><div class="t">QA</div><div class="s">Loops until every page is clean</div></div>
+    <div class="lbl" style="left:908px; top:52px;">7 pages · PDF + PNGs</div>
+    <div class="card tile" data-solid style="left:908px; top:84px; background:var(--tomato);">Cover</div>
+    <div class="card tile" data-solid style="left:1012px; top:84px;">01</div>
+    <div class="card tile" data-solid style="left:1116px; top:84px;">02</div>
+    <div class="card tile" data-solid style="left:1220px; top:84px;">03</div>
+    <div class="card tile" data-solid style="left:908px; top:164px;">04</div>
+    <div class="card tile" data-solid style="left:1012px; top:164px;">05</div>
+    <div class="card tile" data-solid style="left:1116px; top:164px; width:196px; background:var(--mustard);">Thank you</div>
+  </div>
+  <svg class="arrows"><g fill="none" stroke="#1b1b1b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M314 420 H344 V500 H376" /><path d="M314 500 H376" marker-end="url(#ah)"/><path d="M314 580 H344 V500" />
+    <path d="M552 500 H574" marker-end="url(#ah)"/><path d="M744 500 H766" marker-end="url(#ah)"/>
+    <path d="M936 500 H952 V460 H972" marker-end="url(#ah)"/>
+  </g></svg>
+  <div class="notes"><b>Illustrated:</b> a labelled diagram drawn in code. Exact labels, crisp at any size.</div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Seven pages. Every time.</p>
+</section>
+
+<!-- ============ GENERATED: a model-drawn picture with labels on top ============ -->
+<section class="page" data-section="how-it-works">
+  <div data-slot="tag">Example // How it works</div>
+  <h2 data-slot="headline" data-fit data-fit-min="56">Your notes go in.<br>A 7&#8209;page deck comes out.</h2>
+  <p data-slot="body">Paste a README, an SOP or a few screenshots. Content Engine plans the story, designs every page and checks each one before you see it.</p>
+
+  <div class="card gen" data-slot="visual-1" style="left:72px; top:350px; width:1312px; height:300px;"><img data-gen src="gen/how-it-works.svg" alt="Generated illustration: notes tumble into a print machine that fans out seven slide cards"></div>
+  <div class="pin" data-slot="label-1" style="left:96px; top:366px;">README + notes</div>
+  <div class="pin" data-slot="label-2" style="left:418px; top:370px;">screenshots</div>
+  <div class="pin hot" data-slot="label-3" style="left:808px; top:384px;">story · design · QA</div>
+  <div class="pin hot" data-slot="label-4" style="left:1150px; top:368px;">7 pages</div>
+  <div class="notes"><b>Generated:</b> a picture the model drew from a styled prompt (gen/how-it-works.prompt.md), with the labels laid on top in HTML. No image API needed.</div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Seven pages. Every time.</p>
+</section>
+
+</body></html>
