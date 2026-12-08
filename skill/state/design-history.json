@@ -39,6 +39,20 @@
         "#f7f2e4",
         "#ffd84a"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "deck": "invoice-scraper",
+      "display": "General Sans",
+      "text": "General Sans",
+      "archetype": "bento minimal (reference)",
+      "signature": "ring-cut mint button on card corner",
+      "palette": [
+        "#f3f4f1",
+        "#111312",
+        "#a6f4b8",
+        "#1d4630"
+      ]
     }
   ]
 }

@@ -36,4 +36,4 @@ When the user says "save this design" (or "store this theme"):
 3. If the deck used its own layout CSS rather than `components.css`, merge its reusable parts into `components.css` (theme-only decorations get `class="only-<slug>"`).
 4. Add the theme to the table above.
 
-Saved themes are exempt from the "avoid recent designs" rule in `suggest.mjs`. Reusing them is the point. Bookend anatomy, the 6-page cap and the banned patterns still apply.
+Saved themes are exempt from the "avoid recent designs" rule in `suggest.mjs`. Reusing them is the point. Bookend anatomy, the 7-page format and the banned patterns still apply.

@@ -9,7 +9,7 @@ A deck where every page carries a diagram feels mechanical. Mix three kinds of i
 | **structured** | a table, stack, ladder, card set, comparison grid or flow rail drawn in HTML | the content *is* a structure: layers, order, options, steps | the context-window stack, the load-order ladders |
 | **illustrated infographic** | an image-like graphic with icons or illustration plus labels | the page must make a reader *feel* the problem or *see* how the system works | the funnel graphic in his Lead Gen deck |
 
-Rules of thumb for the 4 inner pages: 1 illustrated infographic (2 at most), 1–2 structured, 1 text-led. Never two illustrated pages in a row. The problem page and the how-it-works/architecture page are the usual homes for the illustrated ones. Principles, definitions and the closing almost never need one.
+Rules of thumb for the 5 inner pages: 1–2 illustrated infographics, 2 structured, 1–2 text-led. Never two illustrated pages in a row. The problem page and the how-it-works/architecture page are the usual homes for the illustrated ones. Principles, definitions and the closing almost never need one.
 
 Mark each page's kind in the outline (`visual: text-led | structured: stack | illustrated: …`) so the user approves the mix along with the sections.
 

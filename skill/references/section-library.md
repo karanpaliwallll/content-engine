@@ -1,12 +1,12 @@
 # Section library
 
-A deck is exactly 6 pages: a cover, 4 content pages and a closing page. Content pages come from this library, picked by **what the project context can actually support**. A section with nothing real to say is worse than no section: drop it and use one that fits.
+A deck is exactly 7 pages: a cover, 5 content pages and a closing page. Content pages come from this library, picked by **what the project context can actually support**. A section with nothing real to say is worse than no section: drop it and use one that fits.
 
 ## How to pick
 1. List the facts you have from the intake: pain, mechanism, data, outputs, UI, alternatives, numbers, failures, lessons, and what's next.
 2. For each section below, check its **needs** line. Keep a section only if you have that material, or can generate it honestly (Case 2 concept decks can generate illustrative visuals, but not fake results).
 3. Order the pages so they read as a story. Set up the tension (problem, why now), then show the mechanism (how it works, memory, output, interface), then the proof (results, before/after, where others stop), then the meaning (lessons, principles, what's next).
-4. Use exactly 4 content pages. Readers in a feed drop off after six pages, so when more sections qualify, keep the four that carry the story and fold the rest into a body line or the caption.
+4. Use exactly 5 content pages. When more sections qualify, keep the five that carry the story and fold the rest into a body line or the caption. When fewer have real material, ask the user for the missing facts instead of padding a page.
 5. Tell the user what you dropped and what replaced it, with a one-line reason each, when you show the outline.
 
 Each page gets: a **tag** (the section number plus a label, e.g. `02 // HOW IT THINKS`; vary the label wording to fit the project and don't reuse the stock labels every time), a **headline**, a **body**, an optional **list/flow**, **visual(s)**, and a **kicker** (a closing one-liner).

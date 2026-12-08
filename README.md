@@ -21,7 +21,7 @@ Most carousel tools give you a template and a text box. The result looks like ev
 - **The story fits the project.** Sections come from a library and are picked by what the project's facts support. Nothing is invented: no fake metrics, users or testimonials.
 - **The design is chosen, not defaulted.** Every deck starts with real specimen pages: fresh directions, your own reference image, "go wild", or a saved theme you liked before.
 - **The house rules hold on every deck.** Giant bookend pages, a brand block on the cover and closing page only, a mix of text, structured and illustrated pages, banned "AI slop" patterns, and no overlapping elements.
-- **Short by design.** Every deck is exactly 6 pages: cover, 4 content pages, THANK YOU.
+- **Short by design.** Every deck is exactly 7 pages: cover, 5 content pages, THANK YOU.
 
 ## Two cases
 | | input | output |
@@ -36,7 +36,7 @@ intake ─→ outline ─→ design direction ─→ copy ─→ build ─→ re
                                                             sparse boxes, fonts)
 ```
 1. **Intake.** It reads what you give it and asks only for what's missing: pain, mechanism, outputs, results, what broke, thesis.
-2. **Outline.** Four content pages, each tagged text-led, structured (table, cycle, flow rail…) or illustrated.
+2. **Outline.** Five content pages, each tagged text-led, structured (table, cycle, flow rail…) or illustrated.
 3. **Design.** Saved themes first, then fresh specimens built from random seeds that avoid recent decks.
 4. **Copy.** Written in the owner's voice (`skill/references/voice-guide.md`): contrast hooks, short lines, no buzzwords.
 5. **Build.** Hand-composed HTML pages with named slots, so any page can be edited later.

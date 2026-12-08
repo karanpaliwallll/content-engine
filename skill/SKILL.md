@@ -80,7 +80,7 @@ Write `brief.md`.
 ### 2. Outline → user approves
 - Read `references/section-library.md` and pick sections from the facts in the brief.
 - Read the page-mix rules in `references/infographics.md`. Give every inner page a kind: **text-led**, **structured** (say which form) or **illustrated** (say what it shows and where the image comes from). Not every page gets a visual.
-- Plan exactly **4 content pages** (6 pages in total with the bookends). Pick the four sections that carry the story; fold anything else into a page's body or the caption.
+- Plan exactly **5 content pages** (7 pages in total with the two bookends). Pick the five sections that carry the story; fold anything else into a page's body or the caption. If the brief is thin, ask for more facts or use an honest Case 1 section (what broke, principles, what's next) rather than padding a page.
 - Show the outline: cover, then each page as `NN // LABEL — headline idea — kind: visual idea`, then the THANK YOU closing page with its ending line.
 - Add a short note on what you dropped and what replaced it.
 - Ask the user to approve or adjust, then save `outline.md`.
@@ -165,4 +165,4 @@ A plain record so the deck can be rebuilt or edited later (the SaaS editor will 
 - **The user's earlier decks are a quality bar, not a template.** Match their clarity and density. Exception: the two bookend pages follow the owner's fixed format (see `references/bookends.md`).
 - **Never invent results, metrics, users or testimonials.** Case 2 infographics illustrate an idea and are labelled that way.
 - **Fonts come only from `fonts/registry.json`,** and the display font is never one of its `banned_display`.
-- **Every deck is exactly 6 pages: the cover, 4 content pages and the THANK YOU page.** Never more, never fewer. Readers don't get through longer decks, so cut sections and merge pages until it fits.
+- **Every deck is exactly 7 pages: the cover (introduction), 5 content pages and the THANK YOU page.** Never more, never fewer, and don't ask. Cut or merge sections until it fits, and fill all five with real material.
