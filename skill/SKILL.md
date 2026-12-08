@@ -1,6 +1,6 @@
 ---
 name: content-engine
-description: Turn a project, automation, build or idea into a designed, story-driven social post (LinkedIn, X and other platforms), meaning a 16:9 deck (PDF plus page images) and a storytelling caption. Interviews the user, plans sections from what the project actually supports, asks whether to generate the design itself or follow the user's preference, shows unique font and design specimens, asks whether each infographic should be illustrated (drawn in code) or generated (by an image model), writes the copy in the user's voice, and renders a QA-checked PDF. Works with any model or agent that can read files and run shell commands. Use this whenever someone wants to present, showcase, post, document or "make slides / a carousel / a case study / a portfolio piece" about something they built (or an idea they want to explain), even if they don't say "deck" or "PDF".
+description: Turn a project, automation, build or idea into a designed, story-driven social post (LinkedIn, X and other platforms), meaning a 16:9 deck (PDF plus page images) and a storytelling caption. Interviews the user, plans sections from what the project actually supports, asks whether to generate the design itself or follow the user's preference, shows unique font and design specimens, asks whether the infographics should be illustrated (labelled diagrams in code), generated (full pictures from a prompt) or a mix of both, writes the copy in the user's voice, and renders a QA-checked PDF. Works with any model or agent that can read files and run shell commands. Use this whenever someone wants to present, showcase, post, document or "make slides / a carousel / a case study / a portfolio piece" about something they built (or an idea they want to explain), even if they don't say "deck" or "PDF".
 ---
 
 # Content Engine
@@ -25,7 +25,7 @@ This skill is plain Markdown plus Node scripts. It is not tied to one vendor's a
 | **show / send the user files** | your file-sending tool if you have one; always also give the paths |
 | **look at a PNG** | your image-reading tool. If your model can't see images, rely on `qa.json` and ask the user to eyeball the pages |
 | **run a script** | your shell tool: `node <skill>/scripts/<name>.mjs …` |
-| **generate an image** | `scripts/imagegen.mjs` (Gemini or OpenAI key in `.env`), or your environment's own image tool, or hand the prompt to the user to run anywhere (see `references/generated-infographics.md`) |
+| **generate an image** | by default, draw the picture yourself as a standalone SVG artwork from the prompt: any model can, no key needed. Optionally an image model: `scripts/imagegen.mjs` (Gemini or OpenAI key in `.env`) or your environment's own image tool (see `references/generated-infographics.md`) |
 
 Never assume a tool exists because one agent has it. Check what you have, and fall back to a message plus file paths.
 
@@ -56,16 +56,16 @@ Never assume a tool exists because one agent has it. Check what you have, and fa
 Put each deck in `decks/<slug>/` under the current working directory:
 ```
 brief.md          what you learned in the intake
-outline.md        approved section plan, with each infographic's mode
+outline.md        approved section plan, with each infographic's type and mode (illustrated / generated)
 directions.html   specimen sheet  → directions/pages/ PNGs
 design.css        the chosen design system
 deck.html         the deck
-alternates.html   only when the user asked for both infographic modes → alternates/pages/ PNGs
+alternates.html   only when the user asks to compare both versions of a page → alternates/pages/ PNGs
 deck.pdf          the deliverable
 caption.md        the post caption
 spec.json         page-by-page content record (see below)
 assets/           copied screenshots and images
-assets/gen/       generated infographics: <name>.prompt.md, <name>.png, <name>.png.json
+assets/gen/       generated infographics: <name>.prompt.md, then <name>.svg (model-drawn) or <name>.png + .png.json (image model)
 ```
 
 ## The flow
@@ -98,13 +98,13 @@ Write `brief.md`.
 - Plan exactly **5 content pages** (7 pages in total with the two bookends). Pick the five sections that carry the story; fold anything else into a page's body or the caption. If the brief is thin, ask for more facts or use an honest Case 1 section (what broke, principles, what's next) rather than padding a page.
 - Show the outline: cover, then each page as `NN // LABEL — headline idea — kind: visual idea`, then the THANK YOU closing page with its ending line.
 - Add a short note on what you dropped and what replaced it.
-- **Ask about the infographics in the same message.** For each infographic page, name the visual idea and ask two things:
-  1. **What type of infographic?** Offer 2–3 concrete ideas that fit the page (e.g. "an inbox overflowing into a sorting machine", "an isometric map of the three routes", "a before/after split scene"), or let them describe their own.
-  2. **Illustrated or generated?**
-     - **Illustrated:** drawn in code (inline SVG) in the deck's palette and line style. Crisp, exact labels, always on-style.
-     - **Generated:** made by an image model from a styled prompt, with the labels laid on top in HTML. Richer, more pictorial, less predictable.
-     - **Both:** build each version so they can compare, then keep one.
-  Never pick the mode silently, and never default every deck to illustrated. If no image model is available, say so and say how they can add one (`references/generated-infographics.md` → "Getting an image model").
+- **Ask about the infographics in the same message.** Two questions:
+  1. **What type of infographic?** For each infographic page, offer 2–3 concrete ideas that fit it (e.g. "an inbox overflowing into a sorting machine", "an isometric map of the three routes", "a before/after split scene"), or let them describe their own.
+  2. **Illustrated, generated, or a mix?** One choice for the whole deck:
+     - **Illustrated:** every infographic is a labelled diagram drawn in code (inline SVG) in the deck's palette and line style. Crisp, exact labels.
+     - **Generated:** every infographic is a full picture (a scene, an object, a metaphor) made from a styled prompt, with the labels laid on top in HTML. More pictorial.
+     - **Mix:** some pages illustrated, some generated. Propose the split page by page (precise mechanisms → illustrated; scenes and metaphors → generated), show it in the outline, and let them swap any page. A mix needs at least two infographic pages; if the plan has only one, add a second where the story supports it or ask.
+  Never pick silently, and never default to illustrated. They can also ask to see **both versions of a page** before deciding (see step 5).
 - Ask the user to approve or adjust, then save `outline.md` with each infographic's type and mode.
 
 ### 3. Design direction → user chooses
@@ -139,10 +139,10 @@ Read `references/bookends.md`, `references/infographics.md` and `references/layo
 **Inner pages:**
 - No owner name in the header. Use the section tag (top-right), the folio (bottom-left) and the kicker (bottom-right).
 - Build each page as the kind the outline gave it: text-led, structured or infographic. Each is its own composition using the direction's signature move; don't reuse one layout for every page.
-- **Infographics follow the mode the user chose:**
-  - **Illustrated:** inline SVG in the palette (`references/infographics.md`).
-  - **Generated:** write the prompt to `assets/gen/<name>.prompt.md`, generate it, check it by eye, place it, and lay the labels on top in HTML (`references/generated-infographics.md`).
-  - **Both:** put the illustrated version in `deck.html` and build the same page with the generated version in `alternates.html` (same slots and copy, only the visual differs). Render it with `--png --out decks/<slug>/alternates` and show the pair side by side. Swap in whichever they keep. The deck stays 7 pages.
+- **Infographics follow the mode the user chose** (illustrated, generated, or the mix's page-by-page split):
+  - **Illustrated:** a labelled diagram as inline SVG in the palette (`references/infographics.md`).
+  - **Generated:** write the prompt to `assets/gen/<name>.prompt.md`, make the picture (model-drawn SVG by default, or an image model), check it by eye, place it in a frame and lay the labels on top in HTML (`references/generated-infographics.md`).
+  - **Compare a page:** if they asked to see both versions, put one in `deck.html` and the same page with the other version in `alternates.html` (same slots and copy, only the visual differs). Render it with `--png --out decks/<slug>/alternates` and show the pair side by side. Swap in whichever they keep. The deck stays 7 pages.
 - Web images need a reuse licence, recorded in `spec.json`. Real screenshots go in `assets/`. A generated image never stands in for a real screenshot of the user's product.
 - **Never draw or generate the banned patterns** in `references/infographics.md` (sunbursts or rays around a word, big thin numerals beside ruled lists, badges, emoji icons), whatever the reference.
 - Every content element gets a `data-slot`; headlines get `data-fit`. Mark infographic shapes, markers and label pins with `data-solid` so QA can check spacing.
@@ -184,8 +184,8 @@ A plain record so the deck can be rebuilt or edited later (the SaaS editor will 
     { "n": 1, "section": "cover", "slots": { "title": "...", "subtitle": "...", "brand": "profile" } },
     { "n": 2, "section": "problem", "slots": { "tag": "01 // THE LEAK", "headline": "...", "body": "...", "kicker": "...",
       "visual-1": { "kind": "infographic", "mode": "generated", "idea": "leaky funnel, 4 stages",
-                    "src": "assets/gen/p02-funnel.png", "prompt": "assets/gen/p02-funnel.prompt.md",
-                    "provider": "gemini", "model": "gemini-3-pro-image" } } },
+                    "src": "assets/gen/p02-funnel.svg", "prompt": "assets/gen/p02-funnel.prompt.md",
+                    "provider": "model-drawn" } } },
     { "n": 3, "section": "how-it-works", "slots": { "visual-1": { "kind": "infographic", "mode": "illustrated", "idea": "flow rail, 6 steps" } } },
     { "n": 7, "section": "closing", "slots": { "title": "THANK YOU.", "ending": "...", "brand": "profile" } }
   ],

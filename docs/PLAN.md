@@ -30,7 +30,7 @@ Karan's earlier hand-made decks (Lead Gen in a Box, Model Agnostic AI-OS, Conten
    - Every direction has one **signature move**.
    - `design-history.json` stops fonts, palettes and moves from repeating across decks.
 5. **Layouts are built from primitives with named slots**, so generated designs stay editable.
-   - Infographics are **illustrated** (inline SVG) or **generated** (an image model, with HTML labels on top). The user picks per page, or asks for both to compare (decided 2026-12-08).
+   - Infographics are **illustrated** (labelled inline-SVG diagrams), **generated** (full pictures from a styled prompt, HTML labels on top) or a **mix** of both, split page by page. The user chooses for each deck and can compare both versions of a page (decided 2026-12-08). Generated pictures are model-drawn SVG by default, so no image-model key is needed; Gemini/OpenAI image models are optional.
 6. **Copy follows a voice guide** (`skill/references/voice-guide.md`).
    - Karan's voice: a contrast hook, the problem told to "you", then "So I built X", arrow flows, three-beat fragments, and an ending on a thesis or a question.
    - No CTA, no hashtags, no buzzwords.

@@ -13,7 +13,7 @@ This file is for any AI agent or model working in this repo (Codex, Cursor, Gemi
 - The user's old decks set the quality bar. They are not templates. Never clone them, never ship generic designs.
 - Before designing, always ask: "Do you want me to generate the design with my own skill, or do you have a preference?" Then show font specimens before rendering a deck.
 - No saved or predefined themes. Every deck's design starts fresh.
-- For every infographic page, ask what type of infographic the user wants and whether it should be illustrated (drawn in code), generated (by an image model) or both to compare. Never default silently.
+- Ask what type of infographic each infographic page should show, and whether the deck's infographics are illustrated (labelled diagrams in code), generated (full pictures from a prompt, labels on top) or a mix of both. Never default silently. Generated pictures are model-drawn SVG by default; an image-model key is optional.
 - Every deck is exactly 7 pages: cover, 5 content pages, THANK YOU.
 - Sections come from `skill/references/section-library.md`, chosen by what the project context supports.
 - Display fonts must be free-license and recorded in `skill/fonts/registry.json`.

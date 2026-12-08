@@ -13,13 +13,13 @@ Rules of thumb for the 5 inner pages: 1–2 infographics, 2 structured, 1–2 te
 
 Mark each page's kind in the outline (`visual: text-led | structured: stack | infographic: …`) so the user approves the mix along with the sections.
 
-## Illustrated or generated: always ask
-For every infographic page, ask the user (in the outline message) what type of infographic they want and whether it should be:
-- **illustrated:** drawn as inline SVG in the deck's palette and line style (this file), or
-- **generated:** made by an image model from a styled prompt, with HTML labels on top (`generated-infographics.md`), or
-- **both,** so they can compare the two and keep one.
+## Illustrated, generated or a mix: always ask
+In the outline message, ask what type of infographic each infographic page should show (offer 2–3 concrete ideas per page), and which mode the deck uses:
+- **Illustrated:** every infographic is a labelled diagram drawn as inline SVG in the deck's palette and line style (this file).
+- **Generated:** every infographic is a full picture made from a styled prompt, with HTML labels on top (`generated-infographics.md`).
+- **Mix:** some pages illustrated, some generated. Propose the split page by page (precise mechanisms → illustrated; scenes and metaphors → generated) and let the user swap any page. A mix needs at least two infographic pages.
 
-Don't default to illustrated. Recommend one in a line (precise mechanisms suit illustrated; scenes and metaphors suit generated), then let them choose.
+Don't default to illustrated. Recommend a mode in a line, then let them choose. They can also ask to compare both versions of a page.
 
 ## Where the visuals come from
 **Case 1 (real project).** Start from the user's screenshots.
@@ -30,7 +30,7 @@ Don't default to illustrated. Recommend one in a line (precise mechanisms suit i
 
 **Case 2 (idea only).** Work out what the topic is about and which 1–2 pages need an infographic. Then make it in the mode the user chose:
 1. **Illustrated.** Build an inline SVG illustration in the deck's palette and line style, with simple icons (documents, chat bubbles, a model head, a database, a gauge) and real labels. Keep it clean: one idea, 3–6 labelled parts, plenty of air.
-2. **Generated.** Follow `generated-infographics.md`: a styled prompt, an image model, a by-eye check, labels laid on top in HTML.
+2. **Generated.** Follow `generated-infographics.md`: a styled prompt, a model-drawn picture (or an image model), a by-eye check, labels laid on top in HTML.
 3. **An openly licensed image from the web,** only if the user asks for one. Only use sources whose licence allows reuse in a public post: Wikimedia Commons (CC0 / CC-BY), Openverse, unDraw, Open Peeps. Recolour it to the palette when possible. Record the source URL and licence in `spec.json`, and credit CC-BY in the figure caption. Never use watermarked stock, Google Images results, or anything without a clear licence.
 
 ## Banned patterns, whatever the reference or direction
