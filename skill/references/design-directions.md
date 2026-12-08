@@ -2,13 +2,17 @@
 
 The whole point of this product is that every deck looks like someone designed it on purpose, for this project. Generic is the failure mode. Language models drift toward the same safe choices (Space Grotesk, Inter, navy plus a gradient, rounded cards). This file and `scripts/suggest.mjs` exist to push against that drift.
 
-## Step 1 — Ask for a preference
-Before designing anything, ask the user what kind of template they want, in one question with these options:
-- **A saved theme.** One of the designs in `themes/` (`node scripts/theme.mjs list`). Show their preview PNGs. These come first: the owner saved them because he wants to reuse them.
-- **Pick from fresh directions.** You generate 4–6 named directions for this deck and show specimen cards.
-- **Use my reference.** They give an image, a PDF, a URL or a Canva/Dribbble link. Read it, then extract its **style DNA**: type category, weight and width, palette relationships, density, grid, texture and one signature move. Translate that DNA into a new direction. Never trace or copy the layout, and never copy the template's text or imagery.
-- **Go wild.** Run `suggest.mjs --wild`, choose the strangest coherent combination, and push it further than feels safe. It still has to be readable.
-- **Something specific.** They describe it ("dark, technical, a bit retro").
+## Step 1 — Ask: generate it, or your preference?
+Before designing anything, ask the user this one question, every time, in these words or close to them:
+
+> **"Do you want me to generate the design with my own skill, or do you have a preference?"**
+
+- **Generate it.** You create 4–6 named directions for this deck from `suggest.mjs` seeds and show specimen cards. If they say "go wild", run `suggest.mjs --wild`, choose the strangest coherent combination, and push it further than feels safe. It still has to be readable.
+- **I have a preference.** Either:
+  - **A reference:** an image, a PDF, a URL or a Pinterest/Canva/Dribbble link. Read it, then extract its **style DNA**: type category, weight and width, palette relationships, density, grid, texture and one signature move. Translate that DNA into 2–3 variants. Never trace or copy the layout, and never copy the template's text or imagery.
+  - **A description:** "dark, technical, a bit retro". Build 2–4 directions that answer it.
+
+There are **no saved or predefined themes**. Every deck's design starts fresh: never offer, reuse or copy a past deck's design, even one the user liked.
 
 ## Step 2 — Generate raw material
 Run:
@@ -77,8 +81,8 @@ Show the PNGs to the user (send the files, or give the paths). Then ask: pick on
 - **Ticket stub:** perforations, serials, an admit-one structure.
 - **Lab notebook:** graph paper, handwritten-style notes in mono, tape.
 
-## Saving a direction
-When the user approves a direction, save its tokens and CSS to `<deck>/design.css` with a short comment header (name, fonts, palette, signature). After the deck is finished, record it:
+## Writing the chosen direction
+When the user approves a direction, write its tokens and CSS to `<deck>/design.css` with a short comment header (name, fonts, palette, signature). After the deck is finished, record it so later decks avoid repeating it (history is never offered back as a theme):
 ```
 node scripts/history.mjs --deck <slug> --display "<font>" --text "<font>" --archetype "<archetype>" --signature "<move>" --palette "#..,#..,#.."
 ```

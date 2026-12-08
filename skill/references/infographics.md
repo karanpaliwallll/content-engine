@@ -1,4 +1,4 @@
-# Visuals: the page mix, illustrated infographics and structured diagrams
+# Visuals: the page mix, infographics and structured diagrams
 
 ## Not every page gets a visual
 A deck where every page carries a diagram feels mechanical. Mix three kinds of inner page, and decide the kind per page from what that page has to say:
@@ -7,25 +7,34 @@ A deck where every page carries a diagram feels mechanical. Mix three kinds of i
 |---|---|---|---|
 | **text-led** | headline + body (+ a short list), no visual, or one small structured element | the idea is already concise and compact; a picture would only decorate | the definition page ("context engineering is not prompt engineering.") |
 | **structured** | a table, stack, ladder, card set, comparison grid or flow rail drawn in HTML | the content *is* a structure: layers, order, options, steps | the context-window stack, the load-order ladders |
-| **illustrated infographic** | an image-like graphic with icons or illustration plus labels | the page must make a reader *feel* the problem or *see* how the system works | the funnel graphic in his Lead Gen deck |
+| **infographic** | an image-like graphic with illustration plus labels, either **illustrated** (drawn in code) or **generated** (by an image model); the user picks per page | the page must make a reader *feel* the problem or *see* how the system works | the funnel graphic in his Lead Gen deck |
 
-Rules of thumb for the 5 inner pages: 1–2 illustrated infographics, 2 structured, 1–2 text-led. Never two illustrated pages in a row. The problem page and the how-it-works/architecture page are the usual homes for the illustrated ones. Principles, definitions and the closing almost never need one.
+Rules of thumb for the 5 inner pages: 1–2 infographics, 2 structured, 1–2 text-led. Never two infographic pages in a row. The problem page and the how-it-works/architecture page are the usual homes for the infographics. Principles, definitions and the closing almost never need one.
 
-Mark each page's kind in the outline (`visual: text-led | structured: stack | illustrated: …`) so the user approves the mix along with the sections.
+Mark each page's kind in the outline (`visual: text-led | structured: stack | infographic: …`) so the user approves the mix along with the sections.
+
+## Illustrated or generated: always ask
+For every infographic page, ask the user (in the outline message) what type of infographic they want and whether it should be:
+- **illustrated:** drawn as inline SVG in the deck's palette and line style (this file), or
+- **generated:** made by an image model from a styled prompt, with HTML labels on top (`generated-infographics.md`), or
+- **both,** so they can compare the two and keep one.
+
+Don't default to illustrated. Recommend one in a line (precise mechanisms suit illustrated; scenes and metaphors suit generated), then let them choose.
 
 ## Where the visuals come from
 **Case 1 (real project).** Start from the user's screenshots.
 - Map each screenshot to the section it proves: workflow canvas → architecture, database → memory, UI → interface.
 - Show it cropped and framed when seeing the real thing matters.
 - Otherwise redraw it as a structured diagram: an n8n canvas becomes a flow rail with the real node names, and an Airtable base becomes a schema with the real fields.
+- A page planned as an infographic (the problem, a metaphor for how it works) is illustrated or generated, as the user chose. Screenshots stay real; a generated image never imitates one.
 
-**Case 2 (idea only).** Work out what the topic is about and which 1–2 pages need an illustrated infographic. Then make it, in this order of preference:
-1. **Draw it.** Build an inline SVG illustration in the deck's palette and line style, with simple icons (documents, chat bubbles, a model head, a database, a gauge) and real labels. Keep it clean: one idea, 3–6 labelled parts, plenty of air.
-2. **Use an openly licensed image from the web.** Only use sources whose licence allows reuse in a public post: Wikimedia Commons (CC0 / CC-BY), Openverse, unDraw, Open Peeps. Recolour it to the palette when possible. Record the source URL and licence in `spec.json`, and credit CC-BY in the figure caption. Never use watermarked stock, Google Images results, or anything without a clear licence.
-3. **Use an image model**, only if the user has one configured (e.g. a Gemini API key). Ask for no text inside the image, and add the labels in HTML on top.
+**Case 2 (idea only).** Work out what the topic is about and which 1–2 pages need an infographic. Then make it in the mode the user chose:
+1. **Illustrated.** Build an inline SVG illustration in the deck's palette and line style, with simple icons (documents, chat bubbles, a model head, a database, a gauge) and real labels. Keep it clean: one idea, 3–6 labelled parts, plenty of air.
+2. **Generated.** Follow `generated-infographics.md`: a styled prompt, an image model, a by-eye check, labels laid on top in HTML.
+3. **An openly licensed image from the web,** only if the user asks for one. Only use sources whose licence allows reuse in a public post: Wikimedia Commons (CC0 / CC-BY), Openverse, unDraw, Open Peeps. Recolour it to the palette when possible. Record the source URL and licence in `spec.json`, and credit CC-BY in the figure caption. Never use watermarked stock, Google Images results, or anything without a clear licence.
 
-## Banned patterns, whatever the reference or theme
-These read as AI slop. Never draw them:
+## Banned patterns, whatever the reference or direction
+These read as AI slop. Never draw them, and never accept them in a generated image:
 - sunbursts, rays, sparkles or starbursts around a word or number
 - a lone word centred in a decorative badge, seal or burst
 - big thin numerals (01–05) beside a ruled-line list, used as the whole page design
@@ -58,7 +67,7 @@ When a page holds a list of rules or principles, make it compact and structured 
 7. **Hand-drawn decoration** may cross a headline on purpose, but never a label.
 
 ## Style
-- The theme's palette, line weight and signature move: the same stroke width everywhere (2–3px is typical), one fill colour for emphasis, one highlight per graphic.
+- The direction's palette, line weight and signature move: the same stroke width everywhere (2–3px is typical), one fill colour for emphasis, one highlight per graphic.
 - Labels in the mono or text font at 13–16px. The display font only for big numbers.
 - Real names from the brief (fields, steps, files, tools), never placeholders.
 - A small figure caption (`fig. 03 — …`) when it helps, without crowding the graphic.

@@ -1,6 +1,6 @@
 # Bookend pages — the cover and the THANK YOU page
 
-Every deck opens and closes the same way. It's the owner's signature: readers should recognise the format the moment they see it, whatever the theme. Only the *style* changes with each deck's direction or reference. The *structure* doesn't.
+Every deck opens and closes the same way. It's the owner's signature: readers should recognise the format the moment they see it, whatever the design. Only the *style* changes with each deck's direction or reference. The *structure* doesn't.
 
 Read the owner's details from `state/profile.json → brand_block`.
 
@@ -15,17 +15,17 @@ Read the owner's details from `state/profile.json → brand_block`.
 - **The giant title fills the page.** Set the project name in the display font, as big as it can go: usually 2–3 lines, with cap height filling about 55–70% of the page height. It may bleed off the top or left edge (mark it `data-bleed`) the way the owner's original decks do. One huge typographic statement, nothing competing with it.
 - **Brand block:** top-right, as above. The title must not touch it. If they would collide, the title goes below the block's bottom edge or stays left of its left edge.
 - **Subtitle:** one sentence, ≤ 22 words, in the text font at 17–20px, bottom-left, about 72px from the left and 120–150px from the bottom.
-- **Optional:** one quiet theme mark (a scribble, a ghost repeat of the title, a small label like "explainer"). No infographic, no screenshot, no body copy.
+- **Optional:** one quiet signature mark (a scribble, a ghost repeat of the title, a small label like "explainer"). No infographic, no screenshot, no body copy.
 - **Case 2:** a small honest marker ("explainer", "field notes") may sit near the subtitle.
 
 ## Closing page (last page)
-- **"THANK YOU."** in the display font, giant, two lines (`THANK` / `YOU.`), filling the page and bleeding off the top/left edge like the cover. If the theme sets type lowercase, `thank` / `you.` is fine. The word stays the same.
+- **"THANK YOU."** in the display font, giant, two lines (`THANK` / `YOU.`), filling the page and bleeding off the top/left edge like the cover. If the direction sets type lowercase, `thank` / `you.` is fine. The word stays the same.
 - **Brand block:** top-right, identical to the cover.
 - **Ending line:** one concise sentence, bottom-left in the text font at 17–20px. It's the deck's thesis or a closing truth ("Most manual work isn't necessary. It just hasn't been systemized yet."). Not a question, not a CTA, not a list.
 - **Optional:** the contact line from the profile, small, under the brand block or bottom-right.
 - Nothing else on the page.
 
-## Following a reference or theme
+## Following a reference or direction
 The bookends take the deck's direction:
 - its display font
 - its palette (light, dark or colour-flood ground)
