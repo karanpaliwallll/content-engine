@@ -1,11 +1,11 @@
 ---
 name: content-engine
-description: Turn a project, automation, build or idea into a designed, story-driven LinkedIn document post, meaning a 16:9 PDF deck plus a storytelling caption. Interviews the user, plans sections from what the project actually supports, asks what kind of template they want, shows unique font and design specimens, writes the copy in the user's voice, explains the work with a deliberate mix of text-led pages, structured diagrams and illustrated infographics, and renders a QA-checked PDF. Use this whenever someone wants to present, showcase, post, document or "make slides / a carousel / a case study / a portfolio piece" about something they built (or an idea they want to explain), even if they don't say "deck" or "PDF".
+description: Turn a project, automation, build or idea into a designed, story-driven social post (LinkedIn, X and other platforms), meaning a 16:9 deck (PDF plus page images) and a storytelling caption. Interviews the user, plans sections from what the project actually supports, asks what kind of template they want, shows unique font and design specimens, writes the copy in the user's voice, explains the work with a deliberate mix of text-led pages, structured diagrams and illustrated infographics, and renders a QA-checked PDF. Use this whenever someone wants to present, showcase, post, document or "make slides / a carousel / a case study / a portfolio piece" about something they built (or an idea they want to explain), even if they don't say "deck" or "PDF".
 ---
 
 # Content Engine
 
-Turns "I built this" (or "I have an idea") into a LinkedIn document post: a 16:9 PDF deck (1456×816 per page) plus a caption. People should stop and read it because it looks deliberately designed and explains the work clearly.
+Turns "I built this" (or "I have an idea") into a social post for LinkedIn, X and other platforms: a 16:9 deck (1456×816 per page, exported as a PDF and as page images) plus a caption. People should stop and read it because it looks deliberately designed and explains the work clearly.
 
 Two cases:
 - **Case 1 — project.** The user has context and maybe screenshots. Tell the story of what they built, and decide which page each screenshot belongs on (or redraw it as a diagram).
@@ -48,7 +48,7 @@ directions.html specimen sheet  → directions/pages/ PNGs
 design.css      the chosen design system
 deck.html       the deck
 deck.pdf        the deliverable
-caption.md      the LinkedIn caption
+caption.md      the post caption
 spec.json       page-by-page content record (see below)
 assets/         copied screenshots and images
 ```
@@ -99,7 +99,7 @@ Read `references/design-directions.md`, then:
 9. **Write `design.css`** for the chosen direction.
 
 ### 4. Copy
-Read `references/voice-guide.md`. Write every page's slots (tag, headline, body, list, kicker), the cover subtitle, the closing ending line and the caption. Then reread it all as a skeptical LinkedIn reader:
+Read `references/voice-guide.md`. Write every page's slots (tag, headline, body, list, kicker), the cover subtitle, the closing ending line and the caption. Then reread it all as a skeptical reader scrolling their feed:
 - Does each page say one thing?
 - Is every claim true to the brief?
 - Are any buzzwords left?

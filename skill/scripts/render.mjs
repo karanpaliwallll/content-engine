@@ -194,7 +194,7 @@ try {
     await page.emulateMedia({ media: 'print' });
     await page.pdf({ path: file, width: `${PAGE_W}px`, height: `${PAGE_H}px`, printBackground: true, preferCSSPageSize: true });
     const mb = fs.statSync(file).size / 1048576;
-    if (mb > 100) qa.problems.push({ kind: 'pdf-size', detail: `${mb.toFixed(1)} MB exceeds LinkedIn's 100 MB limit` });
+    if (mb > 100) qa.problems.push({ kind: 'pdf-size', detail: `${mb.toFixed(1)} MB exceeds the 100 MB upload limit (LinkedIn's document limit)` });
     outputs.push(file);
   }
 

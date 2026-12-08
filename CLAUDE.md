@@ -1,6 +1,6 @@
 # Content_Engine
 
-Turns a project (or just an idea) into a 16:9 LinkedIn document deck (PDF) plus a storytelling caption.
+Turns a project (or just an idea) into a 16:9 deck (PDF and page images) plus a storytelling caption, for LinkedIn, X and other socials. Not limited to LinkedIn: never describe it as a LinkedIn-only tool.
 
 - Plan and decisions: [docs/PLAN.md](docs/PLAN.md). Read it before changing direction.
 - Supermemory space: `Content_Engine`.

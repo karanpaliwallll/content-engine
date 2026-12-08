@@ -36,8 +36,8 @@ Use this voice unless the user gives their own posts. When they do, read 2–4 o
 | cover subtitle | one sentence saying what it does, ≤ 22 words |
 | closing ending line | **one** concise sentence under the giant THANK YOU: the big idea behind the project. No question, no CTA. |
 
-## LinkedIn caption
-Write `caption.md` alongside the deck.
+## Caption
+Write `caption.md` alongside the deck. It is the post text for whichever platform the user shares on (LinkedIn, X or another). If they name a platform with a tighter length limit, cut to fit it.
 
 Structure:
 1. Hook: one or two contrast lines.

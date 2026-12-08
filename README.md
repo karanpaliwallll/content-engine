@@ -1,6 +1,6 @@
 # Content Engine
 
-**Turns "I built this" (or "I have an idea") into a LinkedIn document post: a designed 16:9 PDF deck plus a storytelling caption.**
+**Turns "I built this" (or "I have an idea") into a social post for LinkedIn, X and other platforms: a designed 16:9 deck (PDF and page images) plus a storytelling caption.**
 
 It runs as a [Claude Code](https://claude.com/claude-code) skill. You describe a project or an idea. It interviews you, plans a story from what the project really supports, lets you choose a design, writes the copy, draws the infographics, then renders the PDF and checks every page for layout problems.
 
@@ -116,7 +116,7 @@ docs/PLAN.md               decisions and roadmap
 ## Roadmap
 - **Phase 0 (now):** the Claude Code skill.
 - **Phase 1:** a web app on the same engine (Next.js, Supabase, Claude API, a Playwright render worker): interview → outline → specimen picker → editor → PDF + caption.
-- **Phase 2:** brand kits, a gallery of directions, PPTX export, LinkedIn posting.
+- **Phase 2:** brand kits, a gallery of directions, PPTX export, direct posting to LinkedIn, X and other socials.
 
 See [docs/PLAN.md](docs/PLAN.md) for the reasoning.
 

@@ -3,7 +3,7 @@
 Decided on 2026-12-07. This is the core of the planning conversation, not all of it.
 
 ## What we're building
-A system that turns a builder's project, or just an idea, into a LinkedIn document post: a multi-page **16:9 PDF deck (1456×816)** plus a **storytelling caption**.
+A system that turns a builder's project, or just an idea, into a social post for LinkedIn, X and other platforms: a multi-page **16:9 deck (1456×816; PDF plus page images)** plus a **storytelling caption**. LinkedIn is where we are refining it first, but it is not the limit.
 
 - **Case 1 — real project.** The user brings context and real screenshots. The system writes the story and lays the screenshots out with intent.
 - **Case 2 — idea or topic only.** The system turns the idea into a project-style explainer and generates its own visuals (HTML mock UIs, captured as images). The deck is labeled honestly as a concept or explainer.
@@ -41,7 +41,7 @@ Intake interview → story planner → design direction (art director) → copyw
 - **Phase 1 — Web MVP.**
   - Stack: Next.js + TypeScript, Supabase (auth, Postgres, storage), the Claude API, and a Playwright render worker on a container host.
   - Flow: interview → outline → specimen picker → preview → structured editor → PDF + caption.
-- **Phase 2 — Product.** Payments (Stripe/Razorpay), a gallery of directions, brand kits, PPTX export, and LinkedIn posting.
+- **Phase 2 — Product.** Payments (Stripe/Razorpay), a gallery of directions, brand kits, PPTX export, and direct posting to LinkedIn, X and other socials.
 
 ## Risks
 - Generic output.
