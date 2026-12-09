@@ -64,6 +64,15 @@ select {
 
 /* ---------- shared atoms ---------- */
 
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  justify-self: start;
+}
+
 .label {
   font-size: 11px;
   letter-spacing: 0.08em;

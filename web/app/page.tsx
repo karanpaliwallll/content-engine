@@ -1,5 +1,7 @@
 import Link from "next/link";
-import { listDecks, fileUrl } from "@/lib/decks";
+import { listDecks } from "@/lib/decks";
+import LandingNav from "./landing-nav";
+import Folders from "./folders";
 import "./landing.css";
 
 export const dynamic = "force-dynamic";
@@ -25,19 +27,7 @@ export default async function Landing() {
 
   return (
     <div className="lp">
-      <header className="lp-nav">
-        <Link href="/" className="brand">
-          <span className="dot" /> content_engine
-        </Link>
-        <nav>
-          <a href="#output">Output</a>
-          <a href="#how">How it works</a>
-          <a href="#rules">Rules</a>
-          <Link href="/studio" className="btn btn--sm">
-            Open studio
-          </Link>
-        </nav>
-      </header>
+      <LandingNav />
 
       <section className="hero">
         <div>
@@ -91,27 +81,7 @@ export default async function Landing() {
             </div>
             <p>Every deck below came out of the same engine. Different fonts, palettes and signature moves each time.</p>
           </div>
-          <div className="show">
-            {decks.flatMap((d) =>
-              d.variants.map((v) => (
-                <Link key={d.slug + v.folder} href={`/studio/decks/${d.slug}${v.folder ? `?v=${v.folder}` : ""}`}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={fileUrl(d.slug, v.pages[0])} alt={`${d.title} cover`} loading="lazy" />
-                  <div className="show-meta">
-                    <div>
-                      {d.title}
-                      <small>{v.name}</small>
-                    </div>
-                    <div className="swatches">
-                      {v.palette.slice(0, 4).map((c) => (
-                        <span key={c} style={{ background: c }} />
-                      ))}
-                    </div>
-                  </div>
-                </Link>
-              )),
-            )}
-          </div>
+          <Folders decks={decks} />
         </section>
       )}
 

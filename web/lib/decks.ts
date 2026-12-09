@@ -18,6 +18,8 @@ export type Variant = {
   display?: string;
   text?: string;
   palette: string[];
+  /** Named colours for showing the deck in its own look. */
+  colors: { ground: string; ink: string; accent: string; dark: boolean };
   signature?: string;
   /** File paths relative to the deck folder. */
   pages: string[];
@@ -30,6 +32,8 @@ export type Deck = {
   /** 1 = real project, 2 = idea / explainer. */
   kind: "project" | "explainer";
   label?: string;
+  /** The cover's subtitle line. */
+  subtitle?: string;
   variants: Variant[];
   caption?: string;
   outline?: string;
@@ -52,7 +56,7 @@ type RawSpec = {
   label?: string;
   direction?: RawDirection;
   directions?: RawDirection[];
-  pages?: { slots?: { title?: string } }[];
+  pages?: { slots?: { title?: string; subtitle?: string } }[];
   sources?: string[];
 };
 
@@ -93,6 +97,29 @@ function paletteOf(p: RawDirection["palette"]): string[] {
   return [...new Set(colors.map((c) => c.toLowerCase()))];
 }
 
+const HEX = /^#[0-9a-f]{3,8}$/i;
+
+function luminance(hex: string) {
+  let h = hex.replace("#", "");
+  if (h.length === 3) h = [...h].map((c) => c + c).join("");
+  const [r, g, b] = [0, 2, 4].map((i) => {
+    const c = parseInt(h.slice(i, i + 2), 16) / 255;
+    return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+
+function colorsOf(p: RawDirection["palette"]): Variant["colors"] {
+  const named: Record<string, string> = p && !Array.isArray(p) ? p : {};
+  const list = paletteOf(p);
+  const pick = (...keys: string[]) => keys.map((k) => named[k]).find((c) => c && HEX.test(c));
+  const ground = pick("ground", "paper", "background", "bg") ?? list[0] ?? "#141414";
+  const dark = luminance(ground) < 0.2;
+  const ink = pick("ink", "text", "fg") ?? (dark ? "#fafafa" : "#111111");
+  const accent = pick("accent") ?? ink;
+  return { ground, ink, accent, dark };
+}
+
 function titleOf(spec: RawSpec, slug: string) {
   const raw = spec.pages?.[0]?.slots?.title;
   const t = (raw ?? slug.replace(/-/g, " ")).replace(/\s*\/\s*/g, " ").replace(/\.$/, "").trim();
@@ -112,6 +139,7 @@ async function variantOf(deckDir: string, d: RawDirection, folder: string): Prom
     display: d.display,
     text: d.text,
     palette: paletteOf(d.palette),
+    colors: colorsOf(d.palette),
     signature: d.signature,
     pages: await listPages(dir, folder),
     pdf,
@@ -144,6 +172,7 @@ async function readDeck(slug: string): Promise<Deck | null> {
     title: titleOf(spec, slug),
     kind: spec.case === 1 ? "project" : "explainer",
     label: spec.label,
+    subtitle: spec.pages?.[0]?.slots?.subtitle,
     variants,
     caption: await readText(path.join(deckDir, "caption.md")),
     outline: await readText(path.join(deckDir, "outline.md")),
