@@ -13,7 +13,7 @@ Karan's earlier hand-made decks (Lead Gen in a Box, Model Agnostic AI-OS, Conten
 ## Key decisions
 1. **Skill first, then SaaS, from one engine.**
    - Phase 0 is a **model-agnostic** skill in this repo: Markdown instructions plus Node scripts that any model or agent with file access and a shell can run. Karan runs it on his own subscription at no extra cost.
-   - Phase 1 is a web app wrapping the same engine.
+   - Phase 1 is a SaaS-style web app on localhost wrapping the same engine; hosting comes later.
    - A SaaS does not depend on any one subscription or vendor. It uses pay-per-use API keys, billed separately, behind a swappable model layer.
 2. **We own the format.** JSON deck spec → HTML/CSS → PDF via headless Chromium (Playwright).
    - No Canva or Figma at the core. Canva autofill needs brand templates and paid/Enterprise plans. Figma's REST API can't write designs.
@@ -39,10 +39,13 @@ Karan's earlier hand-made decks (Lead Gen in a Box, Model Agnostic AI-OS, Conten
 Intake interview → story planner → design direction (art director) → copywriter → visuals → renderer (auto-fit + visual QA) → editor (SaaS only).
 
 ## Roadmap
-- **Phase 0 — Skill (now).** `skill/` in this repo: SKILL.md, references, font registry, render and image scripts, design history. Model-agnostic.
-- **Phase 1 — Web MVP.**
-  - Stack: Next.js + TypeScript, Supabase (auth, Postgres, storage), a swappable model API (text and image), and a Playwright render worker on a container host.
+- **Phase 0 — Skill (done, 2026-12-09).** `skill/` in this repo: SKILL.md, references, font registry, render and image scripts, design history. Model-agnostic. Further refinement happens while building Phase 1.
+- **Phase 1 — SaaS-style web app on localhost (now; decided 2026-12-09).** Decks are made from a browser instead of through an agent session. It looks and works like a full SaaS (landing page, generation flow, dashboard, editor) so it can be shown as a real product, but it runs only on Karan's PC and he is the only user.
+  - Stack: Next.js + TypeScript on localhost, local storage for decks, headless Chromium (Playwright) for rendering.
+  - Generation uses Karan's existing subscription through a signed-in agent CLI on the same machine. No paid model API keys.
   - Flow: interview → outline → specimen picker → preview → structured editor → PDF + caption.
+  - App look (chosen 2026-12-09): **Acid console.** Pure black (#000000) with #0D0D0D surfaces and #262626 lines, white text (#FAFAFA, muted #8C8C8C), one acid-yellow accent (#E8FF3A), all type in Martian Mono. Dark only. This is the app's own look; decks still get a fresh design every time.
+  - Hosting it as a real SaaS (accounts, a hosted model API, deploy) comes later.
 - **Phase 2 — Product.** Payments (Stripe/Razorpay), brand kits, PPTX export, and direct posting to LinkedIn, X and other socials.
 
 ## Risks
