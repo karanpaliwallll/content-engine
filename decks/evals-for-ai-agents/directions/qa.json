@@ -1,0 +1,14 @@
+{
+  "input": "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions.html",
+  "pageCount": 5,
+  "problems": [],
+  "badFonts": [],
+  "failedRequests": [],
+  "outputs": [
+    "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions\\pages\\page-01.png",
+    "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions\\pages\\page-02.png",
+    "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions\\pages\\page-03.png",
+    "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions\\pages\\page-04.png",
+    "C:\\Claude Code\\Content Engine\\decks\\evals-for-ai-agents\\directions\\pages\\page-05.png"
+  ]
+}

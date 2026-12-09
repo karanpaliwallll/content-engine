@@ -53,6 +53,33 @@
         "#a6f4b8",
         "#1d4630"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "deck": "agentic-engineering",
+      "display": "Instrument Serif",
+      "text": "Instrument Sans",
+      "archetype": "architect monograph",
+      "signature": "dimension lines and vertical sheet labels",
+      "palette": [
+        "#ece7dc",
+        "#1e2219",
+        "#ff5a1f"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "deck": "evals-for-ai-agents",
+      "display": "Gloock",
+      "text": "IBM Plex Serif",
+      "archetype": "scientific journal / scorecard",
+      "signature": "tracked-score motif (ticks, tally dots, running count) in a different shape per page",
+      "palette": [
+        "#121212",
+        "#EDEDE8",
+        "#7FD858",
+        "#4A4A46"
+      ]
     }
   ]
 }

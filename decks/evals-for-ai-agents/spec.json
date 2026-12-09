@@ -1,0 +1,38 @@
+{
+  "slug": "evals-for-ai-agents",
+  "case": 2,
+  "direction": {
+    "name": "Scorecard",
+    "display": "Gloock",
+    "text": "IBM Plex Serif",
+    "mono": "IBM Plex Mono",
+    "palette": { "ground": "#121212", "panel": "#181818", "ink": "#EDEDE8", "accent": "#7FD858", "muted": "#4A4A46" },
+    "signature": "the tracked-score motif (ticks, tally dots, a running count) recurs in a different shape on every page"
+  },
+  "pages": [
+    { "n": 1, "section": "cover", "slots": { "title": "Evals for AI Agents.", "subtitle": "The tests that tell you an agent works before you trust it with real work.", "marker": "EXPLAINER", "brand": "profile" } },
+    { "n": 2, "section": "problem", "slots": { "tag": "01 // SHIPPED ON VIBES", "headline": "Two examples passed. You shipped anyway.",
+      "body": "You change a prompt. You swap a model. You try two examples, they look fine, you ship. The agent now meets thousands of real inputs you never checked. Most are fine. Some aren't — and nothing tells you which, until a user does.",
+      "kicker": "A glance is not a test.",
+      "visual-1": { "kind": "infographic", "mode": "generated", "idea": "a flashlight beam checking two cells in a vast dark grid of possible inputs",
+                    "src": "assets/gen/p02-flashlight.svg", "prompt": "assets/gen/p02-flashlight.prompt.md", "provider": "model-drawn" } } },
+    { "n": 3, "section": "definition", "slots": { "tag": "02 // NOT A VIBE CHECK", "headline": "An eval is not a vibe check.",
+      "body": "Not trying a couple of examples and nodding. An eval is three fixed parts: a set of real tasks pulled from how the agent is actually used, a way to grade each answer, and a score you track across every single change — not just the risky-looking ones.",
+      "list": ["TASKS — pulled from real use, not made up.", "GRADER — code where it can. A judge model where it must.", "SCORE — tracked across every change, not just the big ones."],
+      "kicker": "Vibes don't compose. Scores do." } },
+    { "n": 4, "section": "how-it-works", "slots": { "tag": "03 // HOW IT RUNS", "headline": "Collect. Define good. Grade. Run. Watch.",
+      "body": "Not a one-time test suite. Collect real tasks. Decide what a good answer looks like. Grade the answers — code where you can, a judge model where you need real judgment. Run the set on every change, prompt or model. Watch the score move, and ship only when it doesn't drop.",
+      "kicker": "It isn't done once. It runs on every change.",
+      "visual-1": { "kind": "infographic", "mode": "illustrated", "idea": "the 5 steps (Collect, Define good, Grade, Run, Watch) as a 5-node cycle, since it reruns on every change" } } },
+    { "n": 5, "section": "where-others-stop", "slots": { "tag": "04 // WHERE THE OTHERS STOP", "headline": "Three things people confuse with evals.",
+      "body": "Each one gives you something real. None of them gives you a repeatable, comparable score before you ship.",
+      "visual-1": { "kind": "structured", "form": "comparison grid", "rows": ["UNIT TESTS", "VIBE CHECKS", "USER COMPLAINTS"] },
+      "kicker": "A complaint is the eval you ran in production." } },
+    { "n": 6, "section": "principles", "slots": { "tag": "05 // THE RULES", "headline": "Four rules, no exceptions.",
+      "body": "What holds up once the vibe checks are gone.",
+      "visual-1": { "kind": "structured", "form": "rule cards", "items": ["Grade real tasks, not toy ones.", "Let code grade what it can.", "Score every change, not just the big ones.", "One pass means nothing. Track the trend."] },
+      "kicker": "Discipline here is cheaper than debugging in prod." } },
+    { "n": 7, "section": "closing", "slots": { "title": "THANK YOU.", "ending": "If you can't measure it, you're just hoping.", "brand": "profile" } }
+  ],
+  "caption": "caption.md"
+}

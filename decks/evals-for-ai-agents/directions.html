@@ -1,0 +1,220 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Darker+Grotesque:wght@300..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo+Mono:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Staatliches&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chivo:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Epilogue:wght@100..900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap">
+<link rel="stylesheet" href="file:///C:/Claude%20Code/Content%20Engine/skill/assets/base.css">
+<script src="file:///C:/Claude%20Code/Content%20Engine/skill/assets/fit.js"></script>
+<style>
+  .card { font-family: var(--text); background: var(--ground); color: var(--ink); }
+  .brand { position:absolute; top:90px; right:72px; text-align:right; }
+  .brand .eyebrow { font-family: var(--display); font-weight:800; text-transform:uppercase; font-size:26px; line-height:0.95; letter-spacing:0.02em; }
+  .brand .credit { font-family: var(--text); font-weight:400; font-size:16px; line-height:1.3; margin-top:10px; opacity:.85; }
+  .marker { position:absolute; left:72px; top:90px; font-family: var(--mono); font-size:14px; letter-spacing:.14em; text-transform:uppercase; opacity:.7; }
+  .cover-title { position:absolute; left:72px; top:150px; width:1000px; font-family: var(--display); line-height:0.86; letter-spacing:var(--tracking,0); }
+  .subtitle { position:absolute; left:72px; bottom:272px; width:820px; font-family: var(--text); font-size:19px; line-height:1.4; }
+  .strip { position:absolute; left:0; right:0; bottom:0; height:264px; background: var(--strip-bg); border-top: var(--strip-border); display:flex; }
+  .strip .col { padding:28px 32px; box-sizing:border-box; }
+  .col-name { width:340px; }
+  .col-name .name { font-family: var(--display); font-size:30px; line-height:1.0; margin-bottom:8px; }
+  .col-name .why { font-family: var(--text); font-size:14px; line-height:1.4; opacity:.8; }
+  .col-swatch { width:300px; display:flex; flex-direction:column; justify-content:center; gap:8px; }
+  .swatch-row { display:flex; align-items:center; gap:10px; }
+  .swatch { width:28px; height:28px; border-radius:3px; flex:none; }
+  .swatch-row span { font-family: var(--mono); font-size:13px; }
+  .col-body { width:360px; display:flex; align-items:center; }
+  .col-body p { font-family: var(--text); font-size:16px; line-height:1.45; margin:0; }
+  .col-sig { flex:1; position:relative; display:flex; align-items:center; justify-content:center; }
+  .arch-label { position:absolute; left:32px; top:14px; font-family: var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; opacity:.6; }
+</style>
+</head><body>
+
+<!-- A: Grading Room -->
+<section class="page card" style="
+  --display:'Darker Grotesque'; --text:'Schibsted Grotesk'; --mono:'IBM Plex Mono';
+  --ground:#F3EFE4; --ink:#1B1B18; --strip-bg:#E9E2D0; --strip-border:3px solid #1B1B18;">
+  <div class="marker">Explainer</div>
+  <div class="brand">
+    <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+    <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+  </div>
+  <div class="cover-title" style="font-weight:800; font-size:168px; color:#1B1B18;">EVALS FOR<br>AI AGENTS.</div>
+  <div class="subtitle">The tests that tell you an agent works before you trust it with real work.</div>
+  <div class="strip">
+    <div class="arch-label">A · old-school spec sheet</div>
+    <div class="col col-name">
+      <div class="name">Grading Room</div>
+      <div class="why">Evals are literally grading — a report card reads as its native format, red pen and all.</div>
+    </div>
+    <div class="col col-swatch">
+      <div class="swatch-row"><div class="swatch" style="background:#F3EFE4; border:1px solid #1B1B18;"></div><span>#F3EFE4 ground</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#1B1B18;"></div><span>#1B1B18 ink</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#C81E2B;"></div><span>#C81E2B accent</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#8C8575;"></div><span>#8C8575 muted</span></div>
+    </div>
+    <div class="col col-body">
+      <p style="font-family:'Schibsted Grotesk';">"People change a prompt or a model, try two examples by hand, and ship."</p>
+    </div>
+    <div class="col col-sig">
+      <div style="position:relative; width:160px; height:160px;">
+        <div style="position:absolute; left:10px; top:40px; width:70px; height:70px; border:5px solid #C81E2B; border-radius:50%; transform:rotate(-8deg);"></div>
+        <svg style="position:absolute; left:28px; top:60px;" width="36" height="28" viewBox="0 0 36 28"><path d="M2 14 L13 25 L34 2" stroke="#C81E2B" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div style="position:absolute; right:0; top:48px; font-family:'IBM Plex Mono'; font-weight:700; font-size:34px; color:#C81E2B; transform:rotate(-6deg);">4/5</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- B: Control Group -->
+<section class="page card" style="
+  --display:'Archivo Black'; --text:'Archivo'; --mono:'Chivo Mono';
+  --ground:#F5F4F0; --ink:#101010; --strip-bg:#101010; --strip-border:3px solid #2451FF;">
+  <div class="marker" style="color:#101010;">Explainer</div>
+  <div class="brand" style="color:#101010;">
+    <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+    <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+  </div>
+  <div class="cover-title" style="font-size:138px; color:#101010; letter-spacing:-0.01em;">EVALS FOR<br>AI AGENTS.</div>
+  <div class="subtitle" style="color:#101010;">The tests that tell you an agent works before you trust it with real work.</div>
+  <div class="strip" style="color:#F5F4F0;">
+    <div class="arch-label" style="color:#F5F4F0; opacity:.6;">B · clinical trial report</div>
+    <div class="col col-name">
+      <div class="name" style="font-family:'Archivo Black'; font-size:26px;">Control Group</div>
+      <div class="why">A skeptic's palette: nothing is trusted until it's measured, flagged in clinical blue.</div>
+    </div>
+    <div class="col col-swatch">
+      <div class="swatch-row"><div class="swatch" style="background:#F5F4F0; border:1px solid #333;"></div><span>#F5F4F0 ground</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#101010;"></div><span>#101010 ink</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#2451FF;"></div><span>#2451FF accent</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#B8B4A8;"></div><span>#B8B4A8 muted</span></div>
+    </div>
+    <div class="col col-body">
+      <p style="font-family:'Archivo';">Try two examples by hand, and <span style="background:rgba(36,81,255,.45); padding:0 4px;">ship anyway.</span></p>
+    </div>
+    <div class="col col-sig">
+      <div style="font-family:'Chivo Mono'; font-size:16px; line-height:1.6;">
+        <div><span style="color:#2451FF;">&gt;</span> n = 1 sample</div>
+        <div><span style="color:#2451FF;">&gt;</span> conclusion: unsound</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- C: Field Manual -->
+<section class="page card" style="
+  --display:'Staatliches'; --text:'Chivo'; --mono:'JetBrains Mono';
+  --ground:#23271C; --ink:#EDE8D8; --strip-bg:#1A1D14; --strip-border:3px solid #E8A33D;">
+  <div class="marker">Explainer</div>
+  <div class="brand">
+    <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+    <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+  </div>
+  <div class="cover-title" style="font-size:176px; color:#EDE8D8; letter-spacing:0.01em;">EVALS FOR<br>AI AGENTS.</div>
+  <div class="subtitle">The tests that tell you an agent works before you trust it with real work.</div>
+  <div class="strip">
+    <div class="arch-label">C · field manual</div>
+    <div class="col col-name">
+      <div class="name" style="font-size:34px;">Field Manual</div>
+      <div class="why">Evals as a procedure to run every time, not a one-off check — numbered, stamped, repeatable.</div>
+    </div>
+    <div class="col col-swatch">
+      <div class="swatch-row"><div class="swatch" style="background:#23271C; border:1px solid #EDE8D8;"></div><span>#23271C ground</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#EDE8D8;"></div><span>#EDE8D8 ink</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#E8A33D;"></div><span>#E8A33D accent</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#5B6350;"></div><span>#5B6350 muted</span></div>
+    </div>
+    <div class="col col-body">
+      <p style="font-family:'Chivo';">Collect real tasks. Decide what good looks like. Grade. Run on every change.</p>
+    </div>
+    <div class="col col-sig">
+      <div style="position:relative; width:170px; height:120px;">
+        <div style="position:absolute; left:0; top:10px; width:56px; height:56px; border:2px solid #E8A33D; display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono'; font-size:22px; color:#E8A33D;">01</div>
+        <div style="position:absolute; right:0; top:28px; border:3px solid #E8A33D; color:#E8A33D; font-family:'JetBrains Mono'; font-weight:700; font-size:16px; padding:6px 12px; transform:rotate(-7deg); letter-spacing:.1em;">PASS</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- D: Scorecard -->
+<section class="page card" style="
+  --display:'Gloock'; --text:'IBM Plex Serif'; --mono:'IBM Plex Mono';
+  --ground:#121212; --ink:#EDEDE8; --strip-bg:#181818; --strip-border:3px solid #7FD858;">
+  <div class="marker">Explainer</div>
+  <div class="brand">
+    <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+    <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+  </div>
+  <div class="cover-title" style="font-size:150px; color:#EDEDE8;">Evals for<br>AI Agents.</div>
+  <div class="subtitle">The tests that tell you an agent works before you trust it with real work.</div>
+  <div class="strip">
+    <div class="arch-label">D · scientific journal</div>
+    <div class="col col-name">
+      <div class="name" style="font-size:30px;">Scorecard</div>
+      <div class="why">The whole idea is a tracked score — so the deck reads like a running tally, page to page.</div>
+    </div>
+    <div class="col col-swatch">
+      <div class="swatch-row"><div class="swatch" style="background:#121212; border:1px solid #555;"></div><span>#121212 ground</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#EDEDE8;"></div><span>#EDEDE8 ink</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#7FD858;"></div><span>#7FD858 accent</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#4A4A46;"></div><span>#4A4A46 muted</span></div>
+    </div>
+    <div class="col col-body">
+      <p style="font-family:'IBM Plex Serif';">One passing run means nothing — track the trend.</p>
+    </div>
+    <div class="col col-sig">
+      <div style="font-family:'IBM Plex Mono'; font-size:20px; letter-spacing:.08em;">
+        <span style="color:#7FD858;">✓</span> <span style="color:#7FD858;">✓</span> <span style="color:#555;">✕</span> <span style="color:#7FD858;">✓</span>
+        <div style="margin-top:10px; font-size:15px; color:#7FD858;">SCORE 3/4</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- E: Riso Audit -->
+<section class="page card" style="
+  --display:'Anton'; --text:'Epilogue'; --mono:'Martian Mono';
+  --ground:#1E1A22; --ink:#F2EFEA; --strip-bg:#140F18; --strip-border:3px solid #2BA5A0;">
+  <div class="marker">Explainer</div>
+  <div class="brand">
+    <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+    <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+  </div>
+  <div class="cover-title" style="font-size:160px; color:#F2EFEA;">EVALS FOR<br>AI AGENTS.</div>
+  <div class="subtitle">The tests that tell you an agent works before you trust it with real work.</div>
+  <div class="strip">
+    <div class="arch-label">E · risograph audit</div>
+    <div class="col col-name">
+      <div class="name" style="font-size:28px;">Riso Audit</div>
+      <div class="why">A deliberate two-colour misregistration on numbers — a visual pun for drift you didn't measure.</div>
+    </div>
+    <div class="col col-swatch">
+      <div class="swatch-row"><div class="swatch" style="background:#1E1A22; border:1px solid #666;"></div><span>#1E1A22 ground</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#F2EFEA;"></div><span>#F2EFEA ink</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#2BA5A0;"></div><span>#2BA5A0 teal</span></div>
+      <div class="swatch-row"><div class="swatch" style="background:#E8662C;"></div><span>#E8662C orange</span></div>
+    </div>
+    <div class="col col-body">
+      <p style="font-family:'Epilogue';">Things break quietly. There's no signal until it's already in production.</p>
+    </div>
+    <div class="col col-sig">
+      <div data-deco style="position:relative; width:120px; height:100px; font-family:'Anton'; font-size:76px; line-height:1;">
+        <div style="position:absolute; left:0; top:0; color:#2BA5A0;">04</div>
+        <div style="position:absolute; left:4px; top:4px; color:#E8662C; mix-blend-mode:screen;">04</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body></html>

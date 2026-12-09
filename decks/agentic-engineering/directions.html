@@ -1,0 +1,252 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<title>Agentic Engineering: direction specimens</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Instrument+Sans:wght@400..700&family=Geist+Mono:wght@400..700&family=Martian+Mono:wght@400..700&family=Archivo+Black&family=Caveat:wght@500..700&family=JetBrains+Mono:wght@400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400..800&family=Syne:wght@600..800&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=tanker@400&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=erode@400,500,600&display=swap">
+<link rel="stylesheet" href="../../skill/assets/base.css">
+<script src="../../skill/assets/fit.js"></script>
+<style>
+/* ---------- shared anatomy ---------- */
+.page { background:var(--ground); color:var(--ink); font-family:var(--text); }
+.dl { position:absolute; left:72px; top:30px; display:flex; gap:12px; align-items:center; font:600 12px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; z-index:5; }
+.dl i { display:inline-block; width:18px; height:18px; border-radius:50%; box-shadow:0 0 0 1px rgba(128,128,128,.6); }
+.dl span { opacity:.75; }
+[data-slot="brand"] { right:72px; top:90px; width:340px; text-align:right; z-index:3; }
+[data-slot="brand"] .eyebrow { font-family:var(--display); font-weight:var(--bw,700); text-transform:uppercase; font-size:var(--bs,28px); line-height:.95; letter-spacing:var(--bls,0); }
+[data-slot="brand"] .credit { margin-top:12px; font-size:17px; line-height:1.3; }
+[data-slot="title"] { left:56px; top:206px; width:1344px; height:440px; margin:0; font-family:var(--display); font-weight:var(--tw,400); font-size:var(--ts,320px); line-height:var(--tlh,.86); letter-spacing:var(--tls,0); white-space:nowrap; text-transform:var(--tt,uppercase); z-index:2; }
+[data-slot="subtitle"] { left:72px; bottom:92px; width:660px; font-size:19px; line-height:1.45; margin:0; z-index:3; }
+.mk { display:inline-block; margin-right:10px; padding:5px 9px; font:600 12px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; vertical-align:2px; border:1.5px solid currentColor; }
+
+[data-slot="tag"] { right:72px; top:48px; font:600 13px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; }
+[data-slot="headline"] { left:72px; top:118px; width:640px; height:320px; margin:0; font-family:var(--display); font-weight:var(--tw,400); font-size:var(--hs,128px); line-height:var(--hlh,.9); letter-spacing:var(--tls,0); text-transform:var(--tt,uppercase); }
+[data-slot="body"] { left:72px; top:476px; width:560px; font-size:20px; line-height:1.5; margin:0; }
+.folio { position:absolute; left:72px; bottom:44px; font:600 13px/1 var(--mono); letter-spacing:.12em; }
+[data-slot="kicker"] { right:72px; bottom:40px; width:600px; text-align:right; font-size:19px; margin:0; }
+
+.scale { position:absolute; left:770px; top:150px; width:614px; }
+.scale .hd { display:flex; justify-content:space-between; align-items:center; }
+.scale .hd b { font:700 13px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; padding:11px 14px; }
+.scale .bar { position:relative; height:var(--barh,6px); margin:20px 0 10px; }
+.scale .row { display:flex; flex-wrap:wrap; align-items:baseline; padding:20px 0; border-top:1px solid var(--rule); }
+.scale .row .k { width:100%; margin-bottom:12px; font:600 12px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; opacity:.7; }
+.scale .row .l { font-size:21px; opacity:.62; }
+.scale .row .lead { flex:1; margin:0 16px; align-self:center; border-bottom:var(--lead, 0 none); }
+.scale .row .r { font-size:21px; font-weight:600; text-align:right; }
+
+/* ======================= A · SITE OFFICE ======================= */
+.da { --ground:#ffd21f; --ink:#141414; --display:'Tanker', sans-serif; --text:'Satoshi', sans-serif; --mono:'JetBrains Mono', monospace;
+      --bw:400; --bs:32px; --ts:340px; --tlh:.8; --hs:132px; --rule:rgba(20,20,20,.28); --barh:18px; }
+.da .haz { position:absolute; left:0; width:1456px; height:30px; background:repeating-linear-gradient(-45deg,#141414 0 22px,#ffd21f 22px 44px); border-top:4px solid #141414; border-bottom:4px solid #141414; }
+.da [data-slot="tag"] { background:#141414; color:#ffd21f; padding:12px 18px; }
+.da .plate { position:absolute; right:72px; bottom:92px; background:#141414; color:#ffd21f; padding:14px 20px; font:700 14px/1.35 var(--mono); letter-spacing:.1em; text-transform:uppercase; text-align:right; }
+.da .scale .hd b:first-child { border:2px solid #141414; }
+.da .scale .hd b:last-child { background:#141414; color:#ffd21f; }
+.da .scale .bar { background:repeating-linear-gradient(-45deg,#141414 0 12px,transparent 12px 24px); border:2px solid #141414; }
+
+/* ======================= B · ARCHITECT MONOGRAPH ======================= */
+.db { --ground:#ece7dc; --ink:#1e2219; --accent:#ff5a1f; --display:'Instrument Serif', serif; --text:'Instrument Sans', sans-serif; --mono:'Geist Mono', monospace;
+      --bw:400; --bs:32px; --bls:.02em; --ts:340px; --tlh:.88; --tls:-.02em; --tt:none; --hs:118px; --hlh:.92; --rule:rgba(30,34,25,.22); --barh:2px; }
+.db [data-slot="title"] i { color:var(--accent); }
+.db .vl { position:absolute; font:500 12px/1 var(--mono); letter-spacing:.22em; text-transform:uppercase; white-space:nowrap; }
+.db .vl.left { left:28px; bottom:72px; writing-mode:vertical-rl; transform:rotate(180deg); }
+.db .vl.right { right:28px; top:72px; writing-mode:vertical-rl; }
+.db .dim { position:absolute; left:72px; width:1312px; top:650px; height:2px; background:var(--ink); }
+.db .dim::before, .db .dim::after { content:""; position:absolute; top:-9px; width:2px; height:20px; background:var(--ink); }
+.db .dim::before { left:0; } .db .dim::after { right:0; }
+.db .dim b { position:absolute; left:50%; top:-9px; transform:translateX(-50%); background:var(--ground); padding:0 14px; font:500 13px/20px var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--accent); white-space:nowrap; }
+.db [data-slot="subtitle"] { bottom:72px; }
+.db [data-slot="tag"] { color:var(--accent); }
+.db .scale .hd b { font:italic 400 30px/1 var(--display); letter-spacing:0; text-transform:none; padding:0; }
+.db .scale .hd b:last-child { color:var(--accent); }
+.db .scale .bar { background:var(--ink); }
+.db .scale .bar::before, .db .scale .bar::after { content:""; position:absolute; top:-9px; width:2px; height:20px; background:var(--ink); }
+.db .scale .bar::before { left:0; } .db .scale .bar::after { right:0; }
+
+/* ======================= C · BLUEPRINT NIGHT ======================= */
+.dc { --ground:#0e2350; --ink:#eaf2ff; --accent:#7fe3ff; --accent2:#ff8a3d; --display:'Clash Display', sans-serif; --text:'Switzer', sans-serif; --mono:'Martian Mono', monospace;
+      --bw:600; --bs:26px; --tw:600; --ts:300px; --tlh:.9; --tls:-.01em; --hs:104px; --hlh:.95; --rule:rgba(127,227,255,.25); --barh:2px; }
+.dc { background-image:linear-gradient(rgba(127,227,255,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(127,227,255,.14) 1px,transparent 1px),linear-gradient(rgba(127,227,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(127,227,255,.06) 1px,transparent 1px);
+      background-size:160px 160px,160px 160px,32px 32px,32px 32px; background-position:-1px -1px; }
+.dc .ann { position:absolute; inset:0; width:1456px; height:816px; pointer-events:none; }
+.dc .lab { position:absolute; font:500 12px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--accent); background:var(--ground); padding:4px 8px; white-space:nowrap; }
+.dc [data-slot="tag"] { color:var(--accent); border:1.5px solid var(--accent); padding:10px 14px; }
+.dc .mk { color:var(--accent2); }
+.dc .scale .hd b { border:1.5px solid var(--ink); }
+.dc .scale .hd b:last-child { border-color:var(--accent2); color:var(--accent2); }
+.dc .scale .bar { background:var(--accent); }
+.dc .scale .bar::before, .dc .scale .bar::after { content:""; position:absolute; top:-6px; border:7px solid transparent; }
+.dc .scale .bar::before { left:-2px; border-right-color:var(--accent); border-left-width:0; }
+.dc .scale .bar::after { right:-2px; border-left-color:var(--accent); border-right-width:0; }
+.dc .scale .row .r { color:var(--accent); }
+
+/* ======================= D · SPEC SHEET ======================= */
+.dd { --ground:#d9d1f7; --ink:#121212; --accent:#ff4f7b; --mint:#bff0d4; --display:'Archivo Black', sans-serif; --text:'Erode', serif; --mono:'JetBrains Mono', monospace; --hand:'Caveat', cursive;
+      --bw:400; --bs:26px; --ts:300px; --tlh:.92; --tls:-.04em; --tt:lowercase; --hs:96px; --hlh:.98; --rule:rgba(18,18,18,.3); --barh:14px; --lead:2px dotted #121212; }
+.dd [data-slot="title"] .pn { font:600 15px/1 var(--mono); letter-spacing:.1em; vertical-align:top; margin-left:10px; text-transform:uppercase; }
+.dd .note { position:absolute; font:600 30px/1.05 var(--hand); color:var(--ink); }
+.dd .leader { position:absolute; border-top:3px dotted var(--ink); }
+.dd .dot { position:absolute; width:14px; height:14px; border-radius:50%; background:var(--accent); border:2px solid var(--ink); }
+.dd [data-slot="tag"] { background:var(--mint); border:2px solid var(--ink); padding:10px 14px; }
+.dd .scale .hd b { background:#fff; border:2px solid var(--ink); }
+.dd .scale .hd b:last-child { background:var(--accent); }
+.dd .scale .bar { background:linear-gradient(90deg,#fff,var(--accent)); border:2px solid var(--ink); }
+.dd .scale .row .l, .dd .scale .row .r { font-family:var(--text); }
+
+/* ======================= E · CONTROL ROOM ======================= */
+.de { --ground:#0c0d0b; --ink:#f2f2ea; --accent:#c8ff2e; --display:'Syne', sans-serif; --text:'Manrope', sans-serif; --mono:'IBM Plex Mono', monospace;
+      --bw:800; --bs:21px; --tw:800; --ts:300px; --tlh:.92; --tls:-.04em; --tt:lowercase; --hs:104px; --hlh:.95; --rule:rgba(242,242,234,.18); --barh:8px; }
+.de .hl { background:linear-gradient(transparent 58%, var(--accent) 58%, var(--accent) 86%, transparent 86%); padding:0 .04em; }
+.de .crop { position:absolute; width:34px; height:34px; border-color:var(--ink); border-style:solid; border-width:0; opacity:.7; }
+.de .crop.tl { left:22px; top:22px; border-left-width:1.5px; border-top-width:1.5px; }
+.de .crop.tr { right:22px; top:22px; border-right-width:1.5px; border-top-width:1.5px; }
+.de .crop.bl { left:22px; bottom:22px; border-left-width:1.5px; border-bottom-width:1.5px; }
+.de .crop.br { right:22px; bottom:22px; border-right-width:1.5px; border-bottom-width:1.5px; }
+.de .reg { position:absolute; width:30px; height:30px; border:1.5px solid var(--ink); border-radius:50%; opacity:.7; }
+.de .reg::before, .de .reg::after { content:""; position:absolute; background:var(--ink); }
+.de .reg::before { left:50%; top:-8px; bottom:-8px; width:1.5px; transform:translateX(-50%); }
+.de .reg::after { top:50%; left:-8px; right:-8px; height:1.5px; transform:translateY(-50%); }
+.de [data-slot="tag"] { background:var(--accent); color:#0c0d0b; padding:10px 14px; }
+.de .mk { color:var(--accent); }
+.de .scale .hd b { border:1.5px solid var(--ink); }
+.de .scale .hd b:last-child { background:var(--accent); color:#0c0d0b; border-color:var(--accent); }
+.de .scale .bar { background:linear-gradient(90deg, rgba(200,255,46,.15), var(--accent)); }
+.de .scale .row .r { color:var(--accent); }
+</style>
+</head><body>
+
+<!-- ============ A · SITE OFFICE ============ -->
+<section class="page da">
+  <div class="dl"><span>A · Site Office: agents are the crew, you run the site</span><i style="background:#ffd21f"></i><i style="background:#141414"></i><i style="background:#ffffff"></i></div>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 data-slot="title" data-fit>Agentic<br>Engineering</h1>
+  <p data-slot="subtitle"><span class="mk">Explainer</span>What comes after vibe coding: agents do the typing, people do the engineering.</p>
+  <div class="plate">Site 07<br>agents at work</div>
+  <div class="haz" style="bottom:0;"></div>
+</section>
+<section class="page da">
+  <div class="haz" style="top:0;"></div>
+  <div data-slot="tag">02 // the new name</div>
+  <h2 data-slot="headline" data-fit>Agents write it. You engineer it.</h2>
+  <p data-slot="body">Karpathy named vibe coding in 2025. In February 2026 he called the disciplined version his “current favorite” name: agentic engineering.</p>
+  <div class="scale">
+    <div class="hd"><b>Vibe coding</b><b>Agentic engineering</b></div>
+    <div class="bar"></div>
+    <div class="row"><div class="k">Who checks</div><span class="l">Nobody, really</span><span class="lead"></span><span class="r">You, every change</span></div>
+    <div class="row"><div class="k">What’s kept</div><span class="l">Whatever ran once</span><span class="lead"></span><span class="r">Tests, specs, history</span></div>
+    <div class="row"><div class="k">Where it fits</div><span class="l">Weekend demos</span><span class="lead"></span><span class="r">Work that matters</span></div>
+  </div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Same AI. Different discipline.</p>
+</section>
+
+<!-- ============ B · ARCHITECT MONOGRAPH ============ -->
+<section class="page db">
+  <div class="dl"><span>B · Architect Monograph: the person draws the plan, the agents build to it</span><i style="background:#ece7dc"></i><i style="background:#1e2219"></i><i style="background:#ff5a1f"></i><i style="background:#8a917e"></i></div>
+  <div class="vl left">Sheet 01 / 07 · Cover · Scale 1:1</div>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 data-slot="title" data-fit>Agentic<br><i>Engineering.</i></h1>
+  <div class="dim"><b>the human sets the scale</b></div>
+  <p data-slot="subtitle"><span class="mk">Explainer</span>What comes after vibe coding: agents do the typing, people do the engineering.</p>
+</section>
+<section class="page db">
+  <div class="vl right">Sheet 03 / 07 · Elevation · Two ends of one scale</div>
+  <div data-slot="tag">02 // the new name</div>
+  <h2 data-slot="headline" data-fit>Agents write it. You <i style="color:var(--accent)">engineer</i> it.</h2>
+  <p data-slot="body">Karpathy named vibe coding in 2025. In February 2026 he called the disciplined version his “current favorite” name: agentic engineering.</p>
+  <div class="scale">
+    <div class="hd"><b>Vibe coding</b><b>Agentic engineering</b></div>
+    <div class="bar"></div>
+    <div class="row"><div class="k">Who checks</div><span class="l">Nobody, really</span><span class="lead"></span><span class="r">You, every change</span></div>
+    <div class="row"><div class="k">What’s kept</div><span class="l">Whatever ran once</span><span class="lead"></span><span class="r">Tests, specs, history</span></div>
+    <div class="row"><div class="k">Where it fits</div><span class="l">Weekend demos</span><span class="lead"></span><span class="r">Work that matters</span></div>
+  </div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Same AI. Different discipline.</p>
+</section>
+
+<!-- ============ C · BLUEPRINT NIGHT ============ -->
+<section class="page dc">
+  <div class="dl"><span>C · Blueprint Night: the work is drawn and measured before anyone builds</span><i style="background:#0e2350"></i><i style="background:#eaf2ff"></i><i style="background:#7fe3ff"></i><i style="background:#ff8a3d"></i></div>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 data-slot="title" data-fit>Agentic<br>Engineering</h1>
+  <svg class="ann" viewBox="0 0 1456 816"><g stroke="#7fe3ff" stroke-width="1.5" fill="#7fe3ff">
+    <path d="M40 216 V620" fill="none"/><path d="M33 216 H47 M33 620 H47" fill="none"/>
+    <path d="M40 216 l-5 12 h10 z M40 620 l-5 -12 h10 z" stroke="none"/>
+    <path d="M60 650 H1396" fill="none"/><path d="M60 643 V657 M1396 643 V657" fill="none"/>
+    <path d="M60 650 l12 -5 v10 z M1396 650 l-12 -5 v10 z" stroke="none"/>
+  </g></svg>
+  <div class="lab" style="left:640px; top:642px;">spec · agents build · you approve</div>
+  <p data-slot="subtitle"><span class="mk">Explainer</span>What comes after vibe coding: agents do the typing, people do the engineering.</p>
+</section>
+<section class="page dc">
+  <div data-slot="tag">02 // the new name</div>
+  <h2 data-slot="headline" data-fit>Agents write it. You engineer it.</h2>
+  <p data-slot="body">Karpathy named vibe coding in 2025. In February 2026 he called the disciplined version his “current favorite” name: agentic engineering.</p>
+  <div class="scale">
+    <div class="hd"><b>Vibe coding</b><b>Agentic engineering</b></div>
+    <div class="bar"></div>
+    <div class="row"><div class="k">Who checks</div><span class="l">Nobody, really</span><span class="lead"></span><span class="r">You, every change</span></div>
+    <div class="row"><div class="k">What’s kept</div><span class="l">Whatever ran once</span><span class="lead"></span><span class="r">Tests, specs, history</span></div>
+    <div class="row"><div class="k">Where it fits</div><span class="l">Weekend demos</span><span class="lead"></span><span class="r">Work that matters</span></div>
+  </div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Same AI. Different discipline.</p>
+</section>
+
+<!-- ============ D · SPEC SHEET ============ -->
+<section class="page dd">
+  <div class="dl"><span>D · Spec Sheet: every part labelled, nothing left to vibes</span><i style="background:#d9d1f7"></i><i style="background:#121212"></i><i style="background:#ff4f7b"></i><i style="background:#bff0d4"></i></div>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 data-slot="title" data-fit>agentic<br>engineering</h1>
+  <div class="note" style="left:800px; top:600px; width:200px; text-align:right;">a person still<br>signs it off</div>
+  <div class="leader" style="left:1014px; top:622px; width:90px;"></div>
+  <div class="dot" style="left:1110px; top:615px;"></div>
+  <p data-slot="subtitle"><span class="mk">Explainer</span>What comes after vibe coding: agents do the typing, people do the engineering.</p>
+</section>
+<section class="page dd">
+  <div data-slot="tag">02 // the new name</div>
+  <h2 data-slot="headline" data-fit>agents write it. you engineer it.</h2>
+  <p data-slot="body">Karpathy named vibe coding in 2025. In February 2026 he called the disciplined version his “current favorite” name: agentic engineering.</p>
+  <div class="scale">
+    <div class="hd"><b>Vibe coding</b><b>Agentic engineering</b></div>
+    <div class="bar"></div>
+    <div class="row"><div class="k">Who checks</div><span class="l">Nobody, really</span><span class="lead"></span><span class="r">You, every change</span></div>
+    <div class="row"><div class="k">What’s kept</div><span class="l">Whatever ran once</span><span class="lead"></span><span class="r">Tests, specs, history</span></div>
+    <div class="row"><div class="k">Where it fits</div><span class="l">Weekend demos</span><span class="lead"></span><span class="r">Work that matters</span></div>
+  </div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker" style="font-family:var(--hand); font-size:30px;">same AI. different discipline.</p>
+</section>
+
+<!-- ============ E · CONTROL ROOM ============ -->
+<section class="page de">
+  <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+  <div class="dl"><span>E · Control Room: you watch the board, the agents run the shifts</span><i style="background:#0c0d0b"></i><i style="background:#f2f2ea"></i><i style="background:#c8ff2e"></i></div>
+  <div class="reg" style="left:713px; top:752px;"></div>
+  <div data-slot="brand"><div class="eyebrow">Automated<br>Infrastructure</div><div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div></div>
+  <h1 data-slot="title" data-fit>agentic<br><span class="hl">engineering</span></h1>
+  <p data-slot="subtitle"><span class="mk">Explainer</span>What comes after vibe coding: agents do the typing, people do the engineering.</p>
+</section>
+<section class="page de">
+  <div class="crop tl"></div><div class="crop tr"></div><div class="crop bl"></div><div class="crop br"></div>
+  <div data-slot="tag">02 // the new name</div>
+  <h2 data-slot="headline" data-fit>agents write it. you <span class="hl">engineer</span> it.</h2>
+  <p data-slot="body">Karpathy named vibe coding in 2025. In February 2026 he called the disciplined version his “current favorite” name: agentic engineering.</p>
+  <div class="scale">
+    <div class="hd"><b>Vibe coding</b><b>Agentic engineering</b></div>
+    <div class="bar"></div>
+    <div class="row"><div class="k">Who checks</div><span class="l">Nobody, really</span><span class="lead"></span><span class="r">You, every change</span></div>
+    <div class="row"><div class="k">What’s kept</div><span class="l">Whatever ran once</span><span class="lead"></span><span class="r">Tests, specs, history</span></div>
+    <div class="row"><div class="k">Where it fits</div><span class="l">Weekend demos</span><span class="lead"></span><span class="r">Work that matters</span></div>
+  </div>
+  <div class="folio">03 / 07</div>
+  <p data-slot="kicker">Same AI. Different discipline.</p>
+</section>
+
+</body></html>

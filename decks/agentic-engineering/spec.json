@@ -1,0 +1,28 @@
+{
+  "slug": "agentic-engineering",
+  "case": 2,
+  "direction": { "name": "Architect Monograph", "display": "Instrument Serif", "text": "Instrument Sans", "mono": "Geist Mono",
+                 "palette": { "ground": "#ece7dc", "ink": "#1e2219", "accent": "#ff5a1f", "muted": "#8a917e", "paper": "#f5f1e8" },
+                 "signature": "drawing-sheet furniture: dimension lines with end ticks and an orange label, vertical sheet labels on the page edge, one orange italic word per headline" },
+  "pages": [
+    { "n": 1, "section": "cover", "slots": { "title": "Agentic Engineering.", "subtitle": "What comes after vibe coding: agents do the typing, people do the engineering.", "marker": "Explainer", "brand": "profile" } },
+    { "n": 2, "section": "problem", "slots": { "tag": "01 // VIBES ONLY", "headline": "Ask, accept, hope.", "kicker": "A jackpot is not a plan.",
+      "visual-1": { "kind": "infographic", "mode": "generated", "idea": "slot machine: prompt in, accept all, hope it runs",
+                    "src": "assets/gen/p02-slot.svg", "prompt": "assets/gen/p02-slot.prompt.md", "provider": "model-drawn" } } },
+    { "n": 3, "section": "definition", "slots": { "tag": "02 // THE NEW NAME", "headline": "Agents write it. You engineer it.", "kicker": "Same AI. Different discipline.",
+      "visual-1": { "kind": "structured", "form": "scale", "idea": "vibe coding to agentic engineering: who checks, what's kept, where it fits" } } },
+    { "n": 4, "section": "how-it-works", "slots": { "tag": "03 // THE NEW JOB", "headline": "From typist to architect.", "kicker": "You stopped typing. You never stopped deciding.",
+      "visual-1": { "kind": "infographic", "mode": "illustrated", "idea": "site and crew: you hold the blueprint, agents build; tasks out, results back for review" } } },
+    { "n": 5, "section": "principles", "slots": { "tag": "04 // THE HABITS", "headline": "Proof over vibes.", "kicker": "If you can't check it, you can't ship it.",
+      "visual-1": { "kind": "structured", "form": "instead-of table", "rows": 5 } } },
+    { "n": 6, "section": "principles", "slots": { "tag": "05 // STILL HUMAN", "headline": "The agent can type. It can't care.", "kicker": "Judgment doesn't compile.", "visual-1": { "kind": "text-led" } } },
+    { "n": 7, "section": "closing", "slots": { "title": "THANK YOU.", "ending": "Let the agents type. Keep the engineering.", "brand": "profile" } }
+  ],
+  "sources": [
+    "https://thenewstack.io/vibe-coding-is-passe-karpathy-has-a-new-name-for-the-future-of-software/",
+    "https://www.aol.com/articles/guy-coined-vibe-coding-says-181826669.html",
+    "https://simonwillison.net/guides/agentic-engineering-patterns/",
+    "https://addyosmani.com/blog/agentic-engineering/"
+  ],
+  "caption": "caption.md"
+}

@@ -1,0 +1,119 @@
+/* Direction: Scorecard — scientific journal / tracked-score report.
+   display: Gloock · text: IBM Plex Serif · mono: IBM Plex Mono
+   palette: ground #121212, panel #181818, ink #EDEDE8, accent #7FD858, muted #4A4A46
+   signature: the "tracked score" motif (ticks/crosses, a running tally, a fraction) recurs,
+   in a different shape on every page. */
+
+:root {
+  --display: 'Gloock', serif;
+  --text: 'IBM Plex Serif', serif;
+  --mono: 'IBM Plex Mono', monospace;
+
+  --ground: #121212;
+  --panel: #181818;
+  --panel-2: #1D1D1D;
+  --ink: #EDEDE8;
+  --ink-dim: rgba(237,237,232,.62);
+  --ink-faint: rgba(237,237,232,.34);
+  --accent: #7FD858;
+  --accent-dim: rgba(127,216,88,.16);
+  --muted: #4A4A46;
+  --rule: rgba(237,237,232,.14);
+}
+
+body { background: var(--ground); }
+.page { background: var(--ground); color: var(--ink); font-family: var(--text); }
+
+/* ---------- shared chrome: tag, folio, kicker ---------- */
+.tag {
+  font-family: var(--mono); font-size: 14px; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--ink-dim);
+}
+.folio {
+  font-family: var(--mono); font-size: 13px; color: var(--ink-faint); letter-spacing: .06em;
+}
+.kicker {
+  font-family: var(--text); font-style: italic; font-size: 19px; color: var(--ink-dim);
+  border-top: 1px solid var(--rule); padding-top: 14px;
+}
+
+/* ---------- headline / body / list ---------- */
+.headline {
+  font-family: var(--display); color: var(--ink); line-height: 1.05; letter-spacing: -0.005em;
+}
+.body-text { font-family: var(--text); font-size: 19px; line-height: 1.55; color: var(--ink-dim); }
+.body-text b, .body-text strong { color: var(--ink); font-weight: 600; }
+
+.deflist { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.deflist li {
+  font-family: var(--text); font-size: 17px; line-height: 1.4; color: var(--ink);
+  padding-left: 18px; position: relative;
+}
+.deflist li::before {
+  content: ''; position: absolute; left: 0; top: .55em; width: 7px; height: 7px;
+  background: var(--accent); border-radius: 50%;
+}
+.deflist b { font-family: var(--mono); font-size: 13px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 4px; }
+
+/* ---------- bookends ---------- */
+.brand { text-align: right; color: var(--ink); }
+.brand .eyebrow { font-family: var(--display); font-size: 27px; line-height: .98; letter-spacing: .01em; }
+.brand .credit { font-family: var(--text); font-size: 16px; line-height: 1.35; color: var(--ink-dim); margin-top: 10px; }
+
+.bookend-title { font-family: var(--display); color: var(--ink); line-height: .88; }
+.bookend-sub { font-family: var(--text); font-size: 19px; color: var(--ink-dim); line-height: 1.5; }
+.marker {
+  font-family: var(--mono); font-size: 13px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ---------- figure / visual frame ---------- */
+.frame {
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 4px;
+  position: relative; overflow: hidden;
+}
+.fig-cap {
+  font-family: var(--mono); font-size: 12px; color: var(--ink-faint); letter-spacing: .04em;
+}
+.chip {
+  position: absolute; font-family: var(--mono); font-size: 13px; color: var(--ink);
+  background: rgba(18,18,18,.82); border: 1px solid var(--rule); padding: 6px 10px; border-radius: 3px;
+  line-height: 1.3;
+}
+.chip .dim { color: var(--ink-dim); }
+.pin {
+  position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-dim);
+}
+
+/* ---------- comparison grid (page 05) ---------- */
+.grid-table { width: 100%; border-collapse: collapse; }
+.grid-table th {
+  font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--ink-faint); text-align: left; font-weight: 400; padding: 0 20px 14px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.grid-table td {
+  font-family: var(--text); font-size: 16px; color: var(--ink-dim); vertical-align: top;
+  padding: 18px 20px 18px 0; border-bottom: 1px solid var(--rule);
+}
+.grid-table td.row-name { font-family: var(--mono); font-size: 15px; color: var(--ink); white-space: nowrap; }
+.grid-table tr:last-child td { border-bottom: none; }
+.x-mark, .check-mark { font-family: var(--mono); }
+.x-mark { color: var(--muted); }
+.check-mark { color: var(--accent); }
+
+/* ---------- rule cards (page 06) ---------- */
+.rule-card {
+  background: var(--panel); border: 1px solid var(--rule); border-radius: 4px;
+  padding: 26px 28px; display: flex; flex-direction: column; justify-content: space-between;
+}
+.rule-card .num {
+  font-family: var(--mono); font-size: 13px; color: var(--accent); letter-spacing: .08em;
+}
+.rule-card .rule-text {
+  font-family: var(--text); font-size: 21px; color: var(--ink); line-height: 1.4; margin-top: 12px;
+}
+.rule-card .tally { display: flex; gap: 10px; margin-top: 18px; }
+.rule-card .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); display: block; }
+.rule-card .dot.on { background: var(--accent); }

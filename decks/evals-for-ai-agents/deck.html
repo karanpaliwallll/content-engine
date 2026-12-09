@@ -1,0 +1,207 @@
+<!doctype html>
+<html><head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="file:///C:/Claude%20Code/Content%20Engine/skill/assets/base.css">
+<link rel="stylesheet" href="design.css">
+<script src="file:///C:/Claude%20Code/Content%20Engine/skill/assets/fit.js"></script>
+</head><body>
+
+<!-- ============ PAGE 1 — COVER ============ -->
+<section class="page p-cover" data-section="cover">
+  <div class="safe">
+    <div class="marker" data-slot="marker" style="position:absolute; left:0; top:0;">EXPLAINER</div>
+    <div class="brand" data-slot="brand" style="position:absolute; right:0; top:34px;">
+      <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+      <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+    </div>
+    <div class="bookend-title" data-slot="title" data-fit data-fit-min="90"
+         style="position:absolute; left:0; top:114px; width:1200px; height:430px; font-size:208px;">Evals for<br>AI Agents.</div>
+    <div class="folio" data-slot="status" style="position:absolute; left:0; bottom:108px; letter-spacing:.12em;">STATUS // UNSCORED</div>
+    <div class="bookend-sub" data-slot="subtitle" style="position:absolute; left:0; bottom:40px; width:820px;">The tests that tell you an agent works before you trust it with real work.</div>
+  </div>
+</section>
+
+<!-- ============ PAGE 2 — 01 // SHIPPED ON VIBES ============ -->
+<section class="page p-problem" data-section="problem">
+  <div class="safe">
+    <div class="tag" data-slot="tag" style="position:absolute; right:0; top:0;">01 // SHIPPED ON VIBES</div>
+    <div class="folio" data-slot="folio" style="position:absolute; left:0; bottom:0;">02 / 07</div>
+    <div class="kicker" data-slot="kicker" style="position:absolute; right:0; bottom:0; width:430px; text-align:right;">A glance is not a test.</div>
+
+    <div class="headline" data-slot="headline" data-fit data-fit-min="40"
+         style="position:absolute; left:0; top:40px; width:600px; height:170px; font-size:68px;">Two examples passed. You shipped anyway.</div>
+    <div class="body-text" data-slot="body" style="position:absolute; left:0; top:236px; width:600px;">
+      You change a prompt. You swap a model. You try two examples, they look fine, you ship. The agent now meets thousands of real inputs you never checked. Most are fine. Some aren't — and nothing tells you which, until a user does.
+    </div>
+
+    <div class="frame" data-slot="visual-1" style="position:absolute; left:688px; top:94px; width:624px; height:440px;">
+      <img src="assets/gen/p02-flashlight.svg" data-gen style="width:100%; height:100%; object-fit:contain; display:block;">
+      <div class="pin" style="left:168px; top:322px;"></div>
+      <div class="chip" data-slot="label-1" style="left:40px; top:352px; width:230px;">2 CELLS <span class="dim">checked by hand</span></div>
+      <div class="pin" style="left:510px; top:70px;"></div>
+      <div class="chip" data-slot="label-2" style="left:218px; top:30px; width:280px; text-align:right;">THOUSANDS OF REAL INPUTS <span class="dim">— never checked</span></div>
+    </div>
+    <div class="fig-cap" style="position:absolute; left:688px; top:546px;">fig. 01 — what you checked, against what shipped</div>
+  </div>
+</section>
+
+<!-- ============ PAGE 3 — 02 // NOT A VIBE CHECK ============ -->
+<section class="page p-definition" data-section="definition">
+  <div class="safe">
+    <div class="tag" data-slot="tag" style="position:absolute; right:0; top:0;">02 // NOT A VIBE CHECK</div>
+    <div class="folio" data-slot="folio" style="position:absolute; left:0; bottom:0;">03 / 07</div>
+    <div class="kicker" data-slot="kicker" style="position:absolute; right:0; bottom:0; width:430px; text-align:right;">Vibes don't compose. Scores do.</div>
+
+    <div class="headline" data-slot="headline" data-fit data-fit-min="40"
+         style="position:absolute; left:0; top:40px; width:980px; height:130px; font-size:74px;">An eval is not a vibe check.</div>
+    <div class="body-text" data-slot="body" style="position:absolute; left:0; top:200px; width:760px;">
+      Not trying a couple of examples and nodding. An eval is three fixed parts: a set of real tasks pulled from how the agent is actually used, a way to grade each answer, and a score you track across every single change — not just the risky-looking ones.
+    </div>
+
+    <div style="position:absolute; left:0; top:420px; width:1312px; display:flex; gap:48px;">
+      <ul class="deflist" style="flex:1; margin:0;">
+        <li><b>TASKS</b>Pulled from real use, not made up.</li>
+      </ul>
+      <ul class="deflist" style="flex:1; margin:0;">
+        <li><b>GRADER</b>Code where it can. A judge model where it must.</li>
+      </ul>
+      <ul class="deflist" style="flex:1; margin:0;">
+        <li><b>SCORE</b>Tracked across every change, not just the big ones.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 4 — 03 // HOW IT RUNS ============ -->
+<section class="page p-mechanism" data-section="how-it-works">
+  <div class="safe">
+    <div class="tag" data-slot="tag" style="position:absolute; right:0; top:0;">03 // HOW IT RUNS</div>
+    <div class="folio" data-slot="folio" style="position:absolute; left:0; bottom:0;">04 / 07</div>
+    <div class="kicker" data-slot="kicker" style="position:absolute; right:0; bottom:0; width:460px; text-align:right;">It isn't done once. It runs on every change.</div>
+
+    <div class="headline" data-slot="headline" data-fit data-fit-min="40"
+         style="position:absolute; left:0; top:40px; width:1000px; height:120px; font-size:66px;">Collect. Define good. Grade. Run. Watch.</div>
+    <div class="body-text" data-slot="body" style="position:absolute; left:0; top:188px; width:480px;">
+      Not a one-time test suite. Collect real tasks. Decide what a good answer looks like. Grade the answers — code where you can, a judge model where you need real judgment. Run the set on every change, prompt or model. Watch the score move, and ship only when it doesn't drop.
+    </div>
+
+    <div class="frame" data-slot="visual-1" style="position:absolute; left:600px; top:118px; width:680px; height:592px; background:transparent; border:none;">
+      <svg viewBox="0 0 680 580" width="680" height="580" style="overflow:visible;">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+            <path d="M0,0 L10,5 L0,10 z" fill="#7FD858"/>
+          </marker>
+        </defs>
+        <g aria-hidden="true" data-deco stroke="#7FD858" stroke-width="2.5" fill="none" marker-end="url(#arrow)" opacity="0.85">
+          <path d="M380.4,119.4 L478.3,189.9"/>
+          <path d="M505.25,288.85 L467.15,406.15"/>
+          <path d="M401.7,453.7 L278.3,453.7"/>
+          <path d="M212.85,406.15 L174.75,288.85"/>
+          <path d="M199.7,211.9 L297.6,139.4"/>
+        </g>
+        <g data-solid><circle cx="340" cy="110" r="44" fill="#1D1D1D" stroke="#7FD858" stroke-width="2.5"/>
+        <text x="340" y="118" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" fill="#EDEDE8">1</text></g>
+        <g data-solid><circle cx="520.7" cy="241.3" r="44" fill="#1D1D1D" stroke="#7FD858" stroke-width="2.5"/>
+        <text x="520.7" y="249.3" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" fill="#EDEDE8">2</text></g>
+        <g data-solid><circle cx="451.7" cy="453.7" r="44" fill="#1D1D1D" stroke="#7FD858" stroke-width="2.5"/>
+        <text x="451.7" y="461.7" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" fill="#EDEDE8">3</text></g>
+        <g data-solid><circle cx="228.3" cy="453.7" r="44" fill="#1D1D1D" stroke="#7FD858" stroke-width="2.5"/>
+        <text x="228.3" y="461.7" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" fill="#EDEDE8">4</text></g>
+        <g data-solid><circle cx="159.3" cy="241.3" r="44" fill="#1D1D1D" stroke="#7FD858" stroke-width="2.5"/>
+        <text x="159.3" y="249.3" text-anchor="middle" font-family="IBM Plex Mono" font-size="22" fill="#EDEDE8">5</text></g>
+
+        <text x="340" y="48" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" letter-spacing="0.06em" fill="#EDEDE8">COLLECT</text>
+        <text x="572" y="246" text-anchor="start" font-family="IBM Plex Mono" font-size="14" letter-spacing="0.04em" fill="#EDEDE8">DEFINE GOOD</text>
+        <text x="462" y="522" text-anchor="start" font-family="IBM Plex Mono" font-size="15" letter-spacing="0.06em" fill="#EDEDE8">GRADE</text>
+        <text x="218" y="522" text-anchor="end" font-family="IBM Plex Mono" font-size="15" letter-spacing="0.06em" fill="#EDEDE8">RUN</text>
+        <text x="100" y="246" text-anchor="end" font-family="IBM Plex Mono" font-size="15" letter-spacing="0.06em" fill="#EDEDE8">WATCH</text>
+
+        <circle aria-hidden="true" data-deco cx="340" cy="300" r="56" fill="none" stroke="#4A4A46" stroke-width="1.5" stroke-dasharray="3 6"/>
+        <text x="340" y="296" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" letter-spacing="0.08em" fill="#9A9A94">ON EVERY</text>
+        <text x="340" y="312" text-anchor="middle" font-family="IBM Plex Mono" font-size="12" letter-spacing="0.08em" fill="#9A9A94">CHANGE</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 5 — 04 // WHERE THE OTHERS STOP ============ -->
+<section class="page p-proof" data-section="where-others-stop">
+  <div class="safe">
+    <div class="tag" data-slot="tag" style="position:absolute; right:0; top:0;">04 // WHERE THE OTHERS STOP</div>
+    <div class="folio" data-slot="folio" style="position:absolute; left:0; bottom:0;">05 / 07</div>
+    <div class="kicker" data-slot="kicker" style="position:absolute; right:0; bottom:0; width:460px; text-align:right;">A complaint is the eval you ran in production.</div>
+
+    <div class="headline" data-slot="headline" data-fit data-fit-min="40"
+         style="position:absolute; left:0; top:40px; width:900px; height:100px; font-size:62px;">Three things people confuse with evals.</div>
+    <div class="body-text" data-slot="body" style="position:absolute; left:0; top:150px; width:1000px;">
+      Each one gives you something real. None of them gives you a repeatable, comparable score before you ship.
+    </div>
+
+    <table class="grid-table" data-slot="visual-1" style="position:absolute; left:0; top:264px; width:1312px;">
+      <thead>
+        <tr><th style="width:220px;">Approach</th><th style="width:520px;">What it is</th><th>What it misses</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="row-name">UNIT TESTS</td>
+          <td>Checks that the code runs</td>
+          <td>Says nothing about the agent's judgment or output quality</td>
+        </tr>
+        <tr>
+          <td class="row-name">VIBE CHECKS</td>
+          <td>A person trying a few examples</td>
+          <td>Doesn't scale, isn't repeatable, isn't comparable</td>
+        </tr>
+        <tr>
+          <td class="row-name">USER COMPLAINTS</td>
+          <td>Real signal, eventually</td>
+          <td>Lagging — it already shipped broken</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ============ PAGE 6 — 05 // THE RULES ============ -->
+<section class="page p-meaning" data-section="principles">
+  <div class="safe">
+    <div class="tag" data-slot="tag" style="position:absolute; right:0; top:0;">05 // THE RULES</div>
+    <div class="folio" data-slot="folio" style="position:absolute; left:0; bottom:0;">06 / 07</div>
+    <div class="kicker" data-slot="kicker" style="position:absolute; right:0; bottom:0; width:460px; text-align:right;">Discipline here is cheaper than debugging in prod.</div>
+
+    <div class="headline" data-slot="headline" data-fit data-fit-min="40"
+         style="position:absolute; left:0; top:40px; width:900px; height:100px; font-size:66px;">Four rules, no exceptions.</div>
+    <div class="body-text" data-slot="body" style="position:absolute; left:0; top:150px; width:1000px;">
+      What holds up once the vibe checks are gone.
+    </div>
+
+    <div data-slot="visual-1" style="position:absolute; left:0; top:258px; width:1312px; height:320px; display:grid; grid-template-columns:1fr 1fr; grid-template-rows:1fr 1fr; gap:22px;">
+      <div class="rule-card"><div class="num">01</div><div class="rule-text">Grade real tasks, not toy ones.</div>
+        <div class="tally"><span class="dot on"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div></div>
+      <div class="rule-card"><div class="num">02</div><div class="rule-text">Let code grade what it can.</div>
+        <div class="tally"><span class="dot on"></span><span class="dot on"></span><span class="dot"></span><span class="dot"></span></div></div>
+      <div class="rule-card"><div class="num">03</div><div class="rule-text">Score every change, not just the big ones.</div>
+        <div class="tally"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span></div></div>
+      <div class="rule-card"><div class="num">04</div><div class="rule-text">One pass means nothing. Track the trend.</div>
+        <div class="tally"><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAGE 7 — THANK YOU ============ -->
+<section class="page p-closing" data-section="closing">
+  <div class="safe">
+    <div class="brand" data-slot="brand" style="position:absolute; right:0; top:34px;">
+      <div class="eyebrow">AUTOMATED<br>INFRASTRUCTURE</div>
+      <div class="credit">Designed &amp; Architected by<br>Karan Paliwal</div>
+    </div>
+    <div class="bookend-title" data-slot="title" data-fit data-fit-min="90"
+         style="position:absolute; left:0; top:114px; width:1200px; height:430px; font-size:208px;">THANK<br>YOU.</div>
+    <div class="bookend-sub" data-slot="ending" style="position:absolute; left:0; bottom:40px; width:900px;">If you can't measure it, you're just hoping.</div>
+  </div>
+</section>
+
+</body></html>
