@@ -130,8 +130,8 @@ docs/banner/               the README banner (variations.html → tiles, banner.
 | `fonts-check.mjs` | confirms every font in the registry loads |
 
 ## Roadmap
-- **Phase 0 (now):** the model-agnostic skill.
-- **Phase 1:** a web app on the same engine (Next.js, Supabase, a swappable model API, a Playwright render worker): interview → outline → specimen picker → editor → PDF + caption.
+- **Now:** the model-agnostic skill, improved deck after deck.
+- **Later, only if it's needed:** a web app on the same engine: interview → outline → specimen picker → editor → PDF + caption.
 - **Phase 2:** brand kits, PPTX export, direct posting to LinkedIn, X and other socials.
 
 See [docs/PLAN.md](docs/PLAN.md) for the reasoning.

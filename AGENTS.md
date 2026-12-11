@@ -6,7 +6,7 @@ This file is for any AI agent or model working in this repo (Codex, Cursor, Gemi
 
 - **To make a deck:** read [skill/SKILL.md](skill/SKILL.md) and follow it step by step. It tells you which reference files to read at each step and which Node scripts to run (`npm install` in `skill/scripts` first).
 - Plan and decisions: [docs/PLAN.md](docs/PLAN.md). Read it before changing direction.
-- Phase 0 lives in `skill/`, a model-agnostic agent skill. The SaaS (Phase 1) reuses the same engine.
+- The skill in `skill/` is the whole product for now: a model-agnostic agent skill. There is no web app; don't build one unless the user decides it is needed (see the plan).
 
 ## Rules
 - The skill stays model-agnostic: plain Markdown plus Node scripts. Don't add steps that only work with one vendor's tools; describe the action and let each agent use what it has.
